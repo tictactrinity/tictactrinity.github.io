@@ -8,18 +8,22 @@ Note: This is not a transcript, only notable things people have said.
 1. [Trinity](#trinity)
 
 ## <a id="trinity">Trinity</a>
-[Timecode](https://youtu.be/T8-U3CznyrM?t=245)  
+[Timecode 245](https://youtu.be/T8-U3CznyrM?t=245)  
 [Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.__
 
 Further admits Sam being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [[ADS]](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
 
-[Sam](https://x.com/brucesaifun) says that he rejects [[ADS]](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is oon record saying that he does not accept ADS. [timecode](https://youtu.be/T8-U3CznyrM?t=360)  
+[Timecode 360](https://youtu.be/T8-U3CznyrM?t=360)  
+[Sam](https://x.com/brucesaifun) says that he rejects [[ADS]](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is oon record saying that he does not accept ADS.  
 
-[Jake](https://x.com/MMetaphysician) points out that there will be a difference in epistemologies even if the Catholics and Orthodox could take part in defending the Trinity together and that for the sake of the debate the positions have to be made clear as to not argue two different ideas of Trinity. [timecode](https://youtu.be/T8-U3CznyrM?t=421)  
+[Timecode 421](https://youtu.be/T8-U3CznyrM?t=421)__
+[Jake](https://x.com/MMetaphysician) points out that there will be a difference in epistemologies even if the Catholics and Orthodox could take part in defending the Trinity together and that for the sake of the debate the positions have to be made clear as to not argue two different ideas of Trinity.  
 
-[Sam](https://x.com/brucesaifun) states that in early church their view of the monarchy is biblical and that the Father is the source of the divinity, and the Son and the Spirit eternally _share_ in the _essence_ of the Father, and **the Father is source without source**. [timecode](https://youtu.be/T8-U3CznyrM?t=461)  
+[Timecode 461](https://youtu.be/T8-U3CznyrM?t=461)  
+[Sam](https://x.com/brucesaifun) states that in early church their view of the monarchy is biblical and that the Father is the source of the divinity, and the Son and the Spirit eternally _share_ in the _essence_ of the Father, and **the Father is source without source**.  
 
-[Jake](https://x.com/MMetaphysician) raises the question, what is the difference between the Son and the HS apart from creation? [timecode](https://youtu.be/T8-U3CznyrM?t=512)  
+[Timecode 512](https://youtu.be/T8-U3CznyrM?t=512)  
+[Jake](https://x.com/MMetaphysician) raises the question, what is the difference between the Son and the HS apart from creation?  
 
 [Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [[hypostases]](#hypostasis).
 
