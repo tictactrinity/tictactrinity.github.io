@@ -2,8 +2,12 @@
 
 Author: Fasih Rana  
 Date: 2026-Dec-1
+Note: This is not a transcript, only notable things people have said.
 
-# Trinity
+# Table
+1. [[Trinity]](#trinity)
+
+# <a id="trinity">Trinity</a>
 [Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son. [timecode](https://youtu.be/T8-U3CznyrM?t=245)  
 
 Further admits Sam being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [[ADS]](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
