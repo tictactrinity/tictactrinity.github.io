@@ -25,7 +25,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 - Thomas Joseph White, OP, Vatican (undated) [https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html)
 - Jay Dyer, _Roman Catholic Absolute Divine Simplicity Refuted_ (published: 2018-Sept-21, updated: 2019-Nov-23) [https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/](https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/)
   
-<a id="hypostasis">[Hyposttasis]</a> As defined by Church Fathers  
+<a id="hypostasis">[Hypostasis]</a> As defined by Church Fathers  
 - Origen of Alexandria, _De Principiis_, Book I, Chapters 1-3 (~220–230 CE) [https://www.newadvent.org/fathers/04121.htm](https://www.newadvent.org/fathers/04121.htm)
 - Origen of Alexandria, _Commentary on John_, Book II, Section 6 (~225-230 CE) [https://www.newadvent.org/fathers/101502.htm](https://www.newadvent.org/fathers/101502.htm)
 - Basil of Caesarea, _Letter 236 to Amphilochius_, Section 6 (~236 CE) [https://www.newadvent.org/fathers/3202236.htm](https://www.newadvent.org/fathers/3202236.htm)
@@ -36,5 +36,11 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
     4. _Fourth Theological Oration_ [https://www.newadvent.org/fathers/310230.htm](https://www.newadvent.org/fathers/310230.htm)
     5. _Fifth Theological Oration_ [https://www.newadvent.org/fathers/310231.htm](https://www.newadvent.org/fathers/310231.htm)
     6. _On the Great Athanasius, Bishop of Alexandria_ [https://www.newadvent.org/fathers/310221.htm](https://www.newadvent.org/fathers/310221.htm)
+- Gregory of Nyssa, _To His Brother Peter, On the Difference between Ousia and Hypostasis_ (~370 CE) [https://www.collectionscanada.gc.ca/obj/s4/f2/dsk1/tape10/PQDD_0021/NQ46678.pdf#page=114](https://www.collectionscanada.gc.ca/obj/s4/f2/dsk1/tape10/PQDD_0021/NQ46678.pdf#page=114)
+- Gregory of Nyssa, _Against Eunomius_ (380-383 CE)
+    1. Book I, sections 172–186 [https://www.newadvent.org/fathers/290101.htm](https://www.newadvent.org/fathers/290101.htm)
+    2. Book II, sections 491–505 [https://www.newadvent.org/fathers/290102.htm](https://www.newadvent.org/fathers/290102.htm)
+    3. Book III, Part 5 [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290103.htm)
+    4. Book III, Part 8, sections 1–4 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
     
-
+<a id="">[]</a>
