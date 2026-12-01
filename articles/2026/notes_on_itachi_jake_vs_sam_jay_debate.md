@@ -2,30 +2,43 @@
 
 Author: Fasih Rana  
 Date: 2026-Dec-1
-Note: This is not a transcript, only notable things people have said.
+Note: This is not a transcript, only notable things participants have said.
+Link: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)
+
+## Debate Participants
+1. [Itachi](https://x.com/dawahxdialogues) - Muslim Sunni
+2. [Jake Brancatella](https://x.com/MMetaphysician) - Muslim Sunni
+3. [Jay Dyer](https://x.com/JayDyer) - Christian Orthodox
+4. [Sam Shamoun](https://x.com/BruceSaiFun) - Christian (change in denomination at the start of the debate from Catholic to Orthodox on [ADS](#ads))
 
 ## Table
 1. [Trinity](#trinity)
 
 ## <a id="trinity">Trinity</a>
-[Timecode 245](https://youtu.be/T8-U3CznyrM?t=245)  
+[Timecode 245](https://youtu.be/T8-U3CznyrM?t=245) > 
 [Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.__
 
-Further admits Sam being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [[ADS]](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
+Further admits Sam being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [ADS](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
 
-[Timecode 360](https://youtu.be/T8-U3CznyrM?t=360)  
-[Sam](https://x.com/brucesaifun) says that he rejects [[ADS]](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is oon record saying that he does not accept ADS.  
+[Timecode 360](https://youtu.be/T8-U3CznyrM?t=360) >
+[Sam](https://x.com/BruceSaiFun) says that he rejects [ADS](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is oon record saying that he does not accept [ADS](#ads).  
 
-[Timecode 421](https://youtu.be/T8-U3CznyrM?t=421)__
+[Timecode 421](https://youtu.be/T8-U3CznyrM?t=421) >
 [Jake](https://x.com/MMetaphysician) points out that there will be a difference in epistemologies even if the Catholics and Orthodox could take part in defending the Trinity together and that for the sake of the debate the positions have to be made clear as to not argue two different ideas of Trinity.  
 
-[Timecode 461](https://youtu.be/T8-U3CznyrM?t=461)  
-[Sam](https://x.com/brucesaifun) states that in early church their view of the monarchy is biblical and that the Father is the source of the divinity, and the Son and the Spirit eternally _share_ in the _essence_ of the Father, and **the Father is source without source**.  
+[Timecode 461](https://youtu.be/T8-U3CznyrM?t=461) > 
+[Sam](https://x.com/BruceSaiFun) states that in early church their view of the monarchy is biblical and that the Father is the source of the divinity, and the Son and the Spirit eternally _share_ in the _essence_ of the Father, and **the Father is source without source**.  
 
-[Timecode 512](https://youtu.be/T8-U3CznyrM?t=512)  
+[Timecode 512](https://youtu.be/T8-U3CznyrM?t=512) > 
 [Jake](https://x.com/MMetaphysician) raises the question, what is the difference between the Son and the HS apart from creation?  
 
-[Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [[hypostases]](#hypostasis).
+[Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is _eternally generated Son_ of the Father and the other is _eternally spirated Spirit_.  
+
+**Note 1**: What does it mean to be _generated_ or _spirated_? Generated generally means to bring into existence, produced or created. _Spirated_ generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
+
+[Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) > 
+[Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
+[Jay](https://x.com/JayDyer) says
 
 ## References
 <a id="ads">[ADS]</a> Absolute Divine Simplicity  
