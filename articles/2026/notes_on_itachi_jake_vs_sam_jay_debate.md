@@ -16,7 +16,7 @@ Link: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watc
 
 ## <a id="trinity">Trinity</a>
 [Timecode 245](https://youtu.be/T8-U3CznyrM?t=245) > 
-[Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.__
+[Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.  
 
 Further admits Sam being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [ADS](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
 
@@ -38,7 +38,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 [Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) > 
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
-[Jay](https://x.com/JayDyer) says
+[Jay](https://x.com/JayDyer) says that is the primary way but you could _cash out_ other distinctions. When pressed for more, says **procession fo the [energies](#energies)** 
 
 ## References
 <a id="ads">[ADS]</a> Absolute Divine Simplicity  
@@ -65,4 +65,17 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
     3. Book III, Part 5 [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290103.htm)
     4. Book III, Part 8, sections 1–4 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
     
-<a id="">[]</a>
+<a id="energies">[Divine Energies]</a> An Orthodox Position regarding _God's uncreated activities, power, presence and self-revelation_
+- Athanasius of Alexandria, _Four Discourses Against the Arians_, Discourse III, Sections 61–64  (~356–361 CE) [https://www.newadvent.org/fathers/28163.htm](https://www.newadvent.org/fathers/28163.htm) 
+- Basil of Caesarea, _Against Eunomius_, Book I (~363–365 CE) [https://www.newadvent.org/fathers/2901.htm](https://www.newadvent.org/fathers/2901.htm)
+- Basil of Caesarea, _Letters_ (~357–378 CE)
+    1. Letter 189, Sections 6–7 [https://www.newadvent.org/fathers/3202189.htm](https://www.newadvent.org/fathers/3202189.htm)
+    2. Letter 234, Section 1 [https://www.newadvent.org/fathers/3202234.htm](https://www.newadvent.org/fathers/3202234.htm)
+- Gregory of Nyssa, _Against Eunomius_ (~380–383 CE)
+    1. Book I [https://www.newadvent.org/fathers/290101.htm](https://www.newadvent.org/fathers/290101.htm)
+    2. Book II [https://www.newadvent.org/fathers/290102.htm](https://www.newadvent.org/fathers/290102.htm)
+    3. Book III [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290102.htm)
+    4. Book III, Part 8 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
+- Gregory of Nyssa, _The Life of Moses_, Book II, Sections 162–164 (~390 CE) [https://www.newadvent.org/fathers/2902.htm](https://www.newadvent.org/fathers/2902.htm) 
+- John of Damascus, _An Exact Exposition of the Orthodox Faith_, Chapter 4,8 & 9 (~730 CE) [https://www.newadvent.org/fathers/33041.htm](https://www.newadvent.org/fathers/33041.htm) 
+
