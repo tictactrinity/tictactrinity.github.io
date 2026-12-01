@@ -4,11 +4,12 @@ Author: Fasih Rana
 Date: 2026-Dec-1
 Note: This is not a transcript, only notable things people have said.
 
-# Table
-1. [[Trinity]](#trinity)
+## Table
+1. [Trinity](#trinity)
 
-# <a id="trinity">Trinity</a>
-[Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son. [timecode](https://youtu.be/T8-U3CznyrM?t=245)  
+## <a id="trinity">Trinity</a>
+[Timecode](https://youtu.be/T8-U3CznyrM?t=245)  
+[Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.__
 
 Further admits Sam being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [[ADS]](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
 
@@ -22,7 +23,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 [Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [[hypostases]](#hypostasis).
 
-# References
+## References
 <a id="ads">[ADS]</a> Absolute Divine Simplicity  
 - Augustine of Hippo, _The City of God_, Book XI, Chapter 10 (~413-426 CE) [https://www.newadvent.org/fathers/120111.htm](https://www.newadvent.org/fathers/120111.htm)
 - Thomas Aquinas, _Summa Theologiae_, Part I, Question 3 (1265-1273 CE) [https://www.newadvent.org/summa/1003.htm](https://www.newadvent.org/summa/1003.htm)
