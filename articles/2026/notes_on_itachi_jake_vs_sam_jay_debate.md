@@ -56,13 +56,13 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 <a id="note2">**Note 2**</a>: Saying filiation is not sufficient as it would just be derivative of the word **Son** itself. So the terms remain unspecified in meaning as per [note 1](#note1) so this is now verging into special pleading that _it is different because its the Son and not the HS_.
 
 ## References
-<a id="ads">[ADS]</a> Absolute Divine Simplicity  
+<a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
 - Augustine of Hippo, _The City of God_, Book XI, Chapter 10 (~413-426 CE) [https://www.newadvent.org/fathers/120111.htm](https://www.newadvent.org/fathers/120111.htm)
 - Thomas Aquinas, _Summa Theologiae_, Part I, Question 3 (1265-1273 CE) [https://www.newadvent.org/summa/1003.htm](https://www.newadvent.org/summa/1003.htm)
 - Thomas Joseph White, OP, Vatican (undated) [https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html)
 - Jay Dyer, _Roman Catholic Absolute Divine Simplicity Refuted_ (published: 2018-Sept-21, updated: 2019-Nov-23) [https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/](https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/)
   
-<a id="hypostasis">[Hypostasis]</a> As defined by Church Fathers  
+<a id="hypostasis">**Hypostasis** as defined by Church Fathers</a>  
 - Origen of Alexandria, _De Principiis_, Book I, Chapters 1-3 (~220–230 CE) [https://www.newadvent.org/fathers/04121.htm](https://www.newadvent.org/fathers/04121.htm)
 - Origen of Alexandria, _Commentary on John_, Book II, Section 6 (~225-230 CE) [https://www.newadvent.org/fathers/101502.htm](https://www.newadvent.org/fathers/101502.htm)
 - Basil of Caesarea, _Letter 236 to Amphilochius_, Section 6 (~236 CE) [https://www.newadvent.org/fathers/3202236.htm](https://www.newadvent.org/fathers/3202236.htm)
@@ -80,7 +80,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
     3. Book III, Part 5 [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290103.htm)
     4. Book III, Part 8, sections 1–4 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
     
-<a id="energies">[Divine Energies]</a> An Orthodox Position regarding _God's uncreated activities, power, presence and self-revelation_
+<a id="energies">**Divine Energies** is an Orthodox Position regarding _God's uncreated activities, power, presence and self-revelation</a>  
 - Athanasius of Alexandria, _Four Discourses Against the Arians_, Discourse III, Sections 61–64  (~356–361 CE) [https://www.newadvent.org/fathers/28163.htm](https://www.newadvent.org/fathers/28163.htm)
 - Basil of Caesarea, _Against Eunomius_, Book I (~363–365 CE) [https://www.newadvent.org/fathers/2901.htm](https://www.newadvent.org/fathers/2901.htm)
 - Basil of Caesarea, _Letters_ (~357–378 CE)
