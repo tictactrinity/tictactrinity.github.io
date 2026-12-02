@@ -21,7 +21,7 @@ Link: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watc
 Further admits Sam being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [ADS](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
 
 [Timecode 360](https://youtu.be/T8-U3CznyrM?t=360) >
-[Sam](https://x.com/BruceSaiFun) says that he rejects [ADS](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is oon record saying that he does not accept [ADS](#ads).  
+[Sam](https://x.com/BruceSaiFun) says that he rejects [ADS](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is on record saying that he does not accept [ADS](#ads).  
 
 [Timecode 421](https://youtu.be/T8-U3CznyrM?t=421) >
 [Jake](https://x.com/MMetaphysician) points out that there will be a difference in epistemologies even if the Catholics and Orthodox could take part in defending the Trinity together and that for the sake of the debate the positions have to be made clear as to not argue two different ideas of Trinity.  
@@ -34,12 +34,26 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 [Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is _eternally generated Son_ of the Father and the other is _eternally spirated Spirit_.  
 
-<a id="note1">**Note 1**</a>: What does it mean to be _generated_ or _spirated_? Generated generally means to bring into existence, produced or created. _Spirated_ generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
+<a id="note1">**Note 1**</a>: What does it mean to be _generated_ or _spirated_? What differentiates one from the other? Generated generally means to bring into existence, produced or created. _Spirated_ generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
 
 [Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) > 
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
 [Jay](https://x.com/JayDyer) says that is the primary way but you could _cash out_ other distinctions. When pressed for more, says it coult be a way that the [energies](#energies) and the _triads_ move is another way to _technically_ distinguish them, because the [energies](#energies) like moving of the Spirit, they proceed from the Father, through the Son and in the Spirit. Says there are other ways, but thats the primary.  
-[Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration? (Touching on [note 1](#note1) in a way to make the distinction stated clearly)  
+[Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration?  
+**Comment**: It is touching on [note 1](#note1) in a way to make the distinction stated clearly.  
+[Jay](https://x.com/JayDyer) says according to Basil that there is distinction we **know** on the basis of divine revelation, nature of the distinction is unclear. Filial relation between the Father and the Son and no Filial relation between the Father and the HS and that according to Capadoccian fathers it is more mysterious and less revealed about and that would be revealed in the _Escahton_. Pressed for the meaning of generation and spiration, but repeats what the Capadoccian fathers say. Pressed again on "there is a distinction, but not what the distinction is", responds with that we **know** that there is a distinction, that more is revealed about the relation between the Father and the Son, less about the Father and the HS. Says that is sufficient enough.  
+**Comment**: [Note 1](#note1) remains unanswered.
+
+[Timecode 638](https://youtu.be/T8-U3CznyrM?t=638) > 
+[Jake](https://x.com/MMetaphysician) mentions John of Damascus states that it has been revealed to us that there is a difference but we don't know what the difference is.  
+[Jay](https://x.com/JayDyer) says you're citing Basil.  
+[Jake](https://x.com/MMetaphysician) continues and says that is why Catholic Church appeals to the _Filioque_ (which basically adds "and the Son" to "HS spirates from the Father").  
+[Jay](https://x.com/JayDyer) disagrees that its relevant appealing to revelation that the Son is the Son, the HS is not a Son and that the filioque does nothing to aid it except creating a Diad of two people being a single cause _which doesn't make any sense_. Capadoccians laid out that a hypostatic property cannot be communicated to other persons. Can't be two/dual causes which would subordinate the HS by not giving it the _same power that the Father and the Son have toegther_.  
+[Jake](https://x.com/MMetaphysician) pressed that the distinction is still not clear.  
+[Jay](https://x.com/JayDyer) says if something is revealed as distinct, then I don't have to know the nature of that thing to know that it is distinct because they share a common nature. Says the difference is in the hypostatic properties that the three have of their own so one is not the other two and that is enough to have a distinction. Not knowing the nature does not equate to it being a distinction.  
+[Jake](https://x.com/MMetaphysician) presses that its not that there isn't a distinction, the question is what is the distinction. Using separate terms like generation and spiration does not answer that question.
+[Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.
+<a id="note2">**Note 2**</a>: Saying filiation is not sufficient as it would just be derivative of the word **Son** itself. So the terms remain unspcified in meaning so this is now verging into special pleading that _it is different because its the Son and not the HS_.
 
 ## References
 <a id="ads">[ADS]</a> Absolute Divine Simplicity  
