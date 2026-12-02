@@ -71,20 +71,8 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
 [Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Job 33:4](https://biblehub.com/bsb/job/33.htm#4)<sup>[sefaria](https://www.sefaria.org/Job.33.4?lang=bi)</sup> and [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>[sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi)</sup>. Says you will never find the Spirit to be said to be begotten of the Father rather described as the *breath* of the Father unless we believe that God is a physical being who has physical breath. Gives an explanation from self that the breath comes forth in a unique manner that is different from the Son.  
 
-> **Comment**: [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>[sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi)</sup> does not mention the Father, Son or Spirit separately. In verse 7 it only mentions that ***YHWH Elohim** breathed into the man created from dust through the nostrils* and this is being *assumed* to be the Spirit in Trinity. To support that assumption Job 33:4 is being added. It states:  
-> [Biblehub](https://biblehub.com/bsb/job/33.htm#4):
->> The Spirit of God has made me,  
->> and the breath of the Almighty gives me life."
->
-> [Sefaria](https://www.sefaria.org/Job.33.4?lang=bi):
->> The spirit of God formed me;  
->> The breath of Shaddai sustains me.
->
-> This adds another issue because the language of Job 33:4 does not match what Orthodoxy says, *that all things were created by the Father, through the Son, in the Holy Spirit*. These verses also don't match [Sam](https://x.com/BruceSaiFun)'s wording and furthermore it does not establish that *the Spirit is the Father's breath in the hypostatic sense* in Orthodox theology. It is simply establishing a relation between God's spirit, God's creative action and the life-giving breath of God.
-
 [Sam](https://x.com/BruceSaiFun) wants to address whether the scripture teach the trinity and brings up Genesis 1. He attempts to preempt [Paul vs Muhammad](#paul_v_mhmd) topic and says "you will try to say that Muhammad is more consistent with the prophets than Paul". Shifts the question to "Who the God of the Old Testament prophets is?". Says most people want scripture/revelation and not metaphysics and that the question was being *skirted* into metaphysics by opposition. States that he will go to the Quran and Sunnah to make his case.  
 
-[Timecode 915](https://youtu.be/T8-U3CznyrM?t=915) > 
 [Sam](https://x.com/BruceSaiFun) finally brings Genesis 1:1-2 up for discussion.  
 [Biblehub](https://biblehub.com/bsb/genesis/1.htm):
 > In the beginning God created the heavens and the earth.  
@@ -116,11 +104,36 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Sefaria](https://www.sefaria.org/Genesis.1.26?lang=bi):
 > And God said, “Let us make humankind in our image, after our likeness. They shall rule the fish of the sea, the birds of the sky, the cattle, the whole earth, and all the creeping things that creep on earth.”
 
-[Itachi](https://x.com/dawahxdialogues) tried to say lets take it one by one but [Sam](https://x.com/BruceSaiFun) said he wants to finish his point.  
+[Itachi](https://x.com/dawahxdialogues) tried to say lets take it one by one, [Sam](https://x.com/BruceSaiFun) said he wants to finish his point.  
 
-[Sam](https://x.com/BruceSaiFun) Says that we know God is speaking to the *Spirit* and that Job 33:4 is an echo of Genesis 1 & 2 noting the quote *"the Spirit of God has made me"*. Says God is not speaking to some *hypothetical angels* that the text never mentions. Finishes by saying Genesis 1:2 Spirit is already introduced there as being there and active, and that God is speaking to the Spirit, confirmed by Job, *"the Spirit of God has made me"*. So personally involved in creation and separate from the creation.
+[Sam](https://x.com/BruceSaiFun) says that we know God is speaking to the *Spirit* and that Job 33:4 is an echo of Genesis 1 & 2 noting the quote *"the Spirit of God has made me"*. Says God is not speaking to some *hypothetical angels* that the text never mentions. Finishes by saying Genesis 1:2 Spirit is already introduced there as being there and active, and that God is speaking to the Spirit, confirmed by Job, *"the Spirit of God has made me"*. So personally involved in creation and separate from the creation.
 
-> <a id="note4">**Note 4**</a>: 
+> <a id="note3">**Note 3**</a>: [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>[sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi)</sup> does not mention the Father, Son or Spirit separately. In verse 7 it only mentions that ***YHWH Elohim** breathed into the man created from dust through the nostrils* and this is being *assumed* to be the Spirit in Trinity. To support that assumption Job 33:4 is being added. It states:  
+> [Biblehub](https://biblehub.com/bsb/job/33.htm#4):
+>> The Spirit of God has made me,  
+>> and the breath of the Almighty gives me life."
+>
+> [Sefaria](https://www.sefaria.org/Job.33.4?lang=bi):
+>> The spirit of God formed me;  
+>> The breath of Shaddai sustains me.
+>
+> This adds another issue because the language of Job 33:4 does not match what Orthodoxy says, *that all things were created by the Father, through the Son, in the Holy Spirit*. These verses also don't match [Sam](https://x.com/BruceSaiFun)'s wording and furthermore it does not establish that *the Spirit is the Father's breath in the hypostatic sense* in Orthodox theology. It is simply establishing a relation between God's spirit, God's creative action and the life-giving breath of God.  
+> [Sam](https://x.com/BruceSaiFun) seems to add a lot of personal exposition and derived meaning, even attempting to preempt any talk of angels.  
+
+> <a id="note4">**Note 4**</a>: There is also another issue of there being seven/sevenfold Spirits of God in Isaiah 11:2:  
+> [Biblehub](https://biblehub.com/bsb/isaiah/11.htm#2):
+>> The Spirit of the LORD will rest on Him—  
+>> the Spirit of wisdom and understanding,  
+>> the Spirit of counsel and strength,  
+>> the Spirit of knowledge and fear of the LORD.  
+> [Sefaria](https://www.sefaria.org/Isaiah.11.2?lang=bi):
+>> The spirit of  GOD shall alight upon him:
+>> A spirit of wisdom and insight,
+>> A spirit of counsel and valor,
+>> A spirit of devotion and reverence for  GOD.
+
+
+[Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008)
 
 ## <a id="tawhid">Tawhid</a>
 
