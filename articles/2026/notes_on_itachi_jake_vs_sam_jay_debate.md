@@ -146,7 +146,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Sam](https://x.com/BruceSaiFun) says that we know God is speaking to the *Spirit* and that **Job 33:4** is an echo of **Genesis 1 & 2** noting the quote *"the Spirit of God has made me"*. Says God is not speaking to some *hypothetical angels* that the text never mentions. Finishes by saying **Genesis 1:2** Spirit is already introduced there as being there and active, and that God is speaking to the Spirit, confirmed by Job (in **Job 33:4**), *"the Spirit of God has made me"*. So personally involved in creation and separate from the creation.
 
 > <a id="n4">**Note 4**</a>  
-> Interestingly [Isaiah 11:2](https://biblehub.com/bsb/isaiah/11.htm#2)<sup>[sefaria](https://www.sefaria.org/Isaiah.11.2?lang=bi)</sup> describes the sevefold Spirits of God, namely Spirit of YHWH, wisdom, understanding, counsel, might, knowledge and fear of YHWH. It raises a question about how to distinguish between descriptions of the Spirit, his attributes, activities and hypostatic identity. It isn't so much as challenging what [Sam](https://x.com/BruceSaiFun) is trying to make a distinction of, nevertheless worth keeping in mind the interpretation of different descriptions. Both [question 1](#q1) and [question 2](#q2) remain unanswered.
+> Interestingly [Isaiah 11:2](https://biblehub.com/bsb/isaiah/11.htm#2)<sup>[sefaria](https://www.sefaria.org/Isaiah.11.2?lang=bi)</sup> describes the sevefold Spirits of God, namely Spirit of YHWH, wisdom, understanding, counsel, might, knowledge and fear of YHWH. It raises a question about how to distinguish between descriptions of the Spirit, his attributes, activities and hypostatic identity. It isn't so much as challenging what [Sam](https://x.com/BruceSaiFun) is trying to make a distinction of, nevertheless worth keeping in mind the interpretation of different descriptions. This is worth noting but, I should add, also does not answer [question 1](#q1) and [question 2](#q2) and they therefore remain unanswered.
 
 [Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008)  
 [Itachi](https://x.com/dawahxdialogues) tries to speak and [Sam](https://x.com/BruceSaiFun) says he can't hear even though it is clear what she is saying.  
@@ -198,8 +198,13 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Jay](https://x.com/JayDyer) says [Rabbi Akiva](#akiva) and *others*.  
 [Itachi](https://x.com/dawahxdialogues) points out *two powers in heaven* as noted [above](#5). She asks *"does that mean three persons one God?"*  
-[Sam](https://x.com/BruceSaiFun) says "yes".
-[Jay](https://x.com/JayDyer) says he didn't argue that.
+[Sam](https://x.com/BruceSaiFun) says "yes".  
+[Jay](https://x.com/JayDyer) says he didn't argue that.  
+[Itachi](https://x.com/dawahxdialogues) repeats the question and [Jay](https://x.com/JayDyer) is saying that he is giving an example of modern day Jews. [Itachi](https://x.com/dawahxdialogues) says she didn't ask for an example but [Jay](https://x.com/JayDyer) insists that she did.
+
+> **Comment**  
+> [Itachi](https://x.com/dawahxdialogues) did not ask for modern day Jews that believe it, she asked for prior to 1st century Christians as noted in [question 3](#q3).  
+
 
 ## <a id="tawhid">Tawhid</a>
 
