@@ -1,9 +1,9 @@
 # [Articles](/articles) > [2026](/articles/2026) > Notes on the debate between Itachi and Jake Brancatella vs Jay Dyer and Sam Shamoun
 
-Author: Fasih Rana  
-Date: 2026-Dec-1  
-Note: This is not a transcript, only notable things participants have said.  
-Link: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)
+**Author**: Fasih Rana  
+**Date**: 2026-Dec-1  
+**Note**: This is not a transcript, only notable things participants have said.  
+**Link**: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)
 
 ## Debate Participants
 1. [Itachi](https://x.com/dawahxdialogues) - Muslim Sunni
@@ -13,8 +13,11 @@ Link: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watc
 
 ## Topics
 1. [Trinity](#trinity)
+    1. [Metaphysical Challenge](#trinity_meta)
+    2. [Divine Revelation](#trinity_revelation)
 
 ## <a id="trinity">Trinity</a>
+### <a id="trinity_meta">Metaphysical Challenege</a>
 [Timecode 245](https://youtu.be/T8-U3CznyrM?t=245) > 
 [Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.  
 
@@ -42,7 +45,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration?  
 **Comment**: It is touching on [note 1](#note1) in a way to make the distinction stated clearly.  
 [Jay](https://x.com/JayDyer) says according to Basil that there is distinction we **know** on the basis of divine revelation, nature of the distinction is unclear. Filial relation between the Father and the Son and no Filial relation between the Father and the HS and that according to Capadoccian fathers it is more mysterious and less revealed about and that would be revealed in the _Escahton_. Pressed for the meaning of generation and spiration, but repeats what the Capadoccian fathers say. Pressed again on "there is a distinction, but not what the distinction is", responds with that we **know** that there is a distinction, that more is revealed about the relation between the Father and the Son, less about the Father and the HS. Says that is sufficient enough.  
-**Comment**: [Note 1](#note1) remains unanswered.
+**Comment**: [Note 1](#note1) remains unanswered.  
 
 [Timecode 638](https://youtu.be/T8-U3CznyrM?t=638) > 
 [Jake](https://x.com/MMetaphysician) mentions John of Damascus states that it has been revealed to us that there is a difference but we don't know what the difference is.  
@@ -53,8 +56,13 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Jay](https://x.com/JayDyer) says if something is revealed as distinct, then I don't have to know the nature of that thing to know that it is distinct because they share a common nature. Says the difference is in the hypostatic properties that the three have of their own so one is not the other two and that is enough to have a distinction. Not knowing the nature does not equate to it being a distinction.  
 [Jake](https://x.com/MMetaphysician) presses that its not that there isn't a distinction, the question is what is the distinction. Using separate terms like generation and spiration does not answer that question.
 [Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.  
+[Jake](https://x.com/MMetaphysician) calls it circular, because the distinction is not being made clear.  
   
-<a id="note2">**Note 2**</a>: Saying filiation is not sufficient as it would just be derivative of the word **Son** itself. So the terms remain unspecified in meaning as per [note 1](#note1) so this is now verging into special pleading that _it is different because its the Son and not the HS_.
+<a id="note2">**Note 2**</a>: Saying filiation is not sufficient as it would just be derivative of the word **Son** itself. So the terms remain unspecified in meaning as per [note 1](#note1) so this is now verging into special pleading that _it is different because its the Son and not the HS_.  
+
+### <a id="trinity_revelation">Divine Revelation</a>
+[Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
+[Sam](https://x.com/BruceSaiFun) 
 
 ## References
 <a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
