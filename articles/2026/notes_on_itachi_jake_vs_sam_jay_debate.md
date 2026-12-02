@@ -41,18 +41,18 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 [Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is _eternally generated Son_ of the Father and the other is _eternally spirated Spirit_.  
 
-<a id="note1">**Note 1**</a>: What does it mean to be _generated_ or _spirated_? What differentiates one from the other? Generated generally means to bring into existence, produced or created. _Spirated_ generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
+> <a id="note1">**Note 1**</a>: What does it mean to be _generated_ or _spirated_? What differentiates one from the other? Generated generally means to bring into existence, produced or created. _Spirated_ generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
 
 [Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) > 
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
 [Jay](https://x.com/JayDyer) says that is the primary way but you could _cash out_ other distinctions. When pressed for more, says it coult be a way that the [energies](#energies) and the _triads_ move is another way to _technically_ distinguish them, because the [energies](#energies) like moving of the Spirit, they proceed from the Father, through the Son and in the Spirit. Says there are other ways, but thats the primary.  
 [Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration?  
 
-**Comment**: It is touching on [note 1](#note1) in a way to make the distinction stated clearly.  
+> **Comment**: It is touching on [note 1](#note1) in a way to make the distinction stated clearly.  
 
 [Jay](https://x.com/JayDyer) says according to Basil that there is distinction we **know** on the basis of divine revelation, nature of the distinction is unclear. Filial relation between the Father and the Son and no Filial relation between the Father and the HS and that according to Capadoccian fathers it is more mysterious and less revealed about and that would be revealed in the _Escahton_. Pressed for the meaning of generation and spiration, but repeats what the Capadoccian fathers say. Pressed again on "there is a distinction, but not what the distinction is", responds with that we **know** that there is a distinction, that more is revealed about the relation between the Father and the Son, less about the Father and the HS. Says that is sufficient enough.  
 
-**Comment**: [Note 1](#note1) remains unanswered.  
+> **Comment**: [Note 1](#note1) remains unanswered.  
 
 [Timecode 638](https://youtu.be/T8-U3CznyrM?t=638) > 
 [Jake](https://x.com/MMetaphysician) mentions John of Damascus states that it has been revealed to us that there is a difference but we don't know what the difference is.  
@@ -65,7 +65,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.  
 [Jake](https://x.com/MMetaphysician) calls it circular, because the distinction is not being made clear.  
   
-<a id="note2">**Note 2**</a>: Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that _the Son is the Son of the Father_. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to _filiation_ restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [note 1](#note1) so this verges into special pleading that _it is distinct because its the Son and not the HS_.  
+> <a id="note2">**Note 2**</a>: Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that _the Son is the Son of the Father_. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to _filiation_ restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [note 1](#note1) so this verges into special pleading that _it is distinct because its the Son and not the HS_.  
 
 ### <a id="trinity_revelation">Divine Revelation</a>
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
