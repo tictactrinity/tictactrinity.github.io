@@ -3,7 +3,7 @@
 **Author**: Fasih Rana  
 **Date**: 2026-Dec-1  
 **Link**: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)  
-**Note**: This is not a transcript, only notable things participants have said. _Comments_ and _Notes_ are from the author and not part of the debate.  
+**Note**: This is not a transcript, only notable things participants have said. *Comments* and *Notes* are from the author and not part of the debate.  
 
 ## Debate Participants
 1. [Itachi](https://x.com/dawahxdialogues) - Muslim Sunni
@@ -34,44 +34,44 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Jake](https://x.com/MMetaphysician) points out that there will be a difference in epistemologies even if the Catholics and Orthodox could take part in defending the Trinity together and that for the sake of the debate the positions have to be made clear as to not argue two different ideas of Trinity.  
 
 [Timecode 461](https://youtu.be/T8-U3CznyrM?t=461) > 
-[Sam](https://x.com/BruceSaiFun) states that in early church their view of the monarchy is biblical and that the Father is the source of the divinity, and the Son and the Spirit eternally _share_ in the _essence_ of the Father, and **the Father is source without source**.  
+[Sam](https://x.com/BruceSaiFun) states that in early church their view of the monarchy is biblical and that the Father is the source of the divinity, and the Son and the Spirit eternally *share* in the *essence* of the Father, and **the Father is source without source**.  
 
 [Timecode 512](https://youtu.be/T8-U3CznyrM?t=512) > 
 [Jake](https://x.com/MMetaphysician) raises the question, what is the difference between the Son and the HS apart from creation?  
 
-[Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is _eternally generated Son_ of the Father and the other is _eternally spirated Spirit_.  
+[Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is *eternally generated Son* of the Father and the other is *eternally spirated Spirit*.  
 
-> <a id="note1">**Note 1**</a>: What does it mean to be _generated_ or _spirated_? What differentiates one from the other? Generated generally means to bring into existence, produced or created. _Spirated_ generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
+> <a id="note1">**Note 1**</a>: What does it mean to be *generated* or *spirated*? What differentiates one from the other? Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
 
 [Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) > 
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
-[Jay](https://x.com/JayDyer) says that is the primary way but you could _cash out_ other distinctions. When pressed for more, says it coult be a way that the [energies](#energies) and the _triads_ move is another way to _technically_ distinguish them, because the [energies](#energies) like moving of the Spirit, they proceed from the Father, through the Son and in the Spirit. Says there are other ways, but thats the primary.  
+[Jay](https://x.com/JayDyer) says that is the primary way but you could *cash out* other distinctions. When pressed for more, says it coult be a way that the [energies](#energies) and the *triads* move is another way to *technically* distinguish them, because the [energies](#energies) like moving of the Spirit, they proceed from the Father, through the Son and in the Spirit. Says there are other ways, but thats the primary.  
 [Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration?  
 
 > **Comment**: It is touching on [note 1](#note1) in a way to make the distinction stated clearly.  
 
-[Jay](https://x.com/JayDyer) says according to Basil that there is distinction we **know** on the basis of divine revelation, nature of the distinction is unclear. Filial relation between the Father and the Son and no Filial relation between the Father and the HS and that according to Capadoccian fathers it is more mysterious and less revealed about and that would be revealed in the _Escahton_. Pressed for the meaning of generation and spiration, but repeats what the Capadoccian fathers say. Pressed again on "there is a distinction, but not what the distinction is", responds with that we **know** that there is a distinction, that more is revealed about the relation between the Father and the Son, less about the Father and the HS. Says that is sufficient enough.  
+[Jay](https://x.com/JayDyer) says according to Basil that there is distinction we **know** on the basis of divine revelation, nature of the distinction is unclear. Filial relation between the Father and the Son and no Filial relation between the Father and the HS and that according to Capadoccian fathers it is more mysterious and less revealed about and that would be revealed in the *Escahton*. Pressed for the meaning of generation and spiration, but repeats what the Capadoccian fathers say. Pressed again on "there is a distinction, but not what the distinction is", responds with that we **know** that there is a distinction, that more is revealed about the relation between the Father and the Son, less about the Father and the HS. Says that is sufficient enough.  
 
 > **Comment**: [Note 1](#note1) remains unanswered.  
 
 [Timecode 638](https://youtu.be/T8-U3CznyrM?t=638) > 
 [Jake](https://x.com/MMetaphysician) mentions John of Damascus states that it has been revealed to us that there is a difference but we don't know what the difference is.  
 [Jay](https://x.com/JayDyer) says you're citing Basil.  
-[Jake](https://x.com/MMetaphysician) continues and says that is why Catholic Church appeals to the _[Filioque](#filioque)_.  
-[Jay](https://x.com/JayDyer) disagrees that its relevant appealing to revelation that the Son is the Son, the HS is not a Son and that the [filioque](#filioque) does nothing to aid it except creating a Diad of two people being a single cause _which doesn't make any sense_. Capadoccians laid out that a hypostatic property cannot be communicated to other persons. Can't be two/dual causes which would subordinate the HS by not giving it the _same power that the Father and the Son have toegther_.  
+[Jake](https://x.com/MMetaphysician) continues and says that is why Catholic Church appeals to the *[Filioque](#filioque)*.  
+[Jay](https://x.com/JayDyer) disagrees that its relevant appealing to revelation that the Son is the Son, the HS is not a Son and that the [filioque](#filioque) does nothing to aid it except creating a Diad of two people being a single cause *which doesn't make any sense*. Capadoccians laid out that a hypostatic property cannot be communicated to other persons. Can't be two/dual causes which would subordinate the HS by not giving it the *same power that the Father and the Son have toegther*.  
 [Jake](https://x.com/MMetaphysician) pressed that the distinction is still not clear.  
 [Jay](https://x.com/JayDyer) says if something is revealed as distinct, then I don't have to know the nature of that thing to know that it is distinct because they share a common nature. Says the difference is in the hypostatic properties that the three have of their own so one is not the other two and that is enough to have a distinction. Not knowing the nature does not equate to it being a distinction.  
 [Jake](https://x.com/MMetaphysician) presses that its not that there isn't a distinction, the question is what is the distinction. Using separate terms like generation and spiration does not answer that question.
 [Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.  
 [Jake](https://x.com/MMetaphysician) calls it circular, because the distinction is not being made clear.  
   
-> <a id="note2">**Note 2**</a>: Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that _the Son is the Son of the Father_. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to _filiation_ restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [note 1](#note1) so this verges into special pleading that _it is distinct because its the Son and not the HS_.  
+> <a id="note2">**Note 2**</a>: Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that *the Son is the Son of the Father*. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to *filiation* restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [note 1](#note1) so this verges into special pleading that *it is distinct because its the Son and not the HS*.  
 
 ### <a id="trinity_revelation">Divine Revelation</a>
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
-[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Job 33:4](https://biblehub.com/bsb/job/33.htm#4)<sup>([sefaria](https://www.sefaria.org/Job.33.4?lang=bi))</sup> and [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup>. Says you will never find the Spirit to be said to be begotten of the Father rather described as the _breath_ of the Father unless we believe that God is a physical being who has physical breath. Gives an explanation from self that the breath comes forth in a unique manner that is different from the Son.  
+[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Job 33:4](https://biblehub.com/bsb/job/33.htm#4)<sup>([sefaria](https://www.sefaria.org/Job.33.4?lang=bi))</sup> and [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup>. Says you will never find the Spirit to be said to be begotten of the Father rather described as the *breath* of the Father unless we believe that God is a physical being who has physical breath. Gives an explanation from self that the breath comes forth in a unique manner that is different from the Son.  
 
-> **Comment**: [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup> does not mention the Father, Son or Spirit separately. In verse 7 it only mentions that _YHWH Elohim_ breathed into the man created from dust through the nostrils and this is being _assumed_ to be the Spirit in Trinity. To support that assumption Job 33:4 is being added. It states:  
+> **Comment**: [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup> does not mention the Father, Son or Spirit separately. In verse 7 it only mentions that *YHWH Elohim* breathed into the man created from dust through the nostrils and this is being *assumed* to be the Spirit in Trinity. To support that assumption Job 33:4 is being added. It states:  
 > [Biblehub](https://biblehub.com/bsb/job/33.htm#4):
 >> The Spirit of God has made me,  
 >> and the breath of the Almighty gives me life."
@@ -80,45 +80,45 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 >> The spirit of God formed me;  
 >> The breath of Shaddai sustains me.
 >
-> This adds another issue because the language of Job 33:4 does not match what Orthodoxy says, that all things were created by the Father, through the Son, in the Holy Spirit.
+> This adds another issue because the language of Job 33:4 does not match what Orthodoxy says, *that all things were created by the Father, through the Son, in the Holy Spirit*.
 
 ## <a id="references">References</a>
 <a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
-- Augustine of Hippo, _The City of God_, Book XI, Chapter 10 (~413-426 CE) [https://www.newadvent.org/fathers/120111.htm](https://www.newadvent.org/fathers/120111.htm)
-- Thomas Aquinas, _Summa Theologiae_, Part I, Question 3 (1265-1273 CE) [https://www.newadvent.org/summa/1003.htm](https://www.newadvent.org/summa/1003.htm)
-- Thomas Joseph White, OP, Vatican (undated) [https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html)
-- Jay Dyer, _Roman Catholic Absolute Divine Simplicity Refuted_ (published: 2018-Sept-21, updated: 2019-Nov-23) [https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/](https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/)
+- Augustine of Hippo, *The City of God*, Book XI, Chapter 10 (~413-426 CE) [https://www.newadvent.org/fathers/120111.htm](https://www.newadvent.org/fathers/120111.htm)
+- Thomas Aquinas, *Summa Theologiae*, Part I, Question 3 (1265-1273 CE) [https://www.newadvent.org/summa/1003.htm](https://www.newadvent.org/summa/1003.htm)
+- Thomas Joseph White, *OP, Vatican* (undated) [https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html)
+- Jay Dyer, *Roman Catholic Absolute Divine Simplicity Refuted* (published: 2018-Sept-21, updated: 2019-Nov-23) [https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/](https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/)
   
 <a id="hypostasis">**Hypostasis** as defined by Church Fathers</a>  
-- Origen of Alexandria, _De Principiis_, Book I, Chapters 1-3 (~220–230 CE) [https://www.newadvent.org/fathers/04121.htm](https://www.newadvent.org/fathers/04121.htm)
-- Origen of Alexandria, _Commentary on John_, Book II, Section 6 (~225-230 CE) [https://www.newadvent.org/fathers/101502.htm](https://www.newadvent.org/fathers/101502.htm)
-- Basil of Caesarea, _Letter 236 to Amphilochius_, Section 6 (~236 CE) [https://www.newadvent.org/fathers/3202236.htm](https://www.newadvent.org/fathers/3202236.htm)
-- Gregory of Nazianus, _Theological Orations_ (~380 CE)
-    1. _First Theological Oration_ [https://www.newadvent.org/fathers/310227.htm](https://www.newadvent.org/fathers/310227.htm)
-    2. _Second Theological Oration_ [https://www.newadvent.org/fathers/310228.htm](https://www.newadvent.org/fathers/310228.htm)
-    3. _Third Theological Oration_ [https://www.newadvent.org/fathers/310229.htm](https://www.newadvent.org/fathers/310229.htm)
-    4. _Fourth Theological Oration_ [https://www.newadvent.org/fathers/310230.htm](https://www.newadvent.org/fathers/310230.htm)
-    5. _Fifth Theological Oration_ [https://www.newadvent.org/fathers/310231.htm](https://www.newadvent.org/fathers/310231.htm)
-    6. _On the Great Athanasius, Bishop of Alexandria_ [https://www.newadvent.org/fathers/310221.htm](https://www.newadvent.org/fathers/310221.htm)
-- Gregory of Nyssa, _To His Brother Peter, On the Difference between Ousia and Hypostasis_ (~370 CE) [https://www.collectionscanada.gc.ca/obj/s4/f2/dsk1/tape10/PQDD_0021/NQ46678.pdf#page=114](https://www.collectionscanada.gc.ca/obj/s4/f2/dsk1/tape10/PQDD_0021/NQ46678.pdf#page=114)
-- Gregory of Nyssa, _Against Eunomius_ (380-383 CE)
+- Origen of Alexandria, *De Principiis*, Book I, Chapters 1-3 (~220–230 CE) [https://www.newadvent.org/fathers/04121.htm](https://www.newadvent.org/fathers/04121.htm)
+- Origen of Alexandria, *Commentary on John*, Book II, Section 6 (~225-230 CE) [https://www.newadvent.org/fathers/101502.htm](https://www.newadvent.org/fathers/101502.htm)
+- Basil of Caesarea, *Letter 236 to Amphilochius*, Section 6 (~236 CE) [https://www.newadvent.org/fathers/3202236.htm](https://www.newadvent.org/fathers/3202236.htm)
+- Gregory of Nazianus, *Theological Orations* (~380 CE)
+    1. *First Theological Oration* [https://www.newadvent.org/fathers/310227.htm](https://www.newadvent.org/fathers/310227.htm)
+    2. *Second Theological Oration* [https://www.newadvent.org/fathers/310228.htm](https://www.newadvent.org/fathers/310228.htm)
+    3. *Third Theological Oration* [https://www.newadvent.org/fathers/310229.htm](https://www.newadvent.org/fathers/310229.htm)
+    4. *Fourth Theological Oration* [https://www.newadvent.org/fathers/310230.htm](https://www.newadvent.org/fathers/310230.htm)
+    5. *Fifth Theological Oration* [https://www.newadvent.org/fathers/310231.htm](https://www.newadvent.org/fathers/310231.htm)
+    6. *On the Great Athanasius, Bishop of Alexandria* [https://www.newadvent.org/fathers/310221.htm](https://www.newadvent.org/fathers/310221.htm)
+- Gregory of Nyssa, *To His Brother Peter, On the Difference between Ousia and Hypostasis* (~370 CE) [https://www.collectionscanada.gc.ca/obj/s4/f2/dsk1/tape10/PQDD_0021/NQ46678.pdf#page=114](https://www.collectionscanada.gc.ca/obj/s4/f2/dsk1/tape10/PQDD_0021/NQ46678.pdf#page=114)
+- Gregory of Nyssa, *Against Eunomius* (380-383 CE)
     1. Book I, sections 172–186 [https://www.newadvent.org/fathers/290101.htm](https://www.newadvent.org/fathers/290101.htm)
     2. Book II, sections 491–505 [https://www.newadvent.org/fathers/290102.htm](https://www.newadvent.org/fathers/290102.htm)
     3. Book III, Part 5 [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290103.htm)
     4. Book III, Part 8, sections 1–4 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
     
-<a id="energies">**Divine Energies** is an Orthodox Position regarding _God's uncreated activities, power, presence and self-revelation</a>  
-- Athanasius of Alexandria, _Four Discourses Against the Arians_, Discourse III, Sections 61–64  (~356–361 CE) [https://www.newadvent.org/fathers/28163.htm](https://www.newadvent.org/fathers/28163.htm)
-- Basil of Caesarea, _Against Eunomius_, Book I (~363–365 CE) [https://www.newadvent.org/fathers/2901.htm](https://www.newadvent.org/fathers/2901.htm)
-- Basil of Caesarea, _Letters_ (~357–378 CE)
+<a id="energies">**Divine Energies** is an Orthodox Position regarding *God's uncreated activities, power, presence and self-revelation*</a>  
+- Athanasius of Alexandria, *Four Discourses Against the Arians*, Discourse III, Sections 61–64  (~356–361 CE) [https://www.newadvent.org/fathers/28163.htm](https://www.newadvent.org/fathers/28163.htm)
+- Basil of Caesarea, *Against Eunomius*, Book I (~363–365 CE) [https://www.newadvent.org/fathers/2901.htm](https://www.newadvent.org/fathers/2901.htm)
+- Basil of Caesarea, *Letters* (~357–378 CE)
     1. Letter 189, Sections 6–7 [https://www.newadvent.org/fathers/3202189.htm](https://www.newadvent.org/fathers/3202189.htm)
     2. Letter 234, Section 1 [https://www.newadvent.org/fathers/3202234.htm](https://www.newadvent.org/fathers/3202234.htm)
-- Gregory of Nyssa, _Against Eunomius_ (~380–383 CE)
+- Gregory of Nyssa, *Against Eunomius* (~380–383 CE)
     1. Book I [https://www.newadvent.org/fathers/290101.htm](https://www.newadvent.org/fathers/290101.htm)
     2. Book II [https://www.newadvent.org/fathers/290102.htm](https://www.newadvent.org/fathers/290102.htm)
     3. Book III [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290102.htm)
     4. Book III, Part 8 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
-- Gregory of Nyssa, _The Life of Moses_, Book II, Sections 162–164 (~390 CE) [https://www.newadvent.org/fathers/2902.htm](https://www.newadvent.org/fathers/2902.htm)
-- John of Damascus, _An Exact Exposition of the Orthodox Faith_, Chapter 4,8 & 9 (~730 CE) [https://www.newadvent.org/fathers/33041.htm](https://www.newadvent.org/fathers/33041.htm)
+- Gregory of Nyssa, *The Life of Moses*, Book II, Sections 162–164 (~390 CE) [https://www.newadvent.org/fathers/2902.htm](https://www.newadvent.org/fathers/2902.htm)
+- John of Damascus, *An Exact Exposition of the Orthodox Faith*, Chapter 4,8 & 9 (~730 CE) [https://www.newadvent.org/fathers/33041.htm](https://www.newadvent.org/fathers/33041.htm)
 
 <a id="filioque">**Filioque** adds "and the Son" to "HS spirates from the Father"</a> [https://www.newadvent.org/cathen/06073a.htm](https://www.newadvent.org/cathen/06073a.htm)
