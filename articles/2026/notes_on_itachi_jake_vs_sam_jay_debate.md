@@ -11,6 +11,8 @@
 3. [Jay Dyer](https://x.com/JayDyer) - Christian Orthodox
 4. [Sam Shamoun](https://x.com/BruceSaiFun) - Christian (change in denomination at the start of the debate from Catholic to Orthodox on [ADS](#ads))
 
+**Moderator**: [DJ Bolger](https://x.com/DJ__Bolger)
+
 ## Topics
 1. [Trinity](#trinity)
     1. [Metaphysical Challenge](#trinity_meta)
@@ -134,7 +136,20 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 > <a id="n4">**Note 4**</a>: Interestingly [Isaiah 11:2](https://biblehub.com/bsb/isaiah/11.htm#2)<sup>[sefaria](https://www.sefaria.org/Isaiah.11.2?lang=bi)</sup> describes the sevefold Spirits of God, namely Spirit of YHWH, wisdom, understanding, counsel, might, knowledge and fear of YHWH. It raises a question about how to distinguish between descriptions of the Spirit, his attributes, activities and hypostatic identity. It isn't so much as challenging what [Sam](https://x.com/BruceSaiFun) is trying to make a distinction of, nevertheless worth keeping in mind the interpretation of different descriptions. Both [question 1](#q1) and [question 2](#q2) remain unanswered.
 
-[Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008)
+[Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008) > 
+[Itachi](https://x.com/dawahxdialogues) tries to speak and [Sam](https://x.com/BruceSaiFun) says he can't hear even though it is clear what she is saying.  
+
+> **Comment** I suspect this is a cheap jibe because [Itachi](https://x.com/dawahxdialogues) being a female muslim wears a face covering.  
+
+[Itachi](https://x.com/dawahxdialogues) asks as it pertains to the *interpretation* of these verses, where do we get this understanding from prior to 1st century Christianity?  
+[Jay](https://x.com/JayDyer) says **Hebrews**.  
+[Itachi](https://x.com/dawahxdialogues) says so the Jews understand the text?  
+
+[Moderator](https://x.com/DJ__Bolger) says he also cannot hear her.  
+
+> **Comment** I notice they have no earpieces. So we get the audio fine and maybe they are having a an issue hearing each other on stage.  
+
+
 
 ## <a id="tawhid">Tawhid</a>
 
