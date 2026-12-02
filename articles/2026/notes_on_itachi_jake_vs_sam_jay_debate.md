@@ -152,6 +152,13 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > I suspect this is a cheap jibe because [Itachi](https://x.com/dawahxdialogues) being a female muslim wears a face covering.  
 
 [Itachi](https://x.com/dawahxdialogues) asks as it pertains to the *interpretation* of these verses, where do we get this understanding from prior to 1st century Christianity?  
+
+> <a id="q3">**Question 3**</a>  
+> Who supports this interpretation of God being triune prior to 1st century Christianity?  
+
+> **Comment**  
+> This is an excellent question because the whole Christian Trinity concept is a later development from 3-4 century CE and it developed slowly overtime. Even today multiple trinitarian models are proposed to explain away the Logical Problem of the Trinity. I've written something myself that deals with [Epistemology of the Persons of the Trinity and God](https://tictactrinity.github.io/epistemic_problem) according to their models. It leans on the Problem of Indexicals but shifts the focus on what does God or the Persons know.  
+
 [Jay](https://x.com/JayDyer) says **Hebrews**.  
 [Itachi](https://x.com/dawahxdialogues) says so the Jews understand the text?  
 
@@ -161,7 +168,8 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > **Comment**  
 > I notice they have no earpieces. So we get the audio fine and maybe they are having an issue hearing each other on stage.  
 
-
+[Itachi](https://x.com/dawahxdialogues) refines [question 3](#q3) and further asks for a specific name for a Jew that brings this understanding that it was an understanding of a tri-personal God.  
+[Jay](https://x.com/JayDyer) says multiple books written and brings *[Two Powers in Heaven](#alan_tpih)*.
 
 ## <a id="tawhid">Tawhid</a>
 
@@ -209,3 +217,5 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 - John of Damascus, *An Exact Exposition of the Orthodox Faith*, Chapter 4,8 & 9 (~730 CE) [https://www.newadvent.org/fathers/33041.htm](https://www.newadvent.org/fathers/33041.htm)
 
 <a id="filioque">**Filioque** adds "and the Son" to "HS spirates from the Father"</a> [https://www.newadvent.org/cathen/06073a.htm](https://www.newadvent.org/cathen/06073a.htm)
+
+<a id="alan_tpih">Segal, Alan F. *Two Powers in Heaven: Early Rabbinic Reports About Christianity and Gnosticism.* Brill, 1977.</a> [https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf](https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf)
