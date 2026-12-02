@@ -27,45 +27,51 @@
 > The trinity is the Christians teaching that there is one God, who eternally exists as three distinct persons: the Father, the Son and the Holy Spirit. Each person is fully God and they share one divine nature. It is not three gods, and it is not one person wearing three masks.  
 
 ### <a id="trinity_meta">Metaphysical Challenge</a>
-[Timecode 245](https://youtu.be/T8-U3CznyrM?t=245) > 
+[Timecode 245](https://youtu.be/T8-U3CznyrM?t=245)  
 [Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.  
 
 Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [ADS](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
 
-[Timecode 360](https://youtu.be/T8-U3CznyrM?t=360) >
+[Timecode 360](https://youtu.be/T8-U3CznyrM?t=360)  
 [Sam](https://x.com/BruceSaiFun) says that he rejects [ADS](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is on record saying that he does not accept [ADS](#ads).  
 
-[Timecode 421](https://youtu.be/T8-U3CznyrM?t=421) >
+[Timecode 421](https://youtu.be/T8-U3CznyrM?t=421)  
 [Jake](https://x.com/MMetaphysician) points out that there will be a difference in epistemologies even if the Catholics and Orthodox could take part in defending the Trinity together and that for the sake of the debate the positions have to be made clear as to not argue two different ideas of Trinity.  
 
-[Timecode 461](https://youtu.be/T8-U3CznyrM?t=461) > 
+[Timecode 461](https://youtu.be/T8-U3CznyrM?t=461)  
 [Sam](https://x.com/BruceSaiFun) states that in early church their view of the monarchy is biblical and that the Father is the source of the divinity, and the Son and the Spirit eternally *share* in the *essence* of the Father, and **the Father is source without source**.  
 
-> **Comment**: My guess is that this is being done to pre-empt some of the questions that might follow *because* of the difference in the two epistemologies between Catholicism and Orthodoxy. It may also be an honest shift in position.
+> **Comment**  
+> My guess is that this is being done to pre-empt some of the questions that might follow *because* of the difference in the two epistemologies between Catholicism and Orthodoxy. It may also be an honest shift in position.
 
-[Timecode 512](https://youtu.be/T8-U3CznyrM?t=512) > 
+[Timecode 512](https://youtu.be/T8-U3CznyrM?t=512)  
 [Jake](https://x.com/MMetaphysician) raises the question, what is the difference between the Son and the HS apart from creation?  
 
 [Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is *eternally generated Son* of the Father and the other is *eternally spirated Spirit*.  
 
-> <a id="q1">**Question 1**</a>: What does it mean to be *generated* or *spirated*?  
+> <a id="q1">**Question 1**</a>  
+> What does it mean to be *generated* or *spirated*?  
 
-> <a id="q2">**Question 2**</a>: What differentiates *generated* or *spirated*?  
+> <a id="q2">**Question 2**</a>  
+> What differentiates *generated* or *spirated*?  
 
-> <a id="n1">**Note 1**</a>: Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought forth through the act of breathing. So in the absence of any formally specified meaning as per [question 1](#q1), could one say that the Son being generated and the Spirit being spirated amounts to saying that the Son is created and that the breath/wind is breathed out?  
+> <a id="n1">**Note 1**</a>  
+>  Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought forth through the act of breathing. So in the absence of any formally specified meaning as per [question 1](#q1), could one say that the Son being generated and the Spirit being spirated amounts to saying that the Son is created and that the breath/wind is breathed out?  
 
-[Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) > 
+[Timecode 535](https://youtu.be/T8-U3CznyrM?t=535)  
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
 [Jay](https://x.com/JayDyer) says that is the primary way but you could *cash out* other distinctions. When pressed for more, says it coult be a way that the [energies](#energies) and the *triads* move is another way to *technically* distinguish them, because the [energies](#energies) like moving of the Spirit, they proceed from the Father, through the Son and in the Spirit. Says there are other ways, but thats the primary.  
 [Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration?  
 
-> **Comment**: It is touching on [question 2](#q2) in a way to make the distinction stated clearly.  
+> **Comment**  
+> It is touching on [question 2](#q2) in a way to make the distinction stated clearly.  
 
 [Jay](https://x.com/JayDyer) says according to Basil that there is distinction we **know** on the basis of divine revelation, nature of the distinction is unclear. Filial relation between the Father and the Son and no Filial relation between the Father and the HS and that according to Cappadocian fathers it is more mysterious and less revealed about and that would be revealed in the *Eschaton*. Pressed for the meaning of generation and spiration, but repeats what the Cappadocian fathers say. Pressed again on "there is a distinction, but not what the distinction is", responds with that we **know** that there is a distinction, that more is revealed about the relation between the Father and the Son, less about the Father and the HS. Says that is sufficient enough.  
 
-> **Comment**: Both [question 1](#q1) and [question 2](#q2) remain unanswered.  
+> **Comment**  
+> Both [question 1](#q1) and [question 2](#q2) remain unanswered.  
 
-[Timecode 638](https://youtu.be/T8-U3CznyrM?t=638) > 
+[Timecode 638](https://youtu.be/T8-U3CznyrM?t=638)  
 [Jake](https://x.com/MMetaphysician) mentions John of Damascus states that it has been revealed to us that there is a difference but we don't know what the difference is.  
 [Jay](https://x.com/JayDyer) says you're citing Basil.  
 [Jake](https://x.com/MMetaphysician) continues and says that is why Catholic Church appeals to the *[Filioque](#filioque)*.  
@@ -76,10 +82,11 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.  
 [Jake](https://x.com/MMetaphysician) calls it circular, because the distinction is not being made clear.  
   
-> <a id="n2">**Note 2**</a>: Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that *the Son is the Son of the Father*. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to *filiation* restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [question 1](#q1) so this verges into special pleading that *it is distinct because its the Son and not the HS*.  
+> <a id="n2">**Note 2**</a>  
+> Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that *the Son is the Son of the Father*. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to *filiation* restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [question 1](#q1) so this verges into special pleading that *it is distinct because its the Son and not the HS*.  
 
 ### <a id="trinity_revelation">Divine Revelation</a>
-[Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
+[Timecode 794](https://youtu.be/T8-U3CznyrM?t=794)  
 [Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>[sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi)</sup> and **Job 33:4**:  
 [Biblehub](https://biblehub.com/bsb/job/33.htm#4):
 > The Spirit of God has made me,  
@@ -93,7 +100,8 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Sam](https://x.com/BruceSaiFun) wants to address whether the scripture teach the trinity and brings up **Genesis 1**. He attempts to preempt [Paul vs Muhammad](#paul_v_mhmd) topic and says "you will try to say that Muhammad is more consistent with the prophets than Paul". Shifts the question to "Who the God of the Old Testament prophets is?". Says most people want scripture/revelation and not metaphysics and that the question was being *skirted* into metaphysics by opposition. States that he will go to the Quran and Sunnah to make his case.  
 
-> <a id="n3">**Note 3**</a>: [Sam](https://x.com/BruceSaiFun) brings up **Job 33:4** and **Genesis 2:7** when discussing the Spirit as the breath of God. Worth noting here is that **Genesis 2:7** only mentions that ***YHWH Elohim** breathed into the man created from dust through the nostrils* and **Job 33:4** similarly associates the Spirit of God with giving life. **Genesis 2:7** don't quite match [Sam](https://x.com/BruceSaiFun)'s wording and furthermore it does not establish that *the Spirit is the Father's breath in the hypostatic sense* in Orthodox theology. It is simply establishing a relation between God's spirit, God's creative action and the life-giving breath of God.
+> <a id="n3">**Note 3**</a>  
+> [Sam](https://x.com/BruceSaiFun) brings up **Job 33:4** and **Genesis 2:7** when discussing the Spirit as the breath of God. Worth noting here is that **Genesis 2:7** only mentions that ***YHWH Elohim** breathed into the man created from dust through the nostrils* and **Job 33:4** similarly associates the Spirit of God with giving life. **Genesis 2:7** don't quite match [Sam](https://x.com/BruceSaiFun)'s wording and furthermore it does not establish that *the Spirit is the Father's breath in the hypostatic sense* in Orthodox theology. It is simply establishing a relation between God's spirit, God's creative action and the life-giving breath of God.
 >
 > Both passages concern God's life-giving activity so it is not convincing that these passages establish what [Sam](https://x.com/BruceSaiFun) is trying to demonstrate about the Spirit's *spiration*. It is not immediately apparent how they establish the distinction between the Spirit's eternal procession and the Son's eternal generation.
 >
@@ -134,12 +142,14 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Sam](https://x.com/BruceSaiFun) says that we know God is speaking to the *Spirit* and that **Job 33:4** is an echo of **Genesis 1 & 2** noting the quote *"the Spirit of God has made me"*. Says God is not speaking to some *hypothetical angels* that the text never mentions. Finishes by saying **Genesis 1:2** Spirit is already introduced there as being there and active, and that God is speaking to the Spirit, confirmed by Job (in **Job 33:4**), *"the Spirit of God has made me"*. So personally involved in creation and separate from the creation.
 
-> <a id="n4">**Note 4**</a>: Interestingly [Isaiah 11:2](https://biblehub.com/bsb/isaiah/11.htm#2)<sup>[sefaria](https://www.sefaria.org/Isaiah.11.2?lang=bi)</sup> describes the sevefold Spirits of God, namely Spirit of YHWH, wisdom, understanding, counsel, might, knowledge and fear of YHWH. It raises a question about how to distinguish between descriptions of the Spirit, his attributes, activities and hypostatic identity. It isn't so much as challenging what [Sam](https://x.com/BruceSaiFun) is trying to make a distinction of, nevertheless worth keeping in mind the interpretation of different descriptions. Both [question 1](#q1) and [question 2](#q2) remain unanswered.
+> <a id="n4">**Note 4**</a>  
+> Interestingly [Isaiah 11:2](https://biblehub.com/bsb/isaiah/11.htm#2)<sup>[sefaria](https://www.sefaria.org/Isaiah.11.2?lang=bi)</sup> describes the sevefold Spirits of God, namely Spirit of YHWH, wisdom, understanding, counsel, might, knowledge and fear of YHWH. It raises a question about how to distinguish between descriptions of the Spirit, his attributes, activities and hypostatic identity. It isn't so much as challenging what [Sam](https://x.com/BruceSaiFun) is trying to make a distinction of, nevertheless worth keeping in mind the interpretation of different descriptions. Both [question 1](#q1) and [question 2](#q2) remain unanswered.
 
 [Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008) > 
 [Itachi](https://x.com/dawahxdialogues) tries to speak and [Sam](https://x.com/BruceSaiFun) says he can't hear even though it is clear what she is saying.  
 
-> **Comment** I suspect this is a cheap jibe because [Itachi](https://x.com/dawahxdialogues) being a female muslim wears a face covering.  
+> **Comment**  
+> I suspect this is a cheap jibe because [Itachi](https://x.com/dawahxdialogues) being a female muslim wears a face covering.  
 
 [Itachi](https://x.com/dawahxdialogues) asks as it pertains to the *interpretation* of these verses, where do we get this understanding from prior to 1st century Christianity?  
 [Jay](https://x.com/JayDyer) says **Hebrews**.  
@@ -147,7 +157,8 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Moderator](https://x.com/DJ__Bolger) says he also cannot hear her.  
 
-> **Comment** I notice they have no earpieces. So we get the audio fine and maybe they are having a an issue hearing each other on stage.  
+> **Comment**  
+> I notice they have no earpieces. So we get the audio fine and maybe they are having an issue hearing each other on stage.  
 
 
 
