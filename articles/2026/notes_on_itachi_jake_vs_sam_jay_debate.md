@@ -56,7 +56,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > What differentiates *generated* or *spirated*?  
 
 > <a id="n1">**Note 1**</a>  
->  Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought forth through the act of breathing. So in the absence of any formally specified meaning as per [question 1](#q1), could one say that the Son being generated and the Spirit being spirated amounts to saying that the Son is created and that the breath/wind is breathed out?  
+>  Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought forth through the act of breathing. So in the absence of any formally specified meaning as per [question 1](#q1), could one say that the Son being generated and the Spirit being spirated amounts to saying that the Son is created and that the breath/wind is breathed out? If no, what justifies that prohibition?  
 
 [Timecode 535](https://youtu.be/T8-U3CznyrM?t=535)  
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
@@ -84,6 +84,9 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
   
 > <a id="n2">**Note 2**</a>  
 > Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that *the Son is the Son of the Father*. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to *filiation* restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [question 1](#q1) so this verges into special pleading that *it is distinct because its the Son and not the HS*.  
+>
+> Also to be noted that whilst the argument about what is communicable and what is not might be different for the three persons of the trinity, Jesus on the other hand seems to suggest that the label or property of filiation is acquirable by performing cetain actions in [Luke 6:35](https://biblehub.com/bsb/luke/6.htm):  
+>> But love your enemies, do good to them, and lend to them, expecting nothing in return. Then your reward will be great, and you will be sons of the Most High; for He is kind to the ungrateful and wicked.  
 
 ### <a id="trinity_revelation">Divine Revelation</a>
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794)  
