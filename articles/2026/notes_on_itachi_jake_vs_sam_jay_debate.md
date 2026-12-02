@@ -69,9 +69,9 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 ### <a id="trinity_revelation">Divine Revelation</a>
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
-[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Job 33:4](https://biblehub.com/bsb/job/33.htm#4)<sup>([sefaria](https://www.sefaria.org/Job.33.4?lang=bi))</sup> and [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup>. Says you will never find the Spirit to be said to be begotten of the Father rather described as the *breath* of the Father unless we believe that God is a physical being who has physical breath. Gives an explanation from self that the breath comes forth in a unique manner that is different from the Son.  
+[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Job 33:4](https://biblehub.com/bsb/job/33.htm#4)<sup>[sefaria](https://www.sefaria.org/Job.33.4?lang=bi)</sup> and [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>[sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi)</sup>. Says you will never find the Spirit to be said to be begotten of the Father rather described as the *breath* of the Father unless we believe that God is a physical being who has physical breath. Gives an explanation from self that the breath comes forth in a unique manner that is different from the Son.  
 
-> **Comment**: [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup> does not mention the Father, Son or Spirit separately. In verse 7 it only mentions that *YHWH Elohim* breathed into the man created from dust through the nostrils and this is being *assumed* to be the Spirit in Trinity. To support that assumption Job 33:4 is being added. It states:  
+> **Comment**: [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>[sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi)</sup> does not mention the Father, Son or Spirit separately. In verse 7 it only mentions that *YHWH Elohim* breathed into the man created from dust through the nostrils and this is being *assumed* to be the Spirit in Trinity. To support that assumption Job 33:4 is being added. It states:  
 > [Biblehub](https://biblehub.com/bsb/job/33.htm#4):
 >> The Spirit of God has made me,  
 >> and the breath of the Almighty gives me life."
@@ -80,7 +80,15 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 >> The spirit of God formed me;  
 >> The breath of Shaddai sustains me.
 >
-> This adds another issue because the language of Job 33:4 does not match what Orthodoxy says, *that all things were created by the Father, through the Son, in the Holy Spirit*.
+> This adds another issue because the language of Job 33:4 does not match what Orthodoxy says, *that all things were created by the Father, through the Son, in the Holy Spirit*. These verses also don't match [Sam](https://x.com/BruceSaiFun)'s wording.
+
+[Sam](https://x.com/BruceSaiFun) wants to address whether the scripture teach the trinity and brings up [Genesis 1](https://biblehub.com/bsb/genesis/1.htm)<sup>[sefaria](https://www.sefaria.org/Genesis.1?lang=bi)</sup>. He attempts to preempt [Paul vs Muhammad](#paul_v_mhmd) topic and says "you will try to say that Muhammad is more consistent with the prophets than Paul". Shifts the question to "Who the God of the Old testament is?".
+
+## <a id="tawhid">Tawhid</a>
+
+## <a id="paul_v_mhmd">Paul vs Muhammad</a>
+
+## <a id="dilemma">Islamic Dilemma</a>
 
 ## <a id="references">References</a>
 <a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
