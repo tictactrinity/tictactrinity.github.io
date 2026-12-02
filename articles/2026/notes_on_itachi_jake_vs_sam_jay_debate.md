@@ -62,7 +62,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 ### <a id="trinity_revelation">Divine Revelation</a>
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
-[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated.
+[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Job 33:4](https://biblehub.com/bsb/job/33.htm#4)<sup>([sefaria](https://www.sefaria.org/Job.33.4?lang=bi))</sup> and [Genesis 2:7](https://biblehub.com/bsb/genesis/2.htm#7)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup>.
 
 ## References
 <a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
