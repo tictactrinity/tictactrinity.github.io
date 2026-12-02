@@ -21,6 +21,8 @@
 5. [References](#references)
 
 ## <a id="trinity">Trinity</a>
+### Definition
+> The trinity is the Christians teaching that there is one God, who eternally exists as three distinct persons: the Father, the Son and the Holy Spirit. Each person is fully God and they share one divine nature. It is not three gods, and it is not one person wearing three masks.
 ### <a id="trinity_meta">Metaphysical Challenege</a>
 [Timecode 245](https://youtu.be/T8-U3CznyrM?t=245) > 
 [Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.  
@@ -43,9 +45,9 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 [Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is *eternally generated Son* of the Father and the other is *eternally spirated Spirit*.  
 
-> <a id="quest1">**Question 1**</a>What does it mean to be *generated* or *spirated*?  
+> <a id="quest1">**Question 1**</a>: What does it mean to be *generated* or *spirated*?  
 
-> <a id="quest2">**Question 2**</a>What differentiates *generated* or *spirated*?  
+> <a id="quest2">**Question 2**</a>: What differentiates *generated* or *spirated*?  
 
 > <a id="note1">**Note 1**</a>: Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
 
