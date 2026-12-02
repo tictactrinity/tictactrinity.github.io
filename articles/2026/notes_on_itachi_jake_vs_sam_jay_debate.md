@@ -172,12 +172,15 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jay](https://x.com/JayDyer) says multiple books written and brings *[Two Powers in Heaven](#segal_tpih)*, *[The Bodies of God](#sommer)*, multiplicity and the triads in *[Two Gods in Heaven](#schafer_tgih)*. Says todays unbelieving modern Jews admit that there are multiple hypostases in the OT.
 
 > <a id="n5">**Note 5**</a>  
-> Interestingly [Teugels](#teugels_tgih) reviews the *[Two Gods in Heaven](#schafer_tgih)* and concludes binitarianism and not trinity. He says:  
+> Interestingly [Teugels](#teugels_tgih) reviews *[Two Gods in Heaven](#schafer_tgih)* and concludes a form of binitarian God and not a trinitarian one. He says:  
 >> After having read this book no one can still be convinced that binitarianism (the belief that there is more than one divine power) is an invention of Christianity and that it was never found in Judaism, before and after the New Testament.  
-> The book is generally considered to be about binitarianism or two gods/powers in heaven as [Teugels](#teugels_tgih) notes.
+> The book is generally considered to be about binitarianism or two gods/powers in heaven as [Teugels](#teugels_tgih) notes.  
+> **Cambridge Press** themselves have published a [summary](https://assets.cambridge.org/97805215/18727/frontmatter/9780521518727_frontmatter.pdf) for *[The Bodies of God](#sommer)* and mention:  
+>> He uncovers a lost ancient Near Eastern perception of divinity according to which an essential difference between gods and humans was that gods had more than one body and fluid, unbounded selves.  
+> Note that the wording here is of **bodies** and not persons.
 
 > **Comment**  
-> Twe books mention **two**, and not three, so by [Jay](https://x.com/JayDyer)'s earlier argument, it would be a diad and not a triad.
+> I notice that the two of the three books mention **two**, and not **three**, so by [Jay](https://x.com/JayDyer)'s earlier argument, it would be a diad and not a triad.
 
 ## <a id="tawhid">Tawhid</a>
 
