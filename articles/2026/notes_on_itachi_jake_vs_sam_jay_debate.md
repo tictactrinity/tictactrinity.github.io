@@ -84,7 +84,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 [Sam](https://x.com/BruceSaiFun) wants to address whether the scripture teach the trinity and brings up Genesis 1. He attempts to preempt [Paul vs Muhammad](#paul_v_mhmd) topic and says "you will try to say that Muhammad is more consistent with the prophets than Paul". Shifts the question to "Who the God of the Old Testament prophets is?". Says most people want scripture/revelation and not metaphysics and that the question was being *skirted* into metaphysics by opposition. States that he will go to the Quran and Sunnah to make his case.  
 
-[Timecode 915](https://youtu.be/T8-U3CznyrM?t=915)
+[Timecode 915](https://youtu.be/T8-U3CznyrM?t=915) > 
 [Sam](https://x.com/BruceSaiFun) finally brings Genesis 1:1-2 up for discussion.  
 [Biblehub](https://biblehub.com/bsb/genesis/1.htm):
 > In the beginning God created the heavens and the earth.  
@@ -95,6 +95,26 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 > When God began to create heaven and earth—  
 >  
 > the earth being unformed and void, with darkness over the surface of the deep and a wind from God sweeping over the water—
+
+[Sam](https://x.com/BruceSaiFun) says that the verb **hovering** is also used in Deuteronomy 32:11:  
+[Biblehub](https://biblehub.com/deuteronomy/32-11.htm):  
+> As an eagle stirs up its nest  
+> and hovers over its young,  
+> He spread His wings to catch them  
+> and carried them on His pinions.
+
+[Sefaria](https://www.sefaria.org/Deuteronomy.32.11?lang=bi):  
+> Like an eagle who rouses its nestlings,  
+> Gliding down to its young,  
+> So did God spread wings and take them,  
+> Bear them along on pinions;
+
+[Sam](https://x.com/BruceSaiFun) says that this **hovering** is something active and conscientious, the *Spirit* is not simply a force but *personally* involved in creation. Bring up Genesis 1:26:  
+[Biblehub](https://biblehub.com/bsb/genesis/1.htm#26):  
+> Then God said, “Let Us make man in Our image, after Our likeness, to rule over the fish of the sea and the birds of the air, over the livestock, and over all the earth itselfd and every creature that crawls upon it.”
+
+[Sefaria](https://www.sefaria.org/Genesis.1.26?lang=bi):  
+> And God said, “Let us make humankind in our image, after our likeness. They shall rule the fish of the sea, the birds of the sky, the cattle, the whole earth, and all the creeping things that creep on earth.”
 
 
 
