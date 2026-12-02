@@ -2,8 +2,8 @@
 
 **Author**: Fasih Rana  
 **Date**: 2026-Dec-1  
-**Note**: This is not a transcript, only notable things participants have said.  
-**Link**: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)
+**Link**: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)  
+**Note**: This is not a transcript, only notable things participants have said. _Comments_ and _Notes_ are from the author and not part of the debate.  
 
 ## Debate Participants
 1. [Itachi](https://x.com/dawahxdialogues) - Muslim Sunni
@@ -58,11 +58,11 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.  
 [Jake](https://x.com/MMetaphysician) calls it circular, because the distinction is not being made clear.  
   
-<a id="note2">**Note 2**</a>: Saying filiation is not sufficient as it would just be derivative of the word **Son** itself. So the terms remain unspecified in meaning as per [note 1](#note1) so this is now verging into special pleading that _it is different because its the Son and not the HS_.  
+<a id="note2">**Note 2**</a>: Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that _the Son is the Son of the Father_. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to _filiation_ restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [note 1](#note1) so this verges into special pleading that _it is distinct because its the Son and not the HS_.  
 
 ### <a id="trinity_revelation">Divine Revelation</a>
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
-[Sam](https://x.com/BruceSaiFun) 
+[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated.
 
 ## References
 <a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
