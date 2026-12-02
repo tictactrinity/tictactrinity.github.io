@@ -145,7 +145,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > <a id="n4">**Note 4**</a>  
 > Interestingly [Isaiah 11:2](https://biblehub.com/bsb/isaiah/11.htm#2)<sup>[sefaria](https://www.sefaria.org/Isaiah.11.2?lang=bi)</sup> describes the sevefold Spirits of God, namely Spirit of YHWH, wisdom, understanding, counsel, might, knowledge and fear of YHWH. It raises a question about how to distinguish between descriptions of the Spirit, his attributes, activities and hypostatic identity. It isn't so much as challenging what [Sam](https://x.com/BruceSaiFun) is trying to make a distinction of, nevertheless worth keeping in mind the interpretation of different descriptions. Both [question 1](#q1) and [question 2](#q2) remain unanswered.
 
-[Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008) > 
+[Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008)  
 [Itachi](https://x.com/dawahxdialogues) tries to speak and [Sam](https://x.com/BruceSaiFun) says he can't hear even though it is clear what she is saying.  
 
 > **Comment**  
@@ -155,6 +155,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jay](https://x.com/JayDyer) says **Hebrews**.  
 [Itachi](https://x.com/dawahxdialogues) says so the Jews understand the text?  
 
+[Timecode 1031](https://youtu.be/T8-U3CznyrM?t=1031)  
 [Moderator](https://x.com/DJ__Bolger) says he also cannot hear her.  
 
 > **Comment**  
