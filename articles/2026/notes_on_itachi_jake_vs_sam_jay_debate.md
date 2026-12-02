@@ -1,8 +1,8 @@
 # [Articles](/articles) > [2026](/articles/2026) > Notes on the debate between Itachi and Jake Brancatella vs Jay Dyer and Sam Shamoun
 
 Author: Fasih Rana  
-Date: 2026-Dec-1
-Note: This is not a transcript, only notable things participants have said.
+Date: 2026-Dec-1  
+Note: This is not a transcript, only notable things participants have said.  
 Link: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)
 
 ## Debate Participants
