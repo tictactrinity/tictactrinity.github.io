@@ -82,7 +82,21 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 >
 > This adds another issue because the language of Job 33:4 does not match what Orthodoxy says, *that all things were created by the Father, through the Son, in the Holy Spirit*. These verses also don't match [Sam](https://x.com/BruceSaiFun)'s wording and furthermore it does not establish that *the Spirit is the Father's breath in the hypostatic sense* in Orthodox theology. It is simply establishing a relation between God's spirit, God's creative action and the life-giving breath of God.
 
-[Sam](https://x.com/BruceSaiFun) wants to address whether the scripture teach the trinity and brings up [Genesis 1](https://biblehub.com/bsb/genesis/1.htm)<sup>[sefaria](https://www.sefaria.org/Genesis.1?lang=bi)</sup>. He attempts to preempt [Paul vs Muhammad](#paul_v_mhmd) topic and says "you will try to say that Muhammad is more consistent with the prophets than Paul". Shifts the question to "Who the God of the Old Testament prophets is?". Says most people want scripture and not metaphysics and that the question was being *skirted* into metaphysics by opposition.
+[Sam](https://x.com/BruceSaiFun) wants to address whether the scripture teach the trinity and brings up Genesis 1. He attempts to preempt [Paul vs Muhammad](#paul_v_mhmd) topic and says "you will try to say that Muhammad is more consistent with the prophets than Paul". Shifts the question to "Who the God of the Old Testament prophets is?". Says most people want scripture/revelation and not metaphysics and that the question was being *skirted* into metaphysics by opposition. States that he will go to the Quran and Sunnah to make his case.  
+
+[Timecode 915](https://youtu.be/T8-U3CznyrM?t=915)
+[Sam](https://x.com/BruceSaiFun) finally brings Genesis 1:1-2 up for discussion.  
+[Biblehub](https://biblehub.com/bsb/genesis/1.htm):
+> In the beginning God created the heavens and the earth.  
+>  
+> Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters.
+
+[Sefaria](https://www.sefaria.org/Genesis.1?lang=bi):
+> When God began to create heaven and earth—  
+>  
+> the earth being unformed and void, with darkness over the surface of the deep and a wind from God sweeping over the water—
+
+
 
 ## <a id="tawhid">Tawhid</a>
 
