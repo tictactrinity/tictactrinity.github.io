@@ -11,7 +11,7 @@ Link: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watc
 3. [Jay Dyer](https://x.com/JayDyer) - Christian Orthodox
 4. [Sam Shamoun](https://x.com/BruceSaiFun) - Christian (change in denomination at the start of the debate from Catholic to Orthodox on [ADS](#ads))
 
-## Table
+## Topics
 1. [Trinity](#trinity)
 
 ## <a id="trinity">Trinity</a>
@@ -34,11 +34,12 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 [Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is _eternally generated Son_ of the Father and the other is _eternally spirated Spirit_.  
 
-**Note 1**: What does it mean to be _generated_ or _spirated_? Generated generally means to bring into existence, produced or created. _Spirated_ generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
+<a id="note1">**Note 1**</a>: What does it mean to be _generated_ or _spirated_? Generated generally means to bring into existence, produced or created. _Spirated_ generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
 
 [Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) > 
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
-[Jay](https://x.com/JayDyer) says that is the primary way but you could _cash out_ other distinctions. When pressed for more, says **procession fo the [energies](#energies)** 
+[Jay](https://x.com/JayDyer) says that is the primary way but you could _cash out_ other distinctions. When pressed for more, says it coult be a way that the [energies](#energies) and the _triads_ move is another way to _technically_ distinguish them, because the [energies](#energies) like moving of the Spirit, they proceed from the Father, through the Son and in the Spirit. Says there are other ways, but thats the primary.  
+[Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration? (Touching on [note 1](#note1) in a way to make the distinction stated clearly)  
 
 ## References
 <a id="ads">[ADS]</a> Absolute Divine Simplicity  
@@ -66,7 +67,7 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
     4. Book III, Part 8, sections 1–4 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
     
 <a id="energies">[Divine Energies]</a> An Orthodox Position regarding _God's uncreated activities, power, presence and self-revelation_
-- Athanasius of Alexandria, _Four Discourses Against the Arians_, Discourse III, Sections 61–64  (~356–361 CE) [https://www.newadvent.org/fathers/28163.htm](https://www.newadvent.org/fathers/28163.htm) 
+- Athanasius of Alexandria, _Four Discourses Against the Arians_, Discourse III, Sections 61–64  (~356–361 CE) [https://www.newadvent.org/fathers/28163.htm](https://www.newadvent.org/fathers/28163.htm)
 - Basil of Caesarea, _Against Eunomius_, Book I (~363–365 CE) [https://www.newadvent.org/fathers/2901.htm](https://www.newadvent.org/fathers/2901.htm)
 - Basil of Caesarea, _Letters_ (~357–378 CE)
     1. Letter 189, Sections 6–7 [https://www.newadvent.org/fathers/3202189.htm](https://www.newadvent.org/fathers/3202189.htm)
@@ -76,6 +77,5 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
     2. Book II [https://www.newadvent.org/fathers/290102.htm](https://www.newadvent.org/fathers/290102.htm)
     3. Book III [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290102.htm)
     4. Book III, Part 8 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
-- Gregory of Nyssa, _The Life of Moses_, Book II, Sections 162–164 (~390 CE) [https://www.newadvent.org/fathers/2902.htm](https://www.newadvent.org/fathers/2902.htm) 
-- John of Damascus, _An Exact Exposition of the Orthodox Faith_, Chapter 4,8 & 9 (~730 CE) [https://www.newadvent.org/fathers/33041.htm](https://www.newadvent.org/fathers/33041.htm) 
-
+- Gregory of Nyssa, _The Life of Moses_, Book II, Sections 162–164 (~390 CE) [https://www.newadvent.org/fathers/2902.htm](https://www.newadvent.org/fathers/2902.htm)
+- John of Damascus, _An Exact Exposition of the Orthodox Faith_, Chapter 4,8 & 9 (~730 CE) [https://www.newadvent.org/fathers/33041.htm](https://www.newadvent.org/fathers/33041.htm)
