@@ -187,6 +187,17 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > **Comment**  
 > I notice that the two of the three books mention **two**, and not **three**, so by [Jay](https://x.com/JayDyer)'s earlier argument, it would be a diad and not a triad, even at the conceptual level for these two books. While *[The Bodies of God](#sommer)* does not use **persons** terminology and uses **bodies**, which sounds closer to Hindu **avatars** as there is no limit or *embodiments* the same as no limit to *reincarnations* in Hindu religions. [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) remains unanswered as no name has been mentioned that is a believing Jew by [Jay](https://x.com/JayDyer)'s own admission.
 
+[Itachi](https://x.com/dawahxdialogues) points out that is not what she asked.  
+[Jay](https://x.com/JayDyer) says they cite scholarly sources.
+
+> **Comment**  
+> In his answer he did not himself cite those sources.
+
+[Jay](https://x.com/JayDyer) says [Rabbi Akiva](#akiva) and *others*.  
+[Itachi](https://x.com/dawahxdialogues) points out *two powers in heaven* as noted [above](#5). She asks *"does that mean three persons one God?"*  
+[Sam](https://x.com/BruceSaiFun) says "yes".
+[Jay](https://x.com/JayDyer) says he didn't argue that.
+
 ## <a id="tawhid">Tawhid</a>
 
 ## <a id="paul_v_mhmd">Paul vs Muhammad</a>
@@ -241,3 +252,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 <a id="schafer_tgih">**Schäfer, Peter.** *Two Gods in Heaven: Jewish Concepts of God in Antiquity.* Princeton University Press, 2020.</a> 
 
 <a id="teugels_tgih">**Teugels, Lieve M.** *“Two Gods in Heaven: Jewish Concepts of God in Antiquity, Written by Peter Schäfer and Translated by Allison Brown.”* Journal for the Study of Judaism, vol. 52, no. 1, 2021, pp. 141–143. [https://doi.org/10.1163/15700631-12511287](https://doi.org/10.1163/15700631-12511287) .</a>
+
+<a id="akiva">**Rabbi Akiva** (~50-135 CE) - Interpretation of Daniel 7</a>  
+- *Chagiga 14a*, Babylonian Talmud (~450-550 CE) [https://www.sefaria.org/Chagigah.14a?lang=bi](https://www.sefaria.org/Chagigah.14a?lang=bi)
+- *Sanhedrin 38b*, Babylonian Talmud (~450-550 CE) [https://www.sefaria.org/Sanhedrin.38b?lang=bi](https://www.sefaria.org/Sanhedrin.38b?lang=bi)
