@@ -116,7 +116,11 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Sefaria](https://www.sefaria.org/Genesis.1.26?lang=bi):
 > And God said, “Let us make humankind in our image, after our likeness. They shall rule the fish of the sea, the birds of the sky, the cattle, the whole earth, and all the creeping things that creep on earth.”
 
+[Itachi](https://x.com/dawahxdialogues) tried to say lets take it one by one but [Sam](https://x.com/BruceSaiFun) said he wants to finish his point.  
 
+[Sam](https://x.com/BruceSaiFun) Says that we know God is speaking to the *Spirit* and that Job 33:4 is an echo of Genesis 1 & 2 noting the quote *"the Spirit of God has made me"*. Says God is not speaking to some *hypothetical angels* that the text never mentions. Finishes by saying Genesis 1:2 Spirit is already introduced there as being there and active, and that God is speaking to the Spirit, confirmed by Job, *"the Spirit of God has made me"*. So personally involved in creation and separate from the creation.
+
+> <a id="note4">**Note 4**</a>: 
 
 ## <a id="tawhid">Tawhid</a>
 
