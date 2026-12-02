@@ -52,7 +52,8 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Jake](https://x.com/MMetaphysician) pressed that the distinction is still not clear.  
 [Jay](https://x.com/JayDyer) says if something is revealed as distinct, then I don't have to know the nature of that thing to know that it is distinct because they share a common nature. Says the difference is in the hypostatic properties that the three have of their own so one is not the other two and that is enough to have a distinction. Not knowing the nature does not equate to it being a distinction.  
 [Jake](https://x.com/MMetaphysician) presses that its not that there isn't a distinction, the question is what is the distinction. Using separate terms like generation and spiration does not answer that question.
-[Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.
+[Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.  
+  
 <a id="note2">**Note 2**</a>: Saying filiation is not sufficient as it would just be derivative of the word **Son** itself. So the terms remain unspecified in meaning as per [note 1](#note1) so this is now verging into special pleading that _it is different because its the Son and not the HS_.
 
 ## References
