@@ -15,6 +15,10 @@
 1. [Trinity](#trinity)
     1. [Metaphysical Challenge](#trinity_meta)
     2. [Divine Revelation](#trinity_revelation)
+2. [Tawhid](#tawhid)
+3. [Paul vs Muhammad](#paul_v_mhmd)
+4. [Islamic Dilemma](#dilemma)
+[References](#references)
 
 ## <a id="trinity">Trinity</a>
 ### <a id="trinity_meta">Metaphysical Challenege</a>
@@ -43,8 +47,11 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
 [Jay](https://x.com/JayDyer) says that is the primary way but you could _cash out_ other distinctions. When pressed for more, says it coult be a way that the [energies](#energies) and the _triads_ move is another way to _technically_ distinguish them, because the [energies](#energies) like moving of the Spirit, they proceed from the Father, through the Son and in the Spirit. Says there are other ways, but thats the primary.  
 [Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration?  
+
 **Comment**: It is touching on [note 1](#note1) in a way to make the distinction stated clearly.  
+
 [Jay](https://x.com/JayDyer) says according to Basil that there is distinction we **know** on the basis of divine revelation, nature of the distinction is unclear. Filial relation between the Father and the Son and no Filial relation between the Father and the HS and that according to Capadoccian fathers it is more mysterious and less revealed about and that would be revealed in the _Escahton_. Pressed for the meaning of generation and spiration, but repeats what the Capadoccian fathers say. Pressed again on "there is a distinction, but not what the distinction is", responds with that we **know** that there is a distinction, that more is revealed about the relation between the Father and the Son, less about the Father and the HS. Says that is sufficient enough.  
+
 **Comment**: [Note 1](#note1) remains unanswered.  
 
 [Timecode 638](https://youtu.be/T8-U3CznyrM?t=638) > 
@@ -62,9 +69,20 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 
 ### <a id="trinity_revelation">Divine Revelation</a>
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) > 
-[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Job 33:4](https://biblehub.com/bsb/job/33.htm#4)<sup>([sefaria](https://www.sefaria.org/Job.33.4?lang=bi))</sup> and [Genesis 2:7](https://biblehub.com/bsb/genesis/2.htm#7)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup>.
+[Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Job 33:4](https://biblehub.com/bsb/job/33.htm#4)<sup>([sefaria](https://www.sefaria.org/Job.33.4?lang=bi))</sup> and [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup>. Says you will never find the Spirit to be said to be begotten of the Father rather described as the _breath_ of the Father unless we believe that God is a physical being who has physical breath. Gives an explanation from self that the breath comes forth in a unique manner that is different from the Son.  
 
-## References
+**Comment**: [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>([sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi))</sup> does not mention the Father, Son or Spirit separately. In verse 7 it only mentions that _YHWH Elohim_ breathed into the man created from dust through the nostrils and this is being _assumed_ to be the Spirit in Trinity. To support that assumption Job 33:4 is being added. It states:
+[Biblehub](https://biblehub.com/bsb/job/33.htm#4):
+> The Spirit of God has made me,
+> and the breath of the Almighty gives me life."
+
+[Sefaria](https://www.sefaria.org/Job.33.4?lang=bi):
+> The spirit of God formed me;
+> The breath of Shaddai sustains me.
+
+This adds another issue because the language of Job 33:4 does not match what Orthodoxy says, that all things were created by the Father, through the Son, in the Holy Spirit.
+
+## <a id="references">References</a>
 <a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
 - Augustine of Hippo, _The City of God_, Book XI, Chapter 10 (~413-426 CE) [https://www.newadvent.org/fathers/120111.htm](https://www.newadvent.org/fathers/120111.htm)
 - Thomas Aquinas, _Summa Theologiae_, Part I, Question 3 (1265-1273 CE) [https://www.newadvent.org/summa/1003.htm](https://www.newadvent.org/summa/1003.htm)
