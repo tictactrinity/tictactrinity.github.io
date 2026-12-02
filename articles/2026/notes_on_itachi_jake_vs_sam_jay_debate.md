@@ -47,8 +47,8 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
 [Timecode 638](https://youtu.be/T8-U3CznyrM?t=638) > 
 [Jake](https://x.com/MMetaphysician) mentions John of Damascus states that it has been revealed to us that there is a difference but we don't know what the difference is.  
 [Jay](https://x.com/JayDyer) says you're citing Basil.  
-[Jake](https://x.com/MMetaphysician) continues and says that is why Catholic Church appeals to the _Filioque_ (which basically adds "and the Son" to "HS spirates from the Father").  
-[Jay](https://x.com/JayDyer) disagrees that its relevant appealing to revelation that the Son is the Son, the HS is not a Son and that the filioque does nothing to aid it except creating a Diad of two people being a single cause _which doesn't make any sense_. Capadoccians laid out that a hypostatic property cannot be communicated to other persons. Can't be two/dual causes which would subordinate the HS by not giving it the _same power that the Father and the Son have toegther_.  
+[Jake](https://x.com/MMetaphysician) continues and says that is why Catholic Church appeals to the _[Filioque](#filioque)_.  
+[Jay](https://x.com/JayDyer) disagrees that its relevant appealing to revelation that the Son is the Son, the HS is not a Son and that the (filioque)[#filioque] does nothing to aid it except creating a Diad of two people being a single cause _which doesn't make any sense_. Capadoccians laid out that a hypostatic property cannot be communicated to other persons. Can't be two/dual causes which would subordinate the HS by not giving it the _same power that the Father and the Son have toegther_.  
 [Jake](https://x.com/MMetaphysician) pressed that the distinction is still not clear.  
 [Jay](https://x.com/JayDyer) says if something is revealed as distinct, then I don't have to know the nature of that thing to know that it is distinct because they share a common nature. Says the difference is in the hypostatic properties that the three have of their own so one is not the other two and that is enough to have a distinction. Not knowing the nature does not equate to it being a distinction.  
 [Jake](https://x.com/MMetaphysician) presses that its not that there isn't a distinction, the question is what is the distinction. Using separate terms like generation and spiration does not answer that question.
@@ -93,3 +93,5 @@ Further admits Sam being Catholic, he would be a materially and not a recalcitra
     4. Book III, Part 8 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
 - Gregory of Nyssa, _The Life of Moses_, Book II, Sections 162–164 (~390 CE) [https://www.newadvent.org/fathers/2902.htm](https://www.newadvent.org/fathers/2902.htm)
 - John of Damascus, _An Exact Exposition of the Orthodox Faith_, Chapter 4,8 & 9 (~730 CE) [https://www.newadvent.org/fathers/33041.htm](https://www.newadvent.org/fathers/33041.htm)
+
+<a id="filioque">**Filioque** adds "and the Son" to "HS spirates from the Father"</a> [https://www.newadvent.org/cathen/06073a.htm](https://www.newadvent.org/cathen/06073a.htm)
