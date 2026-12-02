@@ -18,7 +18,7 @@
 2. [Tawhid](#tawhid)
 3. [Paul vs Muhammad](#paul_v_mhmd)
 4. [Islamic Dilemma](#dilemma)
-[References](#references)
+5. [References](#references)
 
 ## <a id="trinity">Trinity</a>
 ### <a id="trinity_meta">Metaphysical Challenege</a>
