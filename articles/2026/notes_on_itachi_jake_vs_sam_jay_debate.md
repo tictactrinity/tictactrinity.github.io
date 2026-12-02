@@ -198,12 +198,21 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Jay](https://x.com/JayDyer) says [Rabbi Akiva](#akiva) and *others*.  
 [Itachi](https://x.com/dawahxdialogues) points out *two powers in heaven* as noted [above](#5). She asks *"does that mean three persons one God?"*  
-[Sam](https://x.com/BruceSaiFun) says "yes".  
-[Jay](https://x.com/JayDyer) says he didn't argue that.  
-[Itachi](https://x.com/dawahxdialogues) repeats the question and [Jay](https://x.com/JayDyer) is saying that he is giving an example of modern day Jews. [Itachi](https://x.com/dawahxdialogues) says she didn't ask for an example but [Jay](https://x.com/JayDyer) insists that she did.
+[Sam](https://x.com/BruceSaiFun) says "yes" and [Jay](https://x.com/JayDyer) says he didn't argue that.  
+[Itachi](https://x.com/dawahxdialogues) repeats the question and [Jay](https://x.com/JayDyer) is saying that he is giving an example of modern day Jews. [Itachi](https://x.com/dawahxdialogues) says she didn't ask for an example but [Jay](https://x.com/JayDyer) insists that she did and questions if giving first and last name is an example.
+
+> <a id="n6">**Note 6**</a>
+> [Rabbi Akiva](#akiva) gives an exegesis of [Daniel](https://biblehub.com/bsb/daniel/7.htm)<sup>[sefaria](https://www.sefaria.org/Daniel.7?lang=bi)</sup> and acknowledges two powers in heaven but not the formulation nor concession for post-Jesus trinitarian belief and doctrine.
+
+[Timecode 1128](https://youtu.be/T8-U3CznyrM?t=11298)  
+[Sam](https://x.com/BruceSaiFun) says that [Itachi](https://x.com/dawahxdialogues) is skirting the issue by posing this [question](#q3) and says that he went to the canon of the Jews to show a plurality and "you ran from it" to "which hypothetical group of Jews that existed before Christ believed in a tri-personal \[God\]". Reistates that he went to the canon of the scriptures to demonstrate plurality, says "you ran from the exegesis" because you "guys" can't do the exegesis of the text and complains that he is being asked to name a "hypothetical group of Jews". Says they don't have all the writing of the Jews prior to Christ, the ones that do survive from prior demonstrate that "they were not muslims and didn't affirm [tawhid](#tawhid)" and says that when it comes to [tawhid](#tawhid) he will use the Quran to prove that the Spirit is God and not Gabriel.
 
 > **Comment**  
-> [Itachi](https://x.com/dawahxdialogues) did not ask for modern day Jews that believe it, she asked for prior to 1st century Christians as noted in [question 3](#q3).  
+> [Itachi](https://x.com/dawahxdialogues) is right that she did not ask for modern day disbelieving Jews that talk about it, she asked for prior to 1st century Christians as noted in [question 3](#q3). Since [Sam](https://x.com/BruceSaiFun) is quoting scripture from *Jewish canon*, it is appropriate to ask for an understanding from Jewish sources. [Jay](https://x.com/JayDyer) does provide a name, but it doess not support tri-personal understanding or belief of God. [Sam](https://x.com/BruceSaiFun) is posturing again and pre-empting the next topic and trying to get a jab in. The question has not been asked to demonstrated that they were **not** practicing [tawhid](#tawhid).  
+
+[Timecode 1189](https://youtu.be/T8-U3CznyrM?t=1189)  
+[Moderator](https://x.com/DJ__Bolger) intervenes and says that we are not debating [tawhid](#tawhid) yet.  
+
 
 
 ## <a id="tawhid">Tawhid</a>
