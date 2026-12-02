@@ -218,4 +218,4 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 <a id="filioque">**Filioque** adds "and the Son" to "HS spirates from the Father"</a> [https://www.newadvent.org/cathen/06073a.htm](https://www.newadvent.org/cathen/06073a.htm)
 
-<a id="alan_tpih">Segal, Alan F. *Two Powers in Heaven: Early Rabbinic Reports About Christianity and Gnosticism.* Brill, 1977.</a> [https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf](https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf)
+<a id="alan_tpih">**Segal, Alan F.** *Two Powers in Heaven: Early Rabbinic Reports About Christianity and Gnosticism.* Brill, 1977.</a> [https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf](https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf)
