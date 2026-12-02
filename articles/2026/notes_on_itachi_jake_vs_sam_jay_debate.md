@@ -169,7 +169,15 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > I notice they have no earpieces. So we get the audio fine and maybe they are having an issue hearing each other on stage.  
 
 [Itachi](https://x.com/dawahxdialogues) refines [question 3](#q3) and further asks for a specific name for a Jew that brings this understanding that it was an understanding of a tri-personal God.  
-[Jay](https://x.com/JayDyer) says multiple books written and brings *[Two Powers in Heaven](#alan_tpih)*.
+[Jay](https://x.com/JayDyer) says multiple books written and brings *[Two Powers in Heaven](#segal_tpih)*, *[The Bodies of God](#sommer)*, multiplicity and the triads in *[Two Gods in Heaven](#schafer_tgih)*. Says todays unbelieving modern Jews admit that there are multiple hypostases in the OT.
+
+> <a id="n5">**Note 5**</a>  
+> Interestingly [Teugels](#teugels_tgih) reviews the *[Two Gods in Heaven](#schafer_tgih)* and concludes binitarianism and not trinity. He says:  
+>> After having read this book no one can still be convinced that binitarianism (the belief that there is more than one divine power) is an invention of Christianity and that it was never found in Judaism, before and after the New Testament.  
+> The book is generally considered to be about binitarianism or two gods/powers in heaven as [Teugels](#teugels_tgih) notes.
+
+> **Comment**  
+> Twe books mention **two**, and not three, so by [Jay](https://x.com/JayDyer)'s earlier argument, it would be a diad and not a triad.
 
 ## <a id="tawhid">Tawhid</a>
 
@@ -218,4 +226,10 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 <a id="filioque">**Filioque** adds "and the Son" to "HS spirates from the Father"</a> [https://www.newadvent.org/cathen/06073a.htm](https://www.newadvent.org/cathen/06073a.htm)
 
-<a id="alan_tpih">**Segal, Alan F.** *Two Powers in Heaven: Early Rabbinic Reports About Christianity and Gnosticism.* Brill, 1977.</a> [https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf](https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf)
+<a id="segal_tpih">**Segal, Alan F.** *Two Powers in Heaven: Early Rabbinic Reports About Christianity and Gnosticism.* Brill, 1977.</a> [https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf](https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf)
+
+<a id="sommer_tbog">**Sommer, Benjamin D.** *The Bodies of God and the World of Ancient Israel.* Cambridge University Press, 2009.</a> [https://archive.org/details/bodiesofgodworld0000somm](https://archive.org/details/bodiesofgodworld0000somm)
+
+<a id="schafer_tgih">**Schäfer, Peter.** *Two Gods in Heaven: Jewish Concepts of God in Antiquity.* Princeton University Press, 2020.</a> 
+
+<a id="teugels_tgih">**Teugels, Lieve M.** *“Two Gods in Heaven: Jewish Concepts of God in Antiquity, Written by Peter Schäfer and Translated by Allison Brown.”* Journal for the Study of Judaism, vol. 52, no. 1, 2021, pp. 141–143. [https://doi.org/10.1163/15700631-12511287](https://doi.org/10.1163/15700631-12511287) .</a>
