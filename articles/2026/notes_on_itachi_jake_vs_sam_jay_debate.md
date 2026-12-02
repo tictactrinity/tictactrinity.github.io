@@ -22,12 +22,13 @@
 
 ## <a id="trinity">Trinity</a>
 ### Definition
-> The trinity is the Christians teaching that there is one God, who eternally exists as three distinct persons: the Father, the Son and the Holy Spirit. Each person is fully God and they share one divine nature. It is not three gods, and it is not one person wearing three masks.
+> The trinity is the Christians teaching that there is one God, who eternally exists as three distinct persons: the Father, the Son and the Holy Spirit. Each person is fully God and they share one divine nature. It is not three gods, and it is not one person wearing three masks.  
+
 ### <a id="trinity_meta">Metaphysical Challenege</a>
 [Timecode 245](https://youtu.be/T8-U3CznyrM?t=245) > 
 [Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.  
 
-Further admits Sam being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [ADS](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
+Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [ADS](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
 
 [Timecode 360](https://youtu.be/T8-U3CznyrM?t=360) >
 [Sam](https://x.com/BruceSaiFun) says that he rejects [ADS](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is on record saying that he does not accept [ADS](#ads).  
