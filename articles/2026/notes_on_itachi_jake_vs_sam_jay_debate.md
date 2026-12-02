@@ -50,7 +50,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 > <a id="quest2">**Question 2**</a>: What differentiates *generated* or *spirated*?  
 
-> <a id="note1">**Note 1**</a>: Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought fourth through the act of breathing. Saying that the Son is generated and the Spirit is spirated is the same as saying the Son is created and that the breath/wind is breathed out.  
+> <a id="note1">**Note 1**</a>: Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought fourth through the act of breathing. So in the absence of any formally specified meaning as per [question 1](#quest1), could one say that the Son being generated and the Spirit being spirated amounts to saying that the Son is created and that the breath/wind is breathed out?  
 
 [Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) > 
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
