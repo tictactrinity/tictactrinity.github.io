@@ -9,7 +9,7 @@
 1. [Itachi](https://x.com/dawahxdialogues) - Muslim Sunni
 2. [Jake Brancatella](https://x.com/MMetaphysician) - Muslim Sunni
 3. [Jay Dyer](https://x.com/JayDyer) - Christian Orthodox
-4. [Sam Shamoun](https://x.com/BruceSaiFun) - Christian (change in denomination at the start of the debate from Catholic to Orthodox on [ADS](#ads))
+4. [Sam Shamoun](https://x.com/BruceSaiFun) - Christian (change in denomination at the start of the debate from Catholic to Orthodox on [ADS](#ads) [^ADS])
 
 **Moderator**: [DJ Bolger](https://x.com/DJ__Bolger)
 
@@ -217,7 +217,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Timecode 1189](https://youtu.be/T8-U3CznyrM?t=1189)  
 [Moderator](https://x.com/DJ__Bolger) intervenes and says that we are not debating [tawhid](#tawhid) yet.  
-[Itachi](https://x.com/dawahxdialogues) says that [Sam](https://x.com/BruceSaiFun) correctly identified that pre-1st century surviving Jewish text do not affirm ==tri-personal deity that are co-equal and co-equal== and asks if this is correct. Both opponents try to say something, but she askes if this is correct or incorrect?  
+[Itachi](https://x.com/dawahxdialogues) says that [Sam](https://x.com/BruceSaiFun) correctly identified that pre-1st century surviving Jewish text do not affirm *tri-personal deity that are co-equal and co-equal* and asks if this is correct. Both opponents try to say something, but she askes if this is correct or incorrect?  
 [Sam](https://x.com/BruceSaiFun) says it is incorrect.  
 [Jay](https://x.com/JayDyer) says the texts themselves argue for the position.  
 [Itachi](https://x.com/dawahxdialogues) where do you get the interpretation for that text?  
@@ -233,11 +233,12 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 ## <a id="dilemma">Islamic Dilemma</a>
 
 ## <a id="references">References</a>
-<a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
-- Augustine of Hippo, *The City of God*, Book XI, Chapter 10 (~413-426 CE) [https://www.newadvent.org/fathers/120111.htm](https://www.newadvent.org/fathers/120111.htm)
-- Thomas Aquinas, *Summa Theologiae*, Part I, Question 3 (1265-1273 CE) [https://www.newadvent.org/summa/1003.htm](https://www.newadvent.org/summa/1003.htm)
-- Thomas Joseph White, *OP, Vatican* (undated) [https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html)
-- Jay Dyer, *Roman Catholic Absolute Divine Simplicity Refuted* (published: 2018-Sept-21, updated: 2019-Nov-23) [https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/](https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/)
+[^ADS]
+    <a id="ads">**Absolute Divine Simplicity (ADS)**</a>  
+    - Augustine of Hippo, *The City of God*, Book XI, Chapter 10 (~413-426 CE) [https://www.newadvent.org/fathers/120111.htm](https://www.newadvent.org/fathers/120111.htm)
+    - Thomas Aquinas, *Summa Theologiae*, Part I, Question 3 (1265-1273 CE) [https://www.newadvent.org/summa/1003.htm](https://www.newadvent.org/summa/1003.htm)
+    - Thomas Joseph White, *OP, Vatican* (undated) [https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html)
+    - Jay Dyer, *Roman Catholic Absolute Divine Simplicity Refuted* (published: 2018-Sept-21, updated: 2019-Nov-23) [https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/](https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/)
   
 <a id="hypostasis">**Hypostasis** as defined by Church Fathers</a>  
 - Origen of Alexandria, *De Principiis*, Book I, Chapters 1-3 (~220–230 CE) [https://www.newadvent.org/fathers/04121.htm](https://www.newadvent.org/fathers/04121.htm)
