@@ -217,7 +217,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > <a id="n6">**Note 6**</a>  
 > [Rabbi Akiva](#akiva) interpreted [Daniel 7](https://biblehub.com/bsb/daniel/7.htm)<sup>[sefaria](https://www.sefaria.org/Daniel.7?lang=bi)</sup> as depicting two thrones, one for God and one for David (considered the Messiah). [Rabbi Yosei](#yosei) challenged this interpretation and argued that this compromises God's uniqueness. There is no confirmation whether Akiva accepted this correction. Ultimately, this is evidence of a debate happening about divine and messianic figures, not an admission of belief in the Trinitarian doctrine.  
 
-[Timecode 1128](https://youtu.be/T8-U3CznyrM?t=1298) <a id="tc1298">»</a>  
+[Timecode 1128](https://youtu.be/T8-U3CznyrM?t=1298) <a id="tc1128">»</a>  
 [Sam](https://x.com/BruceSaiFun) says that [Itachi](https://x.com/dawahxdialogues) is skirting the issue by posing this [question](#q3) and says that he went to the canon of the Jews to show a plurality and "you ran from it" to "which hypothetical group of Jews that existed before Christ believed in a tri-personal \[God\]". Restates that he went to the canon of the scriptures to demonstrate plurality, says "you ran from the exegesis" because you "guys" can't do the exegesis of the text and complains that he is being asked to name a "hypothetical group of Jews". Says they don't have all the writing of the Jews prior to Christ, the ones that do survive from prior demonstrate that "they were not muslims and didn't affirm [tawhid](#tawhid)" and says that when it comes to [tawhid](#tawhid) he will use the Quran to prove that the Spirit is God and not Gabriel.
 
 > **Comment**  
