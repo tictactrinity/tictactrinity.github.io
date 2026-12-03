@@ -242,19 +242,19 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > <a id="n7">**Note 7**</a>  
 > [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) asked for pre-1st century understanding and appealing to *later* rabbis discussing it does nothing to further the debate. [Sam](https://x.com/BruceSaiFun) conceded (see [Timecode 1128](#tc1128)) not all pre-Christian Jewish writings survive. Even if the *shekhinah* is distinguishable from God or even a person, that is not a tri-personal, or even a co-equal, deity. It does not close the gap in [note 5](#n5) which is that plurality is not by itself trinity.  
 >
-> The Shekhinah going into exile *is* rabbinic ([Megillah 29a](#yochai)), though his interpretation is different. It is God's *presence* accompanying the people, and God returns with them. Mostly used interchangeably with God and there is little evidence of rabbinic sources reading it as a hypostasis distinct from God. Equating Shekhinah to the Spirit needs an argument here.  
+> The Shekhinah going into exile *is* rabbinic ([Megillah 29a](#yochai)), though [Sam](https://x.com/BruceSaiFun)'s interpretation is different. According to [Rabbi Yochai](#yochai) it is God's *presence* accompanying the people, and God returns with them. Mostly used interchangeably with God and there is little evidence of rabbinic sources reading it as a hypostasis distinct from God. Equating Shekhinah to the Spirit needs an argument here.  
 >
 > Moreover, it is a diversion to ask where the Old Testament denies that the Spirit is distinct from God. It is an argument from silence without positive evidence for the interpretation which is what [question 3](#q3) asked.  
 
 > **Comment**  
-> To me, it seems [Sam](https://x.com/BruceSaiFun) is conflating a lot of things without providing evidence/sources for any of them. Instead of posturing, he could have cited the articles but he did not. Claimining "you ran from the Old Testament" is not an argument here when the question is about the interpretation of the Old Testament itself.  
+> To me, it seems [Sam](https://x.com/BruceSaiFun) is conflating a lot of things without providing evidence/sources for any of them. Instead of posturing, he could have cited the articles but he did not. Claiming "you ran from the Old Testament" is not an argument here when the question is about the interpretation of the Old Testament itself.  
 >
-> The hesitancy argument is weird to me, because it goes both ways. Why would they affirm it if they do not believe it? [Yosei](#yosei) and [Akiva](#akiva) are covered in [noted](#n5) which again, is pertaining to **two powers** which is what [Jay](https://x.com/JayDyer) argued [earlier](#tc1031). Also, a *shekhinah* in exile that needs **reuniting** as stated implies separation, which is off thing to say about a co-equal and inseparable person.
+> The hesitancy argument is weird to me, because it goes both ways and hesitancy could just as easily mean rejection. [Yosei](#yosei) and [Akiva](#akiva) are covered in [note 5](#n5) which again, is pertaining to **two powers** which is what [Jay](https://x.com/JayDyer) argued [earlier](#tc1031). Also, a *shekhinah* in exile that needs **reuniting** as stated implies separation, which is an odd thing to say about a co-equal and inseparable person.
 >
-> If both Muslims and Christians would consider it blasphemous to attribute the female gender to the Holy Spirit, then why even bring it up? The Talmud and the Midrash do not affirm this and it seems like an idea that comes from 12th century CE Sefer ha-Bahir and 13th century Zohar. This is Kabbalistic, not the rabbis that were invoked and definitely not pre-Christian. It also might be worth noting, invoking this could lead to discussion about Asherah that was the consort of El/Baal in Canaanite religions but never considered a distinct hypostasis of God.
+> If according to [Sam](https://x.com/BruceSaiFun) both Muslims and Christians would consider it blasphemous to attribute the female gender to the Holy Spirit, then why even bring it up? The Talmud and the Midrash do not affirm this and it seems like an idea that comes from 12th century CE Sefer ha-Bahir and 13th century Zohar. This is Kabbalistic, not the rabbis that were invoked and definitely not pre-Christian. It also might be worth noting, invoking this could lead to discussion about Asherah that was the consort of El/Baal in Canaanite religions but never considered a distinct hypostasis of God.
 
 [Timecode 1319](https://youtu.be/T8-U3CznyrM?t=1319) <a id="tc1319">»</a>  
-[Itachi](https://x.com/dawahxdialogues) says  
+[Itachi](https://x.com/dawahxdialogues) says   
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
 
@@ -269,7 +269,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 - Augustine of Hippo, *The City of God*, Book XI, Chapter 10 (~413-426 CE) [https://www.newadvent.org/fathers/120111.htm](https://www.newadvent.org/fathers/120111.htm)
 - Thomas Aquinas, *Summa Theologiae*, Part I, Question 3 (1265-1273 CE) [https://www.newadvent.org/summa/1003.htm](https://www.newadvent.org/summa/1003.htm)
 - Thomas Joseph White, *OP, Vatican* (undated) [https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20230207_white-dio-trinita-famigliaumana_it.html)
-- Jay Dyer, *Roman Catholic Absolute Divine Simplicity Refuted* (published: 2018-Sept-21, updated: 2019-Nov-23) [https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/](https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/)
+- Jay Dyer, *Roman Catholic Absolute Divine Simplicity Refuted* (published: 2018-Sept-21, updated: 2019-Nov-23, accessed: 2026-Dec-1) [https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/](https://jaysanalysis.com/roman-catholic-dogmatic-absolute-divine-simplicity-is-heretical-jay-dyer/)
   
 <a id="hypostasis">**Hypostasis** as defined by Church Fathers</a>  
 - Origen of Alexandria, *De Principiis*, Book I, Chapters 1-3 (~220–230 CE) [https://www.newadvent.org/fathers/04121.htm](https://www.newadvent.org/fathers/04121.htm)
@@ -305,16 +305,20 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 <a id="filioque">**Filioque** adds "and the Son" to "HS spirates from the Father"</a> [https://www.newadvent.org/cathen/06073a.htm](https://www.newadvent.org/cathen/06073a.htm)
 
-<a id="segal_tpih">**Segal, Alan F.** *Two Powers in Heaven: Early Rabbinic Reports About Christianity and Gnosticism.* Brill, 1977.</a> [https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf](https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf)
+<a id="segal_tpih">**Segal, Alan F.** *Two Powers in Heaven: Early Rabbinic Reports About Christianity and Gnosticism.* Brill. (1977)</a> [https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf](https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf)
 
-<a id="sommer_tbog">**Sommer, Benjamin D.** *The Bodies of God and the World of Ancient Israel.* Cambridge University Press, 2009.</a> [https://archive.org/details/bodiesofgodworld0000somm](https://archive.org/details/bodiesofgodworld0000somm)  
+<a id="sommer_tbog">**Sommer, Benjamin D.** *The Bodies of God and the World of Ancient Israel.* Cambridge University Press. (2009)</a> [https://archive.org/details/bodiesofgodworld0000somm](https://archive.org/details/bodiesofgodworld0000somm)  
 
-<a id="schafer_tgih">**Schäfer, Peter.** *Two Gods in Heaven: Jewish Concepts of God in Antiquity.* Princeton University Press, 2020.</a> 
+<a id="schafer_tgih">**Schäfer, Peter.** *Two Gods in Heaven: Jewish Concepts of God in Antiquity.* Princeton University Press. (2020)</a> 
 
-<a id="teugels_tgih">**Teugels, Lieve M.** *“Two Gods in Heaven: Jewish Concepts of God in Antiquity, Written by Peter Schäfer and Translated by Allison Brown.”* Journal for the Study of Judaism, vol. 52, no. 1, 2021, pp. 141–143.</a> [https://doi.org/10.1163/15700631-12511287](https://doi.org/10.1163/15700631-12511287)  
+<a id="teugels_tgih">**Teugels, Lieve M.** *“Two Gods in Heaven: Jewish Concepts of God in Antiquity, Written by Peter Schäfer and Translated by Allison Brown.”* Journal for the Study of Judaism, vol. 52, no. 1, pp. 141–143. (2021)</a> [https://doi.org/10.1163/15700631-12511287](https://doi.org/10.1163/15700631-12511287)  
 
-<a id="akiva">**Rabbi Akiva** *Sanhedrin 38b*, Babylonian Talmud (~450-550 CE)</a> [https://www.sefaria.org/Sanhedrin.38b?lang=bi](https://www.sefaria.org/Sanhedrin.38b?lang=bi)  
+<a id="akiva">**Rabbi Akiva** *Sanhedrin 38b*, Babylonian Talmud. (~450-550 CE)</a> [https://www.sefaria.org/Sanhedrin.38b?lang=bi](https://www.sefaria.org/Sanhedrin.38b?lang=bi)  
 
-<a id="yosei">**Rabbi Yosei** *Chagiga 14a*, Babylonian Talmud (~450-550 CE)</a> [https://www.sefaria.org/Chagigah.14a?lang=bi](https://www.sefaria.org/Chagigah.14a?lang=bi)  
+<a id="yosei">**Rabbi Yosei** *Chagiga 14a*, Babylonian Talmud. (~450-550 CE)</a> [https://www.sefaria.org/Chagigah.14a?lang=bi](https://www.sefaria.org/Chagigah.14a?lang=bi)  
 
-<a id="yochai">**Rabbi Shimon ben Yochai** *Megillah 29a*, Babylonian Talmud (3-5 century CE)</a> [https://www.sefaria.org/Megillah.29a?lang=bi](https://www.sefaria.org/Megillah.29a?lang=bi)  
+<a id="yochai">**Rabbi Shimon ben Yochai** *Megillah 29a*, Babylonian Talmud. (3-5 century CE)</a> [https://www.sefaria.org/Megillah.29a?lang=bi](https://www.sefaria.org/Megillah.29a?lang=bi)  
+
+<a id="shekhinah">**Shiekhina**</a>
+- **Howard Schwartz** *Shekhina, God's Bride* [https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride](https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride)
+- **Yehuda Mirsky** *Feminine Images of God* Shalvi/Hyman Encyclopedia of Jewish Women. (publshed: 2009-Feb-27, accessed: 2026-Dec-1) [https://jwa.org/encyclopedia/article/feminine-images-of-god](https://jwa.org/encyclopedia/article/feminine-images-of-god)
