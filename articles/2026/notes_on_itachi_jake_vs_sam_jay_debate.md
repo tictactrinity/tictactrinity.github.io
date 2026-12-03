@@ -238,7 +238,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Sam](https://x.com/BruceSaiFun) wants to "make it worse" for the opposition. He argues that Jews post-Christianity would want to be hesistant to want to affirm that the spirit is *distinct* from God. Claims in Rabbinic Judaism they affirm Spirit of God, distinct from God, the shakhina of God, who speaks to God and yet is one with God.  
 
-$${\color{red}\textsf{Unfinished Analysis}}$$
+<span style="background-color: red; color: white">Unfinished Analysis</span>
 
 ## <a id="tawhid">Tawhid</a>
 
