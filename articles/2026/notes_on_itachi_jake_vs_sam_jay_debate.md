@@ -236,6 +236,10 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 >
 > In fact, [Jay](https://x.com/JayDyer) leaned on councils held earlier in the debate to reject Catholic formulation of trinitarian doctrine, so I would argue that different groups reading the text came to different conclusions about the trinity while some groups outright reject the concept. I also wager that this exact thing will be argued by [Sam](https://x.com/BruceSaiFun) or [Jay](https://x.com/JayDyer) later for the topic of [Tawhid](#tawhid) to argue that Gabriel is not HS that different people reading the text would come to different conclusions. What they would be arguing is still **two powers** rather than **tri-personal deity** though.  
 
+[Sam](https://x.com/BruceSaiFun) wants to "make it worse" for the opposition. He argues that Jews post-Christianity would want to be hesistant to want to affirm that the spirit is *distinct* from God. Claims in Rabbinic Judaism they affirm Spirit of God, distinct from God, the shakhina of God, who speaks to God and yet is one with God.  
+
+$${\color{red}\textsf{Unfinished Analysis}}$$
+
 ## <a id="tawhid">Tawhid</a>
 
 ## <a id="paul_v_mhmd">Paul vs Muhammad</a>
