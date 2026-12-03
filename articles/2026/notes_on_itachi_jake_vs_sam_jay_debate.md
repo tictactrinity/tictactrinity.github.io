@@ -223,6 +223,8 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Itachi](https://x.com/dawahxdialogues) where do you get the interpretation for that text?  
 [Jay](https://x.com/JayDyer) says that is the first source evidence and says the argument is that the text is arguing for it by itself. Says Messianic Jews in 1st and 2nd century CE have written books about the debate among the rabbis in the Talmud about multiple hypostases in the Jewish writings of that time. Claims it is an admitted scholarly principle now.  
 
+> **Comment**  
+> This is just going back and forth where [Jay](https://x.com/JayDyer) and [Sam](https://x.com/BruceSaiFun) are insisting that the question has been answered and [Itachi](https://x.com/dawahxdialogues) correctly pointing out that it has not. In fact, [Jay](https://x.com/JayDyer) and [Sam](https://x.com/BruceSaiFun) have attempted to change the question and insisting that the primary source text is suffient to establish an understanding. I would note that if it was suffient, several councils and revision of creeds would have been unnecessary. It would be *charitable* to say the meaning can be derived because of several councils and revisions of the creed.
 
 ## <a id="tawhid">Tawhid</a>
 
