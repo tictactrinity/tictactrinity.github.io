@@ -27,24 +27,24 @@
 > The trinity is the Christians teaching that there is one God, who eternally exists as three distinct persons: the Father, the Son and the Holy Spirit. Each person is fully God and they share one divine nature. It is not three gods, and it is not one person wearing three masks.  
 
 ### <a id="trinity_meta">Metaphysical Challenge</a>
-[Timecode 245](https://youtu.be/T8-U3CznyrM?t=245)  
+[Timecode 245](https://youtu.be/T8-U3CznyrM?t=245) <a id="tc245">»</a>  
 [Jay](https://x.com/JayDyer) admits that he does not worship the God of the Catholic dogma (Fourth Lateran Council 1215 CE, Second Council of Lyons 1274, Council of Florence 1439). Orthodoxy rejects Holy Spirit proceeds from the Father and the Son.  
 
 Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a materially and not a recalcitrant heretic if leaning on this. Wrote an article on [ADS](#ads) where he said "The god of absolute divine simplicity is not the God of Abraham, Isaac and Jacob."  
 
-[Timecode 360](https://youtu.be/T8-U3CznyrM?t=360)  
+[Timecode 360](https://youtu.be/T8-U3CznyrM?t=360) <a id="tc360">»</a>  
 [Sam](https://x.com/BruceSaiFun) says that he rejects [ADS](#ads) and therefore apostated from Catholic Church to join Jay Dyer in Orthodox Church to audience applause. Says he is on record saying that he does not accept [ADS](#ads).  
 
-[Timecode 421](https://youtu.be/T8-U3CznyrM?t=421)  
+[Timecode 421](https://youtu.be/T8-U3CznyrM?t=421) <a id="tc421">»</a>  
 [Jake](https://x.com/MMetaphysician) points out that there will be a difference in epistemologies even if the Catholics and Orthodox could take part in defending the Trinity together and that for the sake of the debate the positions have to be made clear as to not argue two different ideas of Trinity.  
 
-[Timecode 461](https://youtu.be/T8-U3CznyrM?t=461)  
+[Timecode 461](https://youtu.be/T8-U3CznyrM?t=461) <a id="tc461">»</a>  
 [Sam](https://x.com/BruceSaiFun) states that in early church their view of the monarchy is biblical and that the Father is the source of the divinity, and the Son and the Spirit eternally *share* in the *essence* of the Father, and **the Father is source without source**.  
 
 > **Comment**  
 > My guess is that this is being done to pre-empt some of the questions that might follow *because* of the difference in the two epistemologies between Catholicism and Orthodoxy. It may also be an honest shift in position.
 
-[Timecode 512](https://youtu.be/T8-U3CznyrM?t=512)  
+[Timecode 512](https://youtu.be/T8-U3CznyrM?t=512) <a id="tc512">»</a>  
 [Jake](https://x.com/MMetaphysician) raises the question, what is the difference between the Son and the HS apart from creation?  
 
 [Jay](https://x.com/JayDyer) multiple differences, distinct agents, distinct [hypostases](#hypostasis). Their relation to their source makes them distinct. One is *eternally generated Son* of the Father and the other is *eternally spirated Spirit*.  
@@ -58,7 +58,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > <a id="n1">**Note 1**</a>  
 >  Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought forth through the act of breathing. So in the absence of any formally specified meaning as per [question 1](#q1), could one say that the Son being generated and the Spirit being spirated amounts to saying that the Son is created and that the breath/wind is breathed out? If no, what justifies that prohibition?  
 
-[Timecode 535](https://youtu.be/T8-U3CznyrM?t=535)  
+[Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) <a id="tc535">»</a>  
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
 [Jay](https://x.com/JayDyer) says that is the primary way but you could *cash out* other distinctions. When pressed for more, says it could be a way that the [energies](#energies) and the *triads* move is another way to *technically* distinguish them, because the [energies](#energies) like moving of the Spirit, they proceed from the Father, through the Son and in the Spirit. Says there are other ways, but that's the primary.  
 [Jake](https://x.com/MMetaphysician) asks based on the primary way what is the difference between generation and spiration?  
@@ -71,7 +71,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > **Comment**  
 > Both [question 1](#q1) and [question 2](#q2) remain unanswered.  
 
-[Timecode 638](https://youtu.be/T8-U3CznyrM?t=638)  
+[Timecode 638](https://youtu.be/T8-U3CznyrM?t=638) <a id="tc638">»</a>  
 [Jake](https://x.com/MMetaphysician) mentions John of Damascus states that it has been revealed to us that there is a difference but we don't know what the difference is.  
 [Jay](https://x.com/JayDyer) says you're citing Basil.  
 [Jake](https://x.com/MMetaphysician) continues and says that is why Catholic Church appeals to the *[Filioque](#filioque)*.  
@@ -97,7 +97,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > It is not that *glory* or *life* are hypostatic properties, but the doctrine is treating somethings as communicable/shareable and others as not. So is the doctrine being used to prove the doctrine?  
 
 ### <a id="trinity_revelation">Divine Revelation</a>
-[Timecode 794](https://youtu.be/T8-U3CznyrM?t=794)  
+[Timecode 794](https://youtu.be/T8-U3CznyrM?t=794) <a id="tc794">»</a>  
 [Sam](https://x.com/BruceSaiFun) says the revelation is the foundation for the belief that the Son is begotten and the Spirit is spirated. Brings up [Genesis 2:4-7](https://biblehub.com/bsb/genesis/2.htm#4)<sup>[sefaria](https://www.sefaria.org/Genesis.2.4?lang=bi)</sup> and **Job 33:4**:  
 [Biblehub](https://biblehub.com/bsb/job/33.htm#4):
 > The Spirit of God has made me,  
@@ -156,7 +156,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > <a id="n4">**Note 4**</a>  
 > Interestingly [Isaiah 11:2](https://biblehub.com/bsb/isaiah/11.htm#2)<sup>[sefaria](https://www.sefaria.org/Isaiah.11.2?lang=bi)</sup> describes the sevenfold Spirits of God, namely Spirit of YHWH, wisdom, understanding, counsel, might, knowledge and fear of YHWH. It raises a question about how to distinguish between descriptions of the Spirit, his attributes, activities and hypostatic identity. It isn't so much as challenging what [Sam](https://x.com/BruceSaiFun) is trying to make a distinction of, nevertheless worth keeping in mind the interpretation of different descriptions. This is worth noting but, I should add, also does not answer [question 1](#q1) and [question 2](#q2) and they therefore remain unanswered.
 
-[Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008)  
+[Timecode 1008](https://youtu.be/T8-U3CznyrM?t=1008) <a id="tc1008">»</a>  
 [Itachi](https://x.com/dawahxdialogues) tries to speak and [Sam](https://x.com/BruceSaiFun) says he can't hear even though it is clear what she is saying.  
 
 > **Comment**  
@@ -178,7 +178,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jay](https://x.com/JayDyer) says **Hebrews**.  
 [Itachi](https://x.com/dawahxdialogues) asks if the Jews understand the text?  
 
-[Timecode 1031](https://youtu.be/T8-U3CznyrM?t=1031)  
+[Timecode 1031](https://youtu.be/T8-U3CznyrM?t=1031) <a id="tc1031">»</a>  
 [Moderator](https://x.com/DJ__Bolger) says he also cannot hear her.  
 
 > **Comment**  
@@ -214,16 +214,16 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Sam](https://x.com/BruceSaiFun) says "yes" and [Jay](https://x.com/JayDyer) says he didn't argue that.  
 [Itachi](https://x.com/dawahxdialogues) repeats the question and [Jay](https://x.com/JayDyer) is saying that he is giving an example of modern day Jews. [Itachi](https://x.com/dawahxdialogues) says she didn't ask for an example but [Jay](https://x.com/JayDyer) insists that she did and questions if giving first and last name is an example.
 
-> <a id="n6">**Note 6**</a>
+> <a id="n6">**Note 6**</a>  
 > [Rabbi Akiva](#akiva) interpreted [Daniel 7](https://biblehub.com/bsb/daniel/7.htm)<sup>[sefaria](https://www.sefaria.org/Daniel.7?lang=bi)</sup> as depicting two thrones, one for God and one for David (considered the Messiah). [Rabbi Yosei](#yosei) challenged this interpretation and argued that this compromises God's uniqueness. There is no confirmation whether Akiva accepted this correction. Ultimately, this is evidence of a debate happening about divine and messianic figures, not an admission of belief in the Trinitarian doctrine.  
 
-[Timecode 1128](https://youtu.be/T8-U3CznyrM?t=1298)  
+[Timecode 1128](https://youtu.be/T8-U3CznyrM?t=1298) <a id="tc1298">»</a>  
 [Sam](https://x.com/BruceSaiFun) says that [Itachi](https://x.com/dawahxdialogues) is skirting the issue by posing this [question](#q3) and says that he went to the canon of the Jews to show a plurality and "you ran from it" to "which hypothetical group of Jews that existed before Christ believed in a tri-personal \[God\]". Restates that he went to the canon of the scriptures to demonstrate plurality, says "you ran from the exegesis" because you "guys" can't do the exegesis of the text and complains that he is being asked to name a "hypothetical group of Jews". Says they don't have all the writing of the Jews prior to Christ, the ones that do survive from prior demonstrate that "they were not muslims and didn't affirm [tawhid](#tawhid)" and says that when it comes to [tawhid](#tawhid) he will use the Quran to prove that the Spirit is God and not Gabriel.
 
 > **Comment**  
 > [Itachi](https://x.com/dawahxdialogues) is right that she did not ask for modern day disbelieving Jews that talk about it, she asked for prior to 1st century Christians as noted in [question 3](#q3). Since [Sam](https://x.com/BruceSaiFun) is quoting scripture from *Jewish canon*, it is appropriate to ask for an understanding from Jewish sources. [Jay](https://x.com/JayDyer) does provide a name, but it does not support tri-personal understanding or belief of God. [Sam](https://x.com/BruceSaiFun) is posturing again and pre-empting the next topic and trying to get a jab in. The question has not been asked to demonstrate that they were **not** practicing [tawhid](#tawhid).  
 
-[Timecode 1189](https://youtu.be/T8-U3CznyrM?t=1189)  
+[Timecode 1189](https://youtu.be/T8-U3CznyrM?t=1189) <a id="tc1189">»</a>  
 [Moderator](https://x.com/DJ__Bolger) intervenes and says that we are not debating [tawhid](#tawhid) yet.  
 [Itachi](https://x.com/dawahxdialogues) says that [Sam](https://x.com/BruceSaiFun) correctly identified that pre-1st century surviving Jewish text do not affirm *tri-personal deity that are co-equal and co-eternal* and asks if this is correct. Both opponents try to say something, but she askes if this is correct or incorrect?  
 [Sam](https://x.com/BruceSaiFun) says it is incorrect.  
@@ -236,12 +236,14 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 >
 > In fact, [Jay](https://x.com/JayDyer) leaned on councils held earlier in the debate to reject Catholic formulation of trinitarian doctrine, so I would argue that different groups reading the text came to different conclusions about the trinity while some groups outright reject the concept. I also wager that this exact thing will be argued by [Sam](https://x.com/BruceSaiFun) or [Jay](https://x.com/JayDyer) later for the topic of [Tawhid](#tawhid) to argue that Gabriel is not HS that different people reading the text would come to different conclusions. What they would be arguing is still **two powers** rather than **tri-personal deity** though.  
 
-[Timecode 1240](https://youtu.be/T8-U3CznyrM?t=1240)  
+[Timecode 1240](https://youtu.be/T8-U3CznyrM?t=1240) <a id="tc1240">»</a>  
 [Sam](https://x.com/BruceSaiFun) says he wants to "make it worse" for the opposition. He argues that Jews post-Christianity would want to be hesistant to want to affirm that the spirit is *distinct* from God. Claims in Rabbinic Judaism they affirm Spirit of God, distinct from God, the *shakhinah* of God, who speaks to God and yet is one with God. He engages in more theatrics but says he has articles to provide as references and asks why would later rabbis still affirm the Spirit distinct/inseparable from God. He says they go as far as saying the *shakhinah* equated with the Spirit is the **she God** in exile and will fulfil [Zecharaiah 14:9](https://biblehub.com/bsb/zecharaiah/14.htm#9)<sup>[sefaria](https://www.sefaria.org/Zecharaiah.14.9?lang=bi)</sup> reuniting with God. Asks to show him Old Testament denies the Spirit is distinct from God. More theatrics of saying *ran from the Old Testament*.  
 
+> <a id="n7">**Note 7**</a>  
+> [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) asked for pre-1st century understanding and appealing to *later* rabbis discussing it does nothing to further the debate. [Sam](https://x.com/BruceSaiFun) conceded (see [Timecode 1128](#tc1128))
 
-
-[Timecode 1319](https://youtu.be/T8-U3CznyrM?t=1319)
+[Timecode 1319](https://youtu.be/T8-U3CznyrM?t=1319) <a id="tc1319">»</a>  
+[Itachi](https://x.com/dawahxdialogues) says  
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
 
