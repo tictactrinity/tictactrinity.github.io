@@ -236,7 +236,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 >
 > In fact, [Jay](https://x.com/JayDyer) leaned on councils held earlier in the debate to reject Catholic formulation of trinitarian doctrine, so I would argue that different groups reading the text came to different conclusions about the trinity while some groups outright reject the concept. I also wager that this exact thing will be argued by [Sam](https://x.com/BruceSaiFun) or [Jay](https://x.com/JayDyer) later for the topic of [Tawhid](#tawhid) to argue that Gabriel is not HS that different people reading the text would come to different conclusions. What they would be arguing is still **two powers** rather than **tri-personal deity** though.  
 
-[Timecode 1240](https://youtu.be/T8-U3CznyrM?t=1240)
+[Timecode 1240](https://youtu.be/T8-U3CznyrM?t=1240)  
 [Sam](https://x.com/BruceSaiFun) says he wants to "make it worse" for the opposition. He argues that Jews post-Christianity would want to be hesistant to want to affirm that the spirit is *distinct* from God. Claims in Rabbinic Judaism they affirm Spirit of God, distinct from God, the *shakhinah* of God, who speaks to God and yet is one with God. He engages in more theatrics but says he has articles to provide as references and asks why would later rabbis still affirm the Spirit distinct/inseparable from God. He says they go as far as saying the *shakhinah* equated with the Spirit is the **she God** in exile and will fulfil [Zecharaiah 14:9](https://biblehub.com/bsb/zecharaiah/14.htm#9)<sup>[sefaria](https://www.sefaria.org/Zecharaiah.14.9?lang=bi)</sup> reuniting with God. Asks to show him Old Testament denies the Spirit is distinct from God. More theatrics of saying *ran from the Old Testament*.  
 
 
