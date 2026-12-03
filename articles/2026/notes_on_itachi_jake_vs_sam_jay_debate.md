@@ -320,5 +320,5 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 <a id="yochai">**Rabbi Shimon ben Yochai** *Megillah 29a*, Babylonian Talmud. (3-5 century CE)</a> [https://www.sefaria.org/Megillah.29a?lang=bi](https://www.sefaria.org/Megillah.29a?lang=bi)  
 
 <a id="shekhinah">**Shiekhina**</a>
-- **Howard Schwartz** *Shekhina, God's Bride* [https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride](https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride)
-- **Yehuda Mirsky** *Feminine Images of God* Shalvi/Hyman Encyclopedia of Jewish Women. (publshed: 2009-Feb-27, accessed: 2026-Dec-1) [https://jwa.org/encyclopedia/article/feminine-images-of-god](https://jwa.org/encyclopedia/article/feminine-images-of-god)
+- Howard Schwartz *Shekhina, God's Bride* [https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride](https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride)
+- Yehuda Mirsky *Feminine Images of God* Shalvi/Hyman Encyclopedia of Jewish Women. (publshed: 2009-Feb-27, accessed: 2026-Dec-1) [https://jwa.org/encyclopedia/article/feminine-images-of-god](https://jwa.org/encyclopedia/article/feminine-images-of-god)
