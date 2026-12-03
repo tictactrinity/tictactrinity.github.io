@@ -160,10 +160,15 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > Who supports this interpretation of God being triune prior to 1st century Christianity?  
 
 > **Comment**  
-> This is an excellent question because the whole Christian Trinity concept is a later development from 3-4 century CE and it developed slowly overtime. Even today multiple trinitarian models are proposed to explain away the Logical Problem of the Trinity. I've written something myself that deals with [Epistemology of the Persons of the Trinity and God](https://tictactrinity.github.io/epistemic_problem) according to their models. It leans on the Problem of Indexicals but shifts the focus on what does God or the Persons know.  
+> This is an excellent question because the Trinitarian doctrine came after Jesus and it developed slowly overtime. Even today multiple trinitarian models are proposed to explain away the Logical Problem of the Trinity. I've written something myself that deals with [Epistemology of the Persons of the Trinity and God](https://tictactrinity.github.io/epistemic_problem) according to their models. It leans on the Problem of Indexicals but shifts the focus on what does God or the Persons know.  
+>
+> There are atleast three historical questions that need to be answered:  
+> 1. When did Christians begin making claims about the Father, Son and Holy Spirit?  
+> 2. When did Trinitarian theological models emerge?  
+> 3. When did the terminologies and their meanings become establish for Nicene and later Trinitarian orthodoxy?  
 
 [Jay](https://x.com/JayDyer) says **Hebrews**.  
-[Itachi](https://x.com/dawahxdialogues) says so the Jews understand the text?  
+[Itachi](https://x.com/dawahxdialogues) asks if the Jews understand the text?  
 
 [Timecode 1031](https://youtu.be/T8-U3CznyrM?t=1031)  
 [Moderator](https://x.com/DJ__Bolger) says he also cannot hear her.  
@@ -188,7 +193,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > *[Two Powers in Heaven](#segal_tpih)* examines Jewish, rabbinic, Christian and Gnostic traditions, many of which are documented in sources written after Jesus. Some Jewish traditions allowed for a second divine or semi-divine heavenly figure. The Two Powers concept is fundamentally binitarian, not Trinitarian and is not evidence of belief in three co-equal divine persons. Equating it with the Christian Trinity is therefore historically unjustified.
 
 > **Comment**  
-> I notice that the two of the three books mention **two**, and not **three**, so by [Jay](https://x.com/JayDyer)'s earlier argument, it would be a diad and not a triad, even at the conceptual level for these two books. While *[The Bodies of God](#sommer)* does not use **persons** terminology and uses **bodies**, which sounds closer to Hindu **avatars** as there is no limit or *embodiments* the same as no limit to *reincarnations* in Hindu religions. [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) remains unanswered as no name has been mentioned that is a believing Jew by [Jay](https://x.com/JayDyer)'s own admission.
+> I notice that the two of the three books mention **two**, and not **three**, so by [Jay](https://x.com/JayDyer)'s earlier argument, it would be a diad and not a triad, even at the conceptual level for these two books. While *[The Bodies of God](#sommer)* does not use **persons** terminology and uses **bodies**, which sounds similar at least in some sense to Hindu **avatars** as there is no limit to *embodiments* the same as no limit to *incarnations* in Hindu traditions. [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) remains unanswered as no name has been mentioned that is a believing Jew by [Jay](https://x.com/JayDyer)'s own admission.
 
 [Itachi](https://x.com/dawahxdialogues) points out that is not what she asked.  
 [Jay](https://x.com/JayDyer) says they cite scholarly sources.
@@ -208,11 +213,15 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Sam](https://x.com/BruceSaiFun) says that [Itachi](https://x.com/dawahxdialogues) is skirting the issue by posing this [question](#q3) and says that he went to the canon of the Jews to show a plurality and "you ran from it" to "which hypothetical group of Jews that existed before Christ believed in a tri-personal \[God\]". Reistates that he went to the canon of the scriptures to demonstrate plurality, says "you ran from the exegesis" because you "guys" can't do the exegesis of the text and complains that he is being asked to name a "hypothetical group of Jews". Says they don't have all the writing of the Jews prior to Christ, the ones that do survive from prior demonstrate that "they were not muslims and didn't affirm [tawhid](#tawhid)" and says that when it comes to [tawhid](#tawhid) he will use the Quran to prove that the Spirit is God and not Gabriel.
 
 > **Comment**  
-> [Itachi](https://x.com/dawahxdialogues) is right that she did not ask for modern day disbelieving Jews that talk about it, she asked for prior to 1st century Christians as noted in [question 3](#q3). Since [Sam](https://x.com/BruceSaiFun) is quoting scripture from *Jewish canon*, it is appropriate to ask for an understanding from Jewish sources. [Jay](https://x.com/JayDyer) does provide a name, but it doess not support tri-personal understanding or belief of God. [Sam](https://x.com/BruceSaiFun) is posturing again and pre-empting the next topic and trying to get a jab in. The question has not been asked to demonstrated that they were **not** practicing [tawhid](#tawhid).  
+> [Itachi](https://x.com/dawahxdialogues) is right that she did not ask for modern day disbelieving Jews that talk about it, she asked for prior to 1st century Christians as noted in [question 3](#q3). Since [Sam](https://x.com/BruceSaiFun) is quoting scripture from *Jewish canon*, it is appropriate to ask for an understanding from Jewish sources. [Jay](https://x.com/JayDyer) does provide a name, but it doess not support tri-personal understanding or belief of God. [Sam](https://x.com/BruceSaiFun) is posturing again and pre-empting the next topic and trying to get a jab in. The question has not been asked to demonstrate that they were **not** practicing [tawhid](#tawhid).  
 
 [Timecode 1189](https://youtu.be/T8-U3CznyrM?t=1189)  
 [Moderator](https://x.com/DJ__Bolger) intervenes and says that we are not debating [tawhid](#tawhid) yet.  
-
+[Itachi](https://x.com/dawahxdialogues) says that [Sam](https://x.com/BruceSaiFun) correctly identified that pre-1st century surviving Jewish text do not affirm *tri-personal deity that are co-equal and co-equal* and asks if this is correct. Both opponents try to say something, but she askes if this is correct or incorrect?  
+[Sam](https://x.com/BruceSaiFun) says it is incorrect.  
+[Jay](https://x.com/JayDyer) says the texts themselves argue for the position.  
+[Itachi](https://x.com/dawahxdialogues) where do you get the interpretation for that text?  
+[Jay](https://x.com/JayDyer) says that is the first source evidence and says the argument is that the text is arguing for it by itself. Says Messianic Jews in 1st and 2nd century CE have written books about the debate among the rabbis in the Talmud about multiple hypostases in the Jewish writings of that time. Claims it is an admitted scholarly principle now.  
 
 
 ## <a id="tawhid">Tawhid</a>
