@@ -83,10 +83,18 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jake](https://x.com/MMetaphysician) calls it circular, because the distinction is not being made clear.  
   
 > <a id="n2">**Note 2**</a>  
-> Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address Jake's question. Saying that the Son is distinct from the Spirit because of the filial relationship is simple restating that *the Son is the Son of the Father*. It does not distinguishes the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to *filiation* restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [question 1](#q1) so this verges into special pleading that *it is distinct because it's the Son and not the HS*.  
+> Appealing to filiation to draw a distinction between the Son and the Spirit in relation to the Father does not address [Jake](https://x.com/MMetaphysician)'s question. Saying that the Son is distinct from the Spirit because of the filial relationship is simply restating that *the Son is the Son of the Father*. It does not distinguish the relationship metaphysically. It does not independently explain why the **eternal generation** is distinct from **eternal procession**. Appealing to *filiation* restates the distinction rather than justifying why it is distinct. The terms remain unspecified in meaning as per [question 1](#q1) so this verges into special pleading that *it is distinct because it's the Son and not the HS*.  
 >
-> Also to be noted that whilst the argument about what is communicable and what is not might be different for the three persons of the trinity, Jesus on the other hand seems to suggest that the label or property of filiation is acquirable by performing certain actions in [Luke 6:35](https://biblehub.com/bsb/luke/6.htm):  
+> The argument that hypostatic properties can't be communicated comes from the Cappadocians and is part of what is in dispute. If that is used to disallow readings that would challenge it, the doctrine is being used to defend the doctrine. Who decided others are disallowed? Early Christianity had diverse beliefs, so it can't just be assumed as a neutral starting point.  
+>
+> Sonship language also isn't limited to a unique, eternal relation in the text. **Adam** is called a son of God in [Luke 3:38](https://biblehub.com/bsb/luke/3.htm#38), **David** is begotten in [Psalm 2:7](https://biblehub.com/bsb/psalm/2.htm#7)<sup>[sefaria](https://www.sefaria.org/Psalms.2.7?lang=bi)</sup> in an event and Jesus seems to suggest that this label is acquirable by performing certain actions in [Luke 6:35](https://biblehub.com/bsb/luke/6.htm#35):  
 >> But love your enemies, do good to them, and lend to them, expecting nothing in return. Then your reward will be great, and you will be sons of the Most High; for He is kind to the ungrateful and wicked.  
+>
+> Seems to me that eternal sonship is being read into the text. Not least because sonship is being described by **Jesus** as *eventual* hinging on something as it happened to **David** which is awkward doctrinally.  
+>
+> The usual Christian argument is that **Jesus** has this eternally and it depends on [John 17:5](https://biblehub.com/bsb/john/17.htm#5), but this concerns *glory* not sonship. In the same chapter in [John 17:22](https://biblehub.com/bsb/john/17.htm#22) **Jesus** gives it away. While in [Isaiah 42:8](https://biblehub.com/bsb/isaiah/42.htm#8)<sup>[sefaria](https://www.sefaria.org/Isaiah.42.8?lang=bi)</sup> **YHWH** says he gives his glory to no one. [John 5:26](https://biblehub.com/bsb/john/5.htm#26) says the **Son** was granted life in himself. So if *glory* and *life* can be given, received and passed on, what precedent is being used to dictate sonship as innate and incommunicable?
+>
+> It is not that *glory* or *life* are hypostatic properties, but the doctrine is treating somethings as communicable/shareable and others as not. So is the doctrine being used to prove the doctrine?
 
 ### <a id="trinity_revelation">Divine Revelation</a>
 [Timecode 794](https://youtu.be/T8-U3CznyrM?t=794)  
@@ -207,7 +215,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Itachi](https://x.com/dawahxdialogues) repeats the question and [Jay](https://x.com/JayDyer) is saying that he is giving an example of modern day Jews. [Itachi](https://x.com/dawahxdialogues) says she didn't ask for an example but [Jay](https://x.com/JayDyer) insists that she did and questions if giving first and last name is an example.
 
 > <a id="n6">**Note 6**</a>
-> [Rabbi Akiva](#akiva) gives an exegesis of [Daniel](https://biblehub.com/bsb/daniel/7.htm)<sup>[sefaria](https://www.sefaria.org/Daniel.7?lang=bi)</sup> and acknowledges two powers in heaven but not the formulation nor concession for post-Jesus trinitarian belief and doctrine.
+> [Rabbi Akiva](#akiva) interpreted [Daniel](https://biblehub.com/bsb/daniel/7.htm)<sup>[sefaria](https://www.sefaria.org/Daniel.7?lang=bi)</sup> as depicting two thrones, one for God and one for David (considered the Messiah). [Rabbi Yosei](#yosei) challenged this interpretation and argued that this compromises God's uniqueness. There is no confirmation whether Akiva accepted this correction. Ultimately, this is evidence of a debate happening about divine and messianic figures, not an admission of belief in the Trinitarian doctrine.  
 
 [Timecode 1128](https://youtu.be/T8-U3CznyrM?t=11298)  
 [Sam](https://x.com/BruceSaiFun) says that [Itachi](https://x.com/dawahxdialogues) is skirting the issue by posing this [question](#q3) and says that he went to the canon of the Jews to show a plurality and "you ran from it" to "which hypothetical group of Jews that existed before Christ believed in a tri-personal \[God\]". Restates that he went to the canon of the scriptures to demonstrate plurality, says "you ran from the exegesis" because you "guys" can't do the exegesis of the text and complains that he is being asked to name a "hypothetical group of Jews". Says they don't have all the writing of the Jews prior to Christ, the ones that do survive from prior demonstrate that "they were not muslims and didn't affirm [tawhid](#tawhid)" and says that when it comes to [tawhid](#tawhid) he will use the Quran to prove that the Spirit is God and not Gabriel.
@@ -217,14 +225,16 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Timecode 1189](https://youtu.be/T8-U3CznyrM?t=1189)  
 [Moderator](https://x.com/DJ__Bolger) intervenes and says that we are not debating [tawhid](#tawhid) yet.  
-[Itachi](https://x.com/dawahxdialogues) says that [Sam](https://x.com/BruceSaiFun) correctly identified that pre-1st century surviving Jewish text do not affirm *tri-personal deity that are co-equal and co-equal* and asks if this is correct. Both opponents try to say something, but she askes if this is correct or incorrect?  
+[Itachi](https://x.com/dawahxdialogues) says that [Sam](https://x.com/BruceSaiFun) correctly identified that pre-1st century surviving Jewish text do not affirm *tri-personal deity that are co-equal and co-eternal* and asks if this is correct. Both opponents try to say something, but she askes if this is correct or incorrect?  
 [Sam](https://x.com/BruceSaiFun) says it is incorrect.  
 [Jay](https://x.com/JayDyer) says the texts themselves argue for the position.  
 [Itachi](https://x.com/dawahxdialogues) where do you get the interpretation for that text?  
 [Jay](https://x.com/JayDyer) says that is the first source evidence and says the argument is that the text is arguing for it by itself. Says Messianic Jews in 1st and 2nd century CE have written books about the debate among the rabbis in the Talmud about multiple hypostases in the Jewish writings of that time. Claims it is an admitted scholarly principle now.  
 
 > **Comment**  
-> This is just going back and forth where [Jay](https://x.com/JayDyer) and [Sam](https://x.com/BruceSaiFun) are insisting that the question has been answered and [Itachi](https://x.com/dawahxdialogues) correctly pointing out that it has not. In fact, [Jay](https://x.com/JayDyer) and [Sam](https://x.com/BruceSaiFun) have attempted to change the question and insisting that the primary source text is suffient to establish an understanding. I would note that if it was suffient, several councils and revision of creeds would have been unnecessary. It would be *charitable* to say the meaning can be derived because of several councils and revisions of the creed.
+> It seems that [Jay](https://x.com/JayDyer) and [Sam](https://x.com/BruceSaiFun) do not agree with each other on this. [Jay](https://x.com/JayDyer) is seeming to argue for a position of **two powers** is a precedent for tri-personal deity, while [Sam](https://x.com/BruceSaiFun) is arguing for teachings similar to doctrine of the Trinity. [Jay](https://x.com/JayDyer) and [Sam](https://x.com/BruceSaiFun) are insisting that the question has been answered and [Itachi](https://x.com/dawahxdialogues) points out that it has not. Both primary source texts and Talmudic interpretations (in [note 3](#n3), [note 5](#n5) and [note 6](#n6)) have not been shown to support *tri-personal* deity.
+>
+> In fact, [Jay](https://x.com/JayDyer) leaned on councils held earlier in the debate to reject Catholic formulation of trinitarian doctrine, so I would argue that different groups reading the text came to different conclusions about the trinity while some groups outright reject the concept. I also wager that this exact thing will be argued by [Sam](https://x.com/BruceSaiFun) or [Jay](https://x.com/JayDyer) later for the topic of [Tawhid](#tawhid) to argue that Gabriel is not HS that different people reading the text would come to different conclusions. What they would be arguing is still **two powers** rather than **tri-personal deity** though.  
 
 ## <a id="tawhid">Tawhid</a>
 
@@ -275,12 +285,12 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 <a id="segal_tpih">**Segal, Alan F.** *Two Powers in Heaven: Early Rabbinic Reports About Christianity and Gnosticism.* Brill, 1977.</a> [https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf](https://ia800409.us.archive.org/3/items/TwoPowersInHeavenEarlyRabSegal/Two%20Powers%20in%20Heaven_%20Early%20Rab%20-%20Segal.pdf)
 
-<a id="sommer_tbog">**Sommer, Benjamin D.** *The Bodies of God and the World of Ancient Israel.* Cambridge University Press, 2009.</a> [https://archive.org/details/bodiesofgodworld0000somm](https://archive.org/details/bodiesofgodworld0000somm)
+<a id="sommer_tbog">**Sommer, Benjamin D.** *The Bodies of God and the World of Ancient Israel.* Cambridge University Press, 2009.</a> [https://archive.org/details/bodiesofgodworld0000somm](https://archive.org/details/bodiesofgodworld0000somm)  
 
 <a id="schafer_tgih">**Schäfer, Peter.** *Two Gods in Heaven: Jewish Concepts of God in Antiquity.* Princeton University Press, 2020.</a> 
 
-<a id="teugels_tgih">**Teugels, Lieve M.** *“Two Gods in Heaven: Jewish Concepts of God in Antiquity, Written by Peter Schäfer and Translated by Allison Brown.”* Journal for the Study of Judaism, vol. 52, no. 1, 2021, pp. 141–143. [https://doi.org/10.1163/15700631-12511287](https://doi.org/10.1163/15700631-12511287) .</a>
+<a id="teugels_tgih">**Teugels, Lieve M.** *“Two Gods in Heaven: Jewish Concepts of God in Antiquity, Written by Peter Schäfer and Translated by Allison Brown.”* Journal for the Study of Judaism, vol. 52, no. 1, 2021, pp. 141–143.</a> [https://doi.org/10.1163/15700631-12511287](https://doi.org/10.1163/15700631-12511287)  
 
-<a id="akiva">**Rabbi Akiva** (~50-135 CE) - Interpretation of Daniel 7</a>  
-- *Chagiga 14a*, Babylonian Talmud (~450-550 CE) [https://www.sefaria.org/Chagigah.14a?lang=bi](https://www.sefaria.org/Chagigah.14a?lang=bi)
-- *Sanhedrin 38b*, Babylonian Talmud (~450-550 CE) [https://www.sefaria.org/Sanhedrin.38b?lang=bi](https://www.sefaria.org/Sanhedrin.38b?lang=bi)
+<a id="akiva">**Rabbi Akiva** (~50-135 CE) *Sanhedrin 38b*, Babylonian Talmud (~450-550 CE)</a> [https://www.sefaria.org/Sanhedrin.38b?lang=bi](https://www.sefaria.org/Sanhedrin.38b?lang=bi)  
+
+<a id="yosei">**Rabbi Yosei** (~1-2 century CE) *Chagiga 14a*, Babylonian Talmud (~450-550 CE)</a> [https://www.sefaria.org/Chagigah.14a?lang=bi](https://www.sefaria.org/Chagigah.14a?lang=bi)  
