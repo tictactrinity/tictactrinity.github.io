@@ -261,14 +261,15 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Itachi](https://x.com/dawahxdialogues) tries to point out an issue and says when it comes to the continuity argument that we're going to come to later, that this is what the prior prophets actually believed in.  
 
 [Moderator](https://x.com/DJ__Bolger) intervenes and says lets not go there right now.  
+[Itachi](https://x.com/dawahxdialogues) presses for a yes or no on her [question](#q3).  
 
 > **Comment**  
 > I guess this continuity will be covered in [Paul vs Muhammad](#paul_v_mhmd). I think [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) covers theological continuity of the idea of God; monotheistic, monolatrist, henotheistic or outright polytheistic; which is why evidence prior to Jesus is being asked. Maybe the topic later covers teachings and practices in continuity to Jesus perhaps? One thing that comnes to my mind is that the idea of triads is not new and many cultures and religions had some idea of it even before Christianity.  
 
-[Itachi](https://x.com/dawahxdialogues) presses for a yes or no on her [question](#q3).  
-[Sam](https://x.com/BruceSaiFun) says It's like saying, "Did Jay stop beating me up today?"  
+[Timecode 1373](https://youtu.be/T8-U3CznyrM?t=1373) <a id="tc1373">»</a>  
+[Sam](https://x.com/BruceSaiFun) says It's like saying, "Did Jay stop beating me up today?" [Jay](https://x.com/JayDyer) responds "not yet".  
 [Itachi](https://x.com/dawahxdialogues) asks if its not yes or no, what is the third option.  
-[Sam](https://x.com/BruceSaiFun) does more theatrics and says "Here's my direct response. I did you better than answering yes or no. I went to the Old Testament. You ran, which I don't blame you".  
+[Sam](https://x.com/BruceSaiFun) does more theatrics and says "Here's my direct response. I did you better than answering yes or no. I went to the Old Testament. You ran, which I don't blame you because the Old Testament is your enemy." Repeats that the Old Testament doesn't support [Tawhid](#tawhid) but supports New Testament. Concedes on surviving Jewish literature again (see [note 7](#n7)). Says enough survive to show, like [Jay](https://x.com/JayDyer) said, like **Enoch**, **Ezra** and others, that "they didn't have a notion of God being a singular entity because they believed from their Old Testament that there were other divine figures equated with God."   
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
 
