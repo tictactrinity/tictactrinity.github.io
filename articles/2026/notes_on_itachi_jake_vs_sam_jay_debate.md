@@ -269,7 +269,46 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Timecode 1373](https://youtu.be/T8-U3CznyrM?t=1373) <a id="tc1373">»</a>  
 [Sam](https://x.com/BruceSaiFun) says It's like saying, "Did Jay stop beating me up today?" [Jay](https://x.com/JayDyer) responds "not yet".  
 [Itachi](https://x.com/dawahxdialogues) asks if its not yes or no, what is the third option.  
-[Sam](https://x.com/BruceSaiFun) does more theatrics and says "Here's my direct response. I did you better than answering yes or no. I went to the Old Testament. You ran, which I don't blame you because the Old Testament is your enemy." Repeats that the Old Testament doesn't support [Tawhid](#tawhid) but supports New Testament. Concedes on surviving Jewish literature again (see [note 7](#n7)). Says enough survive to show, like [Jay](https://x.com/JayDyer) said, like **Enoch**, **Ezra** and others, that "they didn't have a notion of God being a singular entity because they believed from their Old Testament that there were other divine figures equated with God."   
+[Sam](https://x.com/BruceSaiFun) does more theatrics and says "Here's my direct response. I did you better than answering yes or no. I went to the Old Testament. You ran, which I don't blame you because the Old Testament is your enemy." Repeats that the Old Testament doesn't support [Tawhid](#tawhid) but supports New Testament. Concedes on surviving Jewish literature again (see [note 7](#n7)). Says enough survive to show, like [Jay](https://x.com/JayDyer) said, like **Enoch**, **Ezra** and others, that "they didn't have a notion of God being a singular entity because they believed from their Old Testament that there were other divine figures equated with God." Continues to say the New Testament is written by Jews, not Hindus. Claims the New Testament agrees with Old Testament. Finally makes the claim that rabbis destroy her argument because they see Spirit distinct from God.  
+
+> <a id="n8">**Note 8**</a>  
+> Authorships of the New Testament books are debated and is a huge topic. Multiple books have been written on this and there is a lot of scholaship source one must go through. There is a traditional attribution and then there are scholarly debates and disagreements about them. Following is a quick reference but individuals are encouraged to consult scholars and what they say.  
+> 
+> | Book | Traditional author | Historical qualification |  
+> |---|---|---|  
+> | Matthew | Matthew the apostle | Anonymous text; attribution disputed |  
+> | Mark | John Mark | Anonymous text; attribution based on early tradition |  
+> | Luke | Luke, companion of Paul | Anonymous text |  
+> | John | John the apostle | Anonymous text; attribution disputed |  
+> | Acts | Luke | Anonymous text; same author as Luke's Gospel |  
+> | Romans | Paul | Widely accepted |  
+> | 1 Corinthians | Paul | Widely accepted |  
+> | 2 Corinthians | Paul | Widely accepted |  
+> | Galatians | Paul | Widely accepted |  
+> | Ephesians | Paul | Disputed |  
+> | Philippians | Paul | Widely accepted |  
+> | Colossians | Paul | Disputed |  
+> | 1 Thessalonians | Paul | Widely accepted |  
+> | 2 Thessalonians | Paul | Disputed |  
+> | 1 Timothy | Paul | Generally considered pseudonymous |  
+> | 2 Timothy | Paul | Generally considered pseudonymous |  
+> | Titus | Paul | Generally considered pseudonymous |  
+> | Philemon | Paul | Widely accepted |  
+> | Hebrews | Paul (traditional in some churches) | Anonymous; not generally attributed to Paul by modern scholars |  
+> | James | James, brother of Jesus | Disputed |  
+> | 1 Peter | Peter | Disputed |  
+> | 2 Peter | Peter | Strongly disputed |  
+> | 1 John | John | Anonymous |  
+> | 2 John | John | The Elder; traditional identification with John |  
+> | 3 John | John | The Elder; traditional identification with John |  
+> | Jude | Jude, brother of James | Disputed | 
+> | Revelation | John the apostle | Identifies its author as John, but his identity is uncertain |  
+> 
+> Only seven of these books are widely accepted and all seven of them attributed to Paul. The rest are disputed or anynymous.  
+
+> <a id="n9">**Note 9**</a>  
+> Paul's claim to be a Pharisee and education primarily come from his own letters and the later account in Acts, rather than independent Jewish historical corroboration. There is no surviving contemporary Jewish record identifying him and mentioning his studies under Gamaliel. Neither Josephus nor the surviving rabbinic literature independently attests to him. So its not that he is not of Jewish, descent but claims he makes cannot be verified.  
+
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
 
