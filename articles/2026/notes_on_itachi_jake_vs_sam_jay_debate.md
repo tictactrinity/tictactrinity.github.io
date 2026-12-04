@@ -254,7 +254,21 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > If according to [Sam](https://x.com/BruceSaiFun) both Muslims and Christians would consider it blasphemous to attribute the female gender to the Holy Spirit, then why even bring it up? The Talmud and the Midrash do not affirm this and it seems like an idea that comes from 12th century CE Sefer ha-Bahir and 13th century Zohar. This is Kabbalistic, not the rabbis that were invoked and definitely not pre-Christian. It also might be worth noting, invoking this could lead to discussion about Asherah that was the consort of El/Baal in Canaanite religions but never considered a distinct hypostasis of God.
 
 [Timecode 1319](https://youtu.be/T8-U3CznyrM?t=1319) <a id="tc1319">»</a>  
-[Itachi](https://x.com/dawahxdialogues) says   
+[Itachi](https://x.com/dawahxdialogues) replies with a bit of theatrics and says she asked who understood it this way and they are responding with scripture says so.  
+[Jay](https://x.com/JayDyer) says that [Sam](https://x.com/BruceSaiFun) made an argument about Jews.  
+[Itachi](https://x.com/dawahxdialogues) points out that it was after Jesus.  
+[Jay](https://x.com/JayDyer) says he answered it with an even better example while [Sam](https://x.com/BruceSaiFun) shouts that it is actually more powerful.  
+[Itachi](https://x.com/dawahxdialogues) tries to point out an issue and says when it comes to the continuity argument that we're going to come to later, that this is what the prior prophets actually believed in.  
+
+[Moderator](https://x.com/DJ__Bolger) intervenes and says lets not go there right now.  
+
+> **Comment**  
+> I guess this continuity will be covered in [Paul vs Muhammad](#paul_v_mhmd). I think [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) covers theological continuity of the idea of God; monotheistic, monolatrist, henotheistic or outright polytheistic; which is why evidence prior to Jesus is being asked. Maybe the topic later covers teachings and practices in continuity to Jesus perhaps? One thing that comnes to my mind is that the idea of triads is not new and many cultures and religions had some idea of it even before Christianity.  
+
+[Itachi](https://x.com/dawahxdialogues) presses for a yes or no on her [question](#q3).  
+[Sam](https://x.com/BruceSaiFun) says It's like saying, "Did Jay stop beating me up today?"  
+[Itachi](https://x.com/dawahxdialogues) asks if its not yes or no, what is the third option.  
+[Sam](https://x.com/BruceSaiFun) does more theatrics and says "Here's my direct response. I did you better than answering yes or no. I went to the Old Testament. You ran, which I don't blame you".  
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
 
