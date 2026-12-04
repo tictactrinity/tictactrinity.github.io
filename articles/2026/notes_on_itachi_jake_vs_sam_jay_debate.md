@@ -3,7 +3,7 @@
 **Author**: Fasih Rana  
 **Date**: 2026-Dec-1  
 **Link**: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)  
-**Note**: This is not a transcript, only notable things participants have said. *Questions*, *Comments* and *Notes* are from the author and not part of the debate.  
+**Note**: This is not a transcript, only notable things participants have said. *Questions*, *Comments* and *Notes* are from the author and not part of the debate and may contain opinions from the author.  
 
 ## Debate Participants
 1. [Itachi](https://x.com/dawahxdialogues) - Muslim Sunni
@@ -217,7 +217,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > <a id="n6">**Note 6**</a>  
 > [Rabbi Akiva](#akiva) interpreted [Daniel 7](https://biblehub.com/bsb/daniel/7.htm)<sup>[sefaria](https://www.sefaria.org/Daniel.7?lang=bi)</sup> as depicting two thrones, one for God and one for David (considered the Messiah). [Rabbi Yosei](#yosei) challenged this interpretation and argued that this compromises God's uniqueness. There is no confirmation whether Akiva accepted this correction. Ultimately, this is evidence of a debate happening about divine and messianic figures, not an admission of belief in the Trinitarian doctrine.  
 
-[Timecode 1128](https://youtu.be/T8-U3CznyrM?t=1298) <a id="tc1128">»</a>  
+[Timecode 1128](https://youtu.be/T8-U3CznyrM?t=1128) <a id="tc1128">»</a>  
 [Sam](https://x.com/BruceSaiFun) says that [Itachi](https://x.com/dawahxdialogues) is skirting the issue by posing this [question](#q3) and says that he went to the canon of the Jews to show a plurality and "you ran from it" to "which hypothetical group of Jews that existed before Christ believed in a tri-personal \[God\]". Restates that he went to the canon of the scriptures to demonstrate plurality, says "you ran from the exegesis" because you "guys" can't do the exegesis of the text and complains that he is being asked to name a "hypothetical group of Jews". Says they don't have all the writing of the Jews prior to Christ, the ones that do survive from prior demonstrate that "they were not muslims and didn't affirm [tawhid](#tawhid)" and says that when it comes to [tawhid](#tawhid) he will use the Quran to prove that the Spirit is God and not Gabriel.
 
 > **Comment**  
@@ -242,14 +242,14 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > <a id="n7">**Note 7**</a>  
 > [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) asked for pre-1st century understanding and appealing to *later* rabbis discussing it does nothing to further the debate. [Sam](https://x.com/BruceSaiFun) conceded (see [Timecode 1128](#tc1128)) not all pre-Christian Jewish writings survive. Even if the *shekhinah* is distinguishable from God or even a person, that is not a tri-personal, or even a co-equal, deity. It does not close the gap in [note 5](#n5) which is that plurality is not by itself trinity.  
 >
-> The Shekhinah going into exile *is* rabbinic ([Megillah 29a](#yochai)), though [Sam](https://x.com/BruceSaiFun)'s interpretation is different. According to [Rabbi Yochai](#yochai) it is God's *presence* accompanying the people, and God returns with them. Mostly used interchangeably with God and there is little evidence of rabbinic sources reading it as a hypostasis distinct from God. Equating Shekhinah to the Spirit needs an argument here.  
+> The Shekhinah going into exile *is* rabbinic ([Megillah 29a](#yochai), baraita attributed to a 2nd century sage), though [Sam](https://x.com/BruceSaiFun)'s interpretation is different. According to [Rabbi Shimon ben Yochai](#yochai) it is God's *presence* accompanying the people, and God returns with them. Mostly used interchangeably with God and there is little evidence of rabbinic sources reading it as a hypostasis distinct from God. Equating Shekhinah to the Spirit needs an argument here.  
 >
 > Moreover, it is a diversion to ask where the Old Testament denies that the Spirit is distinct from God. It is an argument from silence without positive evidence for the interpretation which is what [question 3](#q3) asked.  
 
 > **Comment**  
 > To me, it seems [Sam](https://x.com/BruceSaiFun) is conflating a lot of things without providing evidence/sources for any of them. Instead of posturing, he could have cited the articles but he did not. Claiming "you ran from the Old Testament" is not an argument here when the question is about the interpretation of the Old Testament itself.  
 >
-> The hesitancy argument is weird to me, because it goes both ways and hesitancy could just as easily mean rejection. [Yosei](#yosei) and [Akiva](#akiva) are covered in [note 5](#n5) which again, is pertaining to **two powers** which is what [Jay](https://x.com/JayDyer) argued [earlier](#tc1031). Also, a *shekhinah* in exile that needs **reuniting** as stated implies separation, which is an odd thing to say about a co-equal and inseparable person.
+> The hesitancy argument is weird to me, because it goes both ways and hesitancy could just as easily mean rejection. [Yosei](#yosei) and [Akiva](#akiva) are covered in [note 6](#n6) which again, is pertaining to **two powers** which is what [Jay](https://x.com/JayDyer) argued [earlier](#tc1031). Also, a *shekhinah* in exile that needs **reuniting** as stated implies separation, which is an odd thing to say about a co-equal and inseparable person.
 >
 > If according to [Sam](https://x.com/BruceSaiFun) both Muslims and Christians would consider it blasphemous to attribute the female gender to the Holy Spirit, then why even bring it up? The Talmud and the Midrash do not affirm this and it seems like an idea that comes from 12th century CE Sefer ha-Bahir and 13th century Zohar. This is Kabbalistic, not the rabbis that were invoked and definitely not pre-Christian. It also might be worth noting, invoking this could lead to discussion about Asherah that was the consort of El/Baal in Canaanite religions but never considered a distinct hypostasis of God.
 
@@ -269,7 +269,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Timecode 1373](https://youtu.be/T8-U3CznyrM?t=1373) <a id="tc1373">»</a>  
 [Sam](https://x.com/BruceSaiFun) says It's like saying, "Did Jay stop beating me up today?" [Jay](https://x.com/JayDyer) responds "not yet".  
 [Itachi](https://x.com/dawahxdialogues) asks if its not yes or no, what is the third option.  
-[Sam](https://x.com/BruceSaiFun) does more theatrics and says "Here's my direct response. I did you better than answering yes or no. I went to the Old Testament. You ran, which I don't blame you because the Old Testament is your enemy." Repeats that the Old Testament doesn't support [Tawhid](#tawhid) but supports New Testament. Concedes on surviving Jewish literature again (see [note 7](#n7)). Says enough survive to show, like [Jay](https://x.com/JayDyer) said, like **Enoch**, **Ezra** and others, that "they didn't have a notion of God being a singular entity because they believed from their Old Testament that there were other divine figures equated with God." Continues to say the New Testament is written by Jews, not Hindus. Claims the New Testament agrees with Old Testament. Finally makes the claim that rabbis destroy her argument because they see Spirit distinct from God.  
+[Sam](https://x.com/BruceSaiFun) does more theatrics and says "Here's my direct response. I did you better than answering yes or no. I went to the Old Testament. You ran, which I don't blame you because the Old Testament is your enemy." Repeats that the Old Testament doesn't support [Tawhid](#tawhid) but supports New Testament. Concedes on surviving Jewish literature again (see [note 7](#n7)). Says enough survive to show, like [Jay](https://x.com/JayDyer) said, like **Enoch**, **Ezra** and others, that "they didn't have a notion of God being a singular entity because they believed from their Old Testament that there were other divine figures equated with God." Continues to say the New Testament is written by Jews, not Hindus. Claims the New Testament agrees with Old Testament. Finally makes the claim that rabbis destroy her argument because they see Spirit distinct from God, inseparable from God and leans into the *she* element. Wants them to move to the next point.  
 
 > <a id="n8">**Note 8**</a>  
 > Authorships of the New Testament books are debated and is a huge topic. Multiple books have been written on this and there is a lot of scholaship source one must go through. There is a traditional attribution and then there are scholarly debates and disagreements about them. Following is a quick reference but individuals are encouraged to consult scholars and what they say.  
@@ -309,6 +309,15 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > <a id="n9">**Note 9**</a>  
 > Paul's claim to be a Pharisee and education primarily come from his own letters and the later account in Acts, rather than independent Jewish historical corroboration. There is no surviving contemporary Jewish record identifying him and mentioning his studies under Gamaliel. Neither Josephus nor the surviving rabbinic literature independently attests to him. So its not that he is not of Jewish, descent but claims he makes cannot be verified.  
 
+> **Comment**  
+
+[Timecode 1443](https://youtu.be/T8-U3CznyrM?t=1443) <a id="tc1443">»</a>  
+[Jake](https://x.com/MMetaphysician) asks them if they both believe that the Old Testament explicitly and clearly teaches the trinity? he wants a simple yes or no.
+
+> <a id="q4">**Question 4**</a>  
+> Does the Old Testament  explicitly and clearly teach the trinity?  
+
+[Jay](https://x.com/JayDyer) says it's a loaded question, there is something implicit in protochristianity and later explicated as in the roots are there but the word not explicitly there.
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
 
@@ -371,8 +380,8 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 <a id="yosei">**Rabbi Yosei** *Chagiga 14a*, Babylonian Talmud. (~450-550 CE)</a> [https://www.sefaria.org/Chagigah.14a?lang=bi](https://www.sefaria.org/Chagigah.14a?lang=bi)  
 
-<a id="yochai">**Rabbi Shimon ben Yochai** *Megillah 29a*, Babylonian Talmud. (3-5 century CE)</a> [https://www.sefaria.org/Megillah.29a?lang=bi](https://www.sefaria.org/Megillah.29a?lang=bi)  
+<a id="yochai">**Rabbi Shimon ben Yochai** *Megillah 29a*, Babylonian Talmud. (~450-550 CE)</a> [https://www.sefaria.org/Megillah.29a?lang=bi](https://www.sefaria.org/Megillah.29a?lang=bi)  
 
-<a id="shekhinah">**Shiekhina**</a>
+<a id="shekhinah">**Shiekhina**</a>  
 - Howard Schwartz *Shekhina, God's Bride* [https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride](https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride)
 - Yehuda Mirsky *Feminine Images of God* Shalvi/Hyman Encyclopedia of Jewish Women. (publshed: 2009-Feb-27, accessed: 2026-Dec-1) [https://jwa.org/encyclopedia/article/feminine-images-of-god](https://jwa.org/encyclopedia/article/feminine-images-of-god)
