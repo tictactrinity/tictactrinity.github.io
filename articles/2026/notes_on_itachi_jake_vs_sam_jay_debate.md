@@ -163,7 +163,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Itachi](https://x.com/dawahxdialogues) tries to speak and [Sam](https://x.com/BruceSaiFun) says he can't hear even though it is clear what she is saying.  
 
 > **Comment**  
-> I suspect this is a cheap jibe because [Itachi](https://x.com/dawahxdialogues) being a female muslim wears a face covering.  
+> Is this is a cheap jibe because [Itachi](https://x.com/dawahxdialogues) being a female muslim wears a face covering? I hope not.  
 
 [Itachi](https://x.com/dawahxdialogues) asks as it pertains to the *interpretation* of these verses, where do we get this understanding from prior to 1st century Christianity?  
 
