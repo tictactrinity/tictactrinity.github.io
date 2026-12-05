@@ -3,7 +3,7 @@
 **Author**: Fasih Rana  
 **Date**: 2026-Dec-1  
 **Link**: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)  
-**Note**: This is not a transcript, only notable things participants have said. *Questions*, *Comments* and *Notes* are from the author and not part of the debate and may contain opinions from the author.  
+**Note**: This is not a transcript, only notable things participants have said. *Questions*, *Comments* and *Notes* are from the author and not part of the debate and may contain opinions and thoughts from the author.  
 
 ## Debate Participants
 1. [Itachi](https://x.com/dawahxdialogues) - Muslim Sunni
