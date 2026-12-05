@@ -56,7 +56,10 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > What differentiates *generated* or *spirated*?  
 
 > <a id="n1">**Note 1**</a>  
->  Generated generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought forth through the act of breathing. So in the absence of any formally specified meaning as per [question 1](#q1), could one say that the Son being generated and the Spirit being spirated amounts to saying that the Son is created and that the breath/wind is breathed out? If no, what justifies that prohibition?  
+> *Generated* generally means to bring into existence, produced or created. *Spirated* generally means to be breathed out or to have something brought forth through the act of breathing. Christians disagree that generated means created in this context and spirated also is not generally taken as breathed out in human sense.  
+
+> **Comment**  
+> So in the absence of any formally specified meanings as per [question 1](#q1), could one say that the Son being generated and the Spirit being spirated amounts to saying that the Son is created and that the breath/wind is breathed out? If no, what justifies that prohibition as the meanings remain unspecified for those two words ([note1](#n1))?  
 
 [Timecode 535](https://youtu.be/T8-U3CznyrM?t=535) <a id="tc535">»</a>  
 [Jake](https://x.com/MMetaphysician) asks if that is the only distinction?  
@@ -258,7 +261,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jay](https://x.com/JayDyer) says that [Sam](https://x.com/BruceSaiFun) made an argument about Jews.  
 [Itachi](https://x.com/dawahxdialogues) points out that it was after Jesus.  
 [Jay](https://x.com/JayDyer) says he answered it with an even better example while [Sam](https://x.com/BruceSaiFun) shouts that it is actually more powerful.  
-[Itachi](https://x.com/dawahxdialogues) tries to point out an issue and says when it comes to the continuity argument that we're going to come to later, that this is what the prior prophets actually believed in.  
+[Itachi](https://x.com/dawahxdialogues) tries to point out an issue and says when it comes to the continuity argument that they're going to come to later, that this is what the prior prophets actually believed in.  
 
 [Moderator](https://x.com/DJ__Bolger) intervenes and says lets not go there right now.  
 [Itachi](https://x.com/dawahxdialogues) presses for a yes or no on her [question](#q3).  
