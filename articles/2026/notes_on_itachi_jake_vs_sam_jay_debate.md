@@ -354,7 +354,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
     1. Book I, sections 172–186 [https://www.newadvent.org/fathers/290101.htm](https://www.newadvent.org/fathers/290101.htm)
     2. Book II, sections 491–505 [https://www.newadvent.org/fathers/290102.htm](https://www.newadvent.org/fathers/290102.htm)
     3. Book III, Part 5 [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290103.htm)
-    4. Book III, Part 8, sections 1–4 [https://www.newadvent.org/fathers/290104.htm](https://www.newadvent.org/fathers/290104.htm)
+    4. Book III, Part 8, sections 1–4 [https://www.newadvent.org/fathers/290103.htm](https://www.newadvent.org/fathers/290103.htm)
     
 <a id="energies">**Divine Energies** is an Orthodox Position regarding *God's uncreated activities, power, presence and self-revelation*</a>  
 - Athanasius of Alexandria, *Four Discourses Against the Arians*, Discourse III, Sections 61–64  (~356–361 CE) [https://www.newadvent.org/fathers/28163.htm](https://www.newadvent.org/fathers/28163.htm)
