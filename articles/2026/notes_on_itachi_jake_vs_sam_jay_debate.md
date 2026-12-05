@@ -307,12 +307,13 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > | Jude | Jude, brother of James | Disputed | 
 > | Revelation | John the apostle | Identifies its author as John, but his identity is uncertain |  
 > 
-> Only seven of these books are widely accepted and all seven of them attributed to Paul. The rest are disputed or anynymous.  
+> Only seven of these books are widely accepted and all seven of them attributed to Paul. The rest are disputed or anonymous.  
 
 > <a id="n9">**Note 9**</a>  
 > Paul's claim to be a Pharisee and education primarily come from his own letters and the later account in Acts, rather than independent Jewish historical corroboration. There is no surviving contemporary Jewish record identifying him and mentioning his studies under Gamaliel. Neither Josephus nor the surviving rabbinic literature independently attests to him. So its not that he is not of Jewish, descent but claims he makes cannot be verified.  
 
 > **Comment**  
+> 
 
 [Timecode 1443](https://youtu.be/T8-U3CznyrM?t=1443) <a id="tc1443">»</a>  
 [Jake](https://x.com/MMetaphysician) asks them if they both believe that the Old Testament explicitly and clearly teaches the trinity? he wants a simple yes or no.
