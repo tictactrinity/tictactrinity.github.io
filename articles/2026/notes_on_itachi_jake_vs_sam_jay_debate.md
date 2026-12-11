@@ -329,9 +329,10 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > **Comment**  
 > Using the word *protochristianity* is doing heavy work here and [Jay](https://x.com/JayDyer) is leaning on this word to fill in some gaps which is the [question](#q3) that was asked. The *prep* is mentioned again without any references being provided.  
 
-[Jake](https://x.com/MMetaphysician) clarifies he is asking for the crux of it; three divine persons, each eternal and fully God. Not looking for verbatim, asks for some "receipts".  
+[Jake](https://x.com/MMetaphysician) clarifies he is asking for the crux of it; three divine persons, each eternal and fully God. Not looking for verbatim.  
+[Sam](https://x.com/BruceSaiFun) says if he can give some "receipts" for that.  
+[Jake](https://x.com/MMetaphysician) says that they have given verses and wants to make a point.  
 
-[Jay](https://x.com/JayDyer)   
 
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
