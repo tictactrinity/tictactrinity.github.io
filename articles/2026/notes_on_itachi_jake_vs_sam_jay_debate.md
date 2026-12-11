@@ -80,7 +80,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jake](https://x.com/MMetaphysician) continues and says that is why Catholic Church appeals to the *[Filioque](#filioque)*.  
 [Jay](https://x.com/JayDyer) disagrees that it's relevant appealing to revelation that the Son is the Son, the HS is not a Son and that the [filioque](#filioque) does nothing to aid it except creating a Dyad of two people being a single cause *which doesn't make any sense*. Cappadocians laid out that a hypostatic property cannot be communicated to other persons. Can't be two/dual causes which would subordinate the HS by not giving it the *same power that the Father and the Son have together*.  
 [Jake](https://x.com/MMetaphysician) pressed that the distinction is still not clear.  
-[Jay](https://x.com/JayDyer) says if something is revealed as distinct, then I don't have to know the nature of that thing to know that it is distinct because they share a common nature. Says the difference is in the hypostatic properties that the three have of their own so one is not the other two and that is enough to have a distinction. Not knowing the nature does not equate to it being a distinction.  
+[Jay](https://x.com/JayDyer) says if something is revealed as distinct, then I don't have to know the nature of that thing to know that it is distinct because they share a common nature. Says the difference is in the hypostatic properties that the three have of their own so one is not the other two and that is enough to have a distinction. Not knowing the nature does not equate to it not being distinct.  
 [Jake](https://x.com/MMetaphysician) presses that it is not that there isn't a distinction, the question is what is the distinction. Using separate terms like generation and spiration does not answer that question.
 [Jay](https://x.com/JayDyer) says **filiation** picks out the marker of the Son in relation to the Father, and the HS does not have **filiation**.  
 [Jake](https://x.com/MMetaphysician) calls it circular, because the distinction is not being made clear.  
@@ -240,7 +240,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 > In fact, [Jay](https://x.com/JayDyer) leaned on councils held earlier in the debate to reject Catholic formulation of trinitarian doctrine, so I would argue that different groups reading the text came to different conclusions about the trinity while some groups outright reject the concept. I also wager that this exact thing will be argued by [Sam](https://x.com/BruceSaiFun) or [Jay](https://x.com/JayDyer) later for the topic of [Tawhid](#tawhid) to argue that Gabriel is not HS that different people reading the text would come to different conclusions. What they would be arguing is still **two powers** rather than **tri-personal deity** though.  
 
 [Timecode 1240](https://youtu.be/T8-U3CznyrM?t=1240) <a id="tc1240">»</a>  
-[Sam](https://x.com/BruceSaiFun) says he wants to "make it worse" for the opposition. He argues that Jews post-Christianity would want to be hesistant to want to affirm that the spirit is *distinct* from God. Claims in Rabbinic Judaism they affirm Spirit of God, distinct from God, the *shekhinah* of God, who speaks to God and yet is one with God. He engages in more theatrics but says he has articles to provide as references and asks why would later rabbis still affirm the Spirit distinct/inseparable from God. He says they go as far as saying the *shekhinah* equated with the Spirit is the **she God** in exile and will fulfil [Zecharaiah 14:9](https://biblehub.com/bsb/zecharaiah/14.htm#9)<sup>[sefaria](https://www.sefaria.org/Zecharaiah.14.9?lang=bi)</sup> reuniting with God, which he says both Muslims and Christians consider blasphemous. Asks to show him Old Testament denies the Spirit is distinct from God. More theatrics of saying *ran from the Old Testament*.  
+[Sam](https://x.com/BruceSaiFun) says he wants to "make it worse" for the opposition. He argues that Jews post-Christianity would want to be hesistant to want to affirm that the spirit is *distinct* from God. Claims in Rabbinic Judaism they affirm Spirit of God, distinct from God, the *shekhinah* of God, who speaks to God and yet is one with God. He engages in more theatrics but says he has articles to provide as references and asks why would later rabbis still affirm the Spirit distinct/inseparable from God. He says they go as far as saying the *shekhinah* equated with the Spirit is the **she God** in exile and will fulfil [Zechariah 14:9](https://biblehub.com/bsb/zechariah/14.htm#9)<sup>[sefaria](https://www.sefaria.org/Zecharaiah.14.9?lang=bi)</sup> reuniting with God, which he says both Muslims and Christians consider blasphemous. Asks to show him Old Testament denies the Spirit is distinct from God. More theatrics of saying *ran from the Old Testament*.  
 
 > <a id="n7">**Note 7**</a>  
 > [Itachi](https://x.com/dawahxdialogues)'s [question](#q3) asked for pre-1st century understanding and appealing to *later* rabbis discussing it does nothing to further the debate. [Sam](https://x.com/BruceSaiFun) conceded (see [Timecode 1128](#tc1128)) not all pre-Christian Jewish writings survive. Even if the *shekhinah* is distinguishable from God or even a person, that is not a tri-personal, or even a co-equal, deity. It does not close the gap in [note 5](#n5) which is that plurality is not by itself trinity.  
@@ -319,9 +319,20 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jake](https://x.com/MMetaphysician) asks them if they both believe that the Old Testament explicitly and clearly teaches the trinity? he wants a simple yes or no.
 
 > <a id="q4">**Question 4**</a>  
-> Does the Old Testament  explicitly and clearly teach the trinity?  
+> Does the Old Testament explicitly and clearly teach the trinity?  
 
-[Jay](https://x.com/JayDyer) says it's a loaded question, there is something implicit in protochristianity and later explicated as in the roots are there but the word not explicitly there.
+[Jay](https://x.com/JayDyer) says it's a loaded question, there is something implicit in protochristianity and later explicated as in the roots are there but the word not explicitly there. Points to YHWH, revered Angel Messenger. Says he has a list of 36 passages "ready to go referring to *the Person of the Holy Spirit* in the Old Testament", that is the elements without explicit explanation are there. Says it is not a problem "for our system".
+
+> <a id="q5">**Question 5**</a>  
+> What does *protochristianity* mean here? That someone was worshipping Christ before he was even born? Or perhaps there was something like trtinitarianism before Christ was even born?  
+
+> **Comment**  
+> Using the word *protochristianity* is doing heavy work here and [Jay](https://x.com/JayDyer) is leaning on this word to fill in some gaps which is the [question](#q3) that was asked. The *prep* is mentioned again without any references being provided.  
+
+[Jake](https://x.com/MMetaphysician) clarifies he is asking for the crux of it; three divine persons, each eternal and fully God. Not looking for verbatim, asks for some "receipts".  
+
+[Jay](https://x.com/JayDyer)   
+
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
 
