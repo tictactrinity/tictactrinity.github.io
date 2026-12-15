@@ -331,8 +331,31 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 [Jake](https://x.com/MMetaphysician) clarifies he is asking for the crux of it; three divine persons, each eternal and fully God. Not looking for verbatim.  
 [Sam](https://x.com/BruceSaiFun) says if he can give some "receipts" for that.  
-[Jake](https://x.com/MMetaphysician) says that they have given verses and wants to make a point.  
+[Jake](https://x.com/MMetaphysician) says that they have given verses and wants to make a point. Says everytime [Sam](https://x.com/BruceSaiFun) goes to Old Testament and asserts that trinity is taught there, he goes against Catholic teaching. He cites [Catechism 684](#cofcc) which clearly states that **"... the Spirit is the last of the persons of the Holy Trinity to be revealed.** See [note 10](#n10) below. Mentions that [Jay](https://x.com/JayDyer) would interpret it differently but should be aware as he previously debated **Trent Horn** (a Catholic apologist) and asked Trent if **Abraham** believed in the Trinity where Trent answered in a negative (that Abraham didn't believe in the Trnity). Says to [Sam](https://x.com/BruceSaiFun) that when he says Trinity is in the Old Testament he goes against the Ordinary Magisterium of the Catholic Church.  
+[Sam](https://x.com/BruceSaiFun) says something about him being anathematized by the Catholic Church with a bit more theatrics.  
+[Jake](https://x.com/MMetaphysician) says that [Sam](https://x.com/BruceSaiFun) will be *Eastern Orthodox* by the end of this.  
+[Sam](https://x.com/BruceSaiFun) says to get to the text.  
 
+> <a id="q6">**Question 6**</a>  
+> Did Abraham believe in a triune God?
+
+> <a id="n10">**Note 10**</a>  
+> [Catechism 684](#cofcc) states:  
+>> Through his grace, the Holy Spirit is the first to awaken faith in us and to communicate to us the new life, which is to "know the Father and the one whom he has sent, Jesus Christ."4 But the Spirit is the last of the persons of the Holy Trinity to be revealed. St. Gregory of Nazianzus, the Theologian, explains this progression in terms of the pedagogy of divine "condescension":  
+>>> The Old Testament proclaimed the Father clearly, but the Son more obscurely. the New Testament revealed the Son and gave us a glimpse of the divinity of the Spirit. Now the Spirit dwells among us and grants us a clearer vision of himself. It was not prudent, when the divinity of the Father had not yet been confessed, to proclaim the Son openly and, when the divinity of the Son was not yet admitted, to add the Holy Spirit as an extra burden, to speak somewhat daringly.... By advancing and progressing "from glory to glory," the light of the Trinity will shine in ever more brilliant rays<sup>[Oration 31, XXVI](#hypostasis)</sup>.  
+> This goes against the case that [Sam](https://x.com/BruceSaiFun) was making [earlier](#tc794) and all througout above in this section trying to tie the **two powers** to Father and Spirit.  
+
+> **Comment**  
+> I do think [Jake](https://x.com/MMetaphysician) is trying to absolutely make sure that [Sam](https://x.com/BruceSaiFun) won't rely on Catholic Church doctrine and teachings, as he already left Catholicism (or atleast made it clear that he had) right at the beginning of the debate. But I see his strategy. [Sam](https://x.com/BruceSaiFun) has a large Catholic following on social media and if [Jake](https://x.com/MMetaphysician) can get him to say certain things, it might cause problems with his following for the foreseeable future. But [Jake](https://x.com/MMetaphysician) is right that their earlier [argument](#tc1031) as [noted](#n5) goes against Catholic Church teachings which [Sam](https://x.com/BruceSaiFun) is aware of and at one point followed (if him leaving Catholicism is true).  
+
+
+[Timecode](https://youtu.be/T8-U3CznyrM?t=1591) <a id="tc1591">»</a>  
+[Moderator](https://x.com/DJ__Bolger) intervenes and asks [Jake](https://x.com/MMetaphysician) to ask questions directly to [Sam](https://x.com/BruceSaiFun).  
+[Jake](https://x.com/MMetaphysician) says that he has to be held to the standards of his church.  
+[Jay](https://x.com/JayDyer) says what if [Sam](https://x.com/BruceSaiFun) argued as an **Eastern Catholic** tonight?  
+
+> **Comment**  
+> This is highly irregular, it does seem that [Sam](https://x.com/BruceSaiFun) might be trying to point score by arguing from a certain position he doesn't believe in and [Jay](https://x.com/JayDyer) is providing cover. It suddenly turned from an honest debate to possibly dishonest from the Christian side.  
 
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
@@ -355,11 +378,11 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 - Origen of Alexandria, *Commentary on John*, Book II, Section 6 (~225-230 CE) [https://www.newadvent.org/fathers/101502.htm](https://www.newadvent.org/fathers/101502.htm)
 - Basil of Caesarea, *Letter 236 to Amphilochius*, Section 6 (~376 CE) [https://www.newadvent.org/fathers/3202236.htm](https://www.newadvent.org/fathers/3202236.htm)
 - Gregory of Nazianus, *Theological Orations* (~380 CE)
-    1. *First Theological Oration* [https://www.newadvent.org/fathers/310227.htm](https://www.newadvent.org/fathers/310227.htm)
-    2. *Second Theological Oration* [https://www.newadvent.org/fathers/310228.htm](https://www.newadvent.org/fathers/310228.htm)
-    3. *Third Theological Oration* [https://www.newadvent.org/fathers/310229.htm](https://www.newadvent.org/fathers/310229.htm)
-    4. *Fourth Theological Oration* [https://www.newadvent.org/fathers/310230.htm](https://www.newadvent.org/fathers/310230.htm)
-    5. *Fifth Theological Oration* [https://www.newadvent.org/fathers/310231.htm](https://www.newadvent.org/fathers/310231.htm)
+    1. *First Theological Oration*, (Oration 27) [https://www.newadvent.org/fathers/310227.htm](https://www.newadvent.org/fathers/310227.htm)
+    2. *Second Theological Oration*, (Oration 28) [https://www.newadvent.org/fathers/310228.htm](https://www.newadvent.org/fathers/310228.htm)
+    3. *Third Theological Oration*, (Oration 29) [https://www.newadvent.org/fathers/310229.htm](https://www.newadvent.org/fathers/310229.htm)
+    4. *Fourth Theological Oration*, (Oration 30) [https://www.newadvent.org/fathers/310230.htm](https://www.newadvent.org/fathers/310230.htm)
+    5. *Fifth Theological Oration*, (Oration 31) [https://www.newadvent.org/fathers/310231.htm](https://www.newadvent.org/fathers/310231.htm)
     6. *On the Great Athanasius, Bishop of Alexandria* [https://www.newadvent.org/fathers/310221.htm](https://www.newadvent.org/fathers/310221.htm)
 - Gregory of Nyssa, *To His Brother Peter, On the Difference between Ousia and Hypostasis* (~370 CE) [https://www.collectionscanada.gc.ca/obj/s4/f2/dsk1/tape10/PQDD_0021/NQ46678.pdf#page=114](https://www.collectionscanada.gc.ca/obj/s4/f2/dsk1/tape10/PQDD_0021/NQ46678.pdf#page=114)
 - Gregory of Nyssa, *Against Eunomius* (380-383 CE)
@@ -401,3 +424,5 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 <a id="shekhinah">**Shiekhina**</a>  
 - Howard Schwartz *Shekhina, God's Bride* [https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride](https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride)
 - Yehuda Mirsky *Feminine Images of God* Shalvi/Hyman Encyclopedia of Jewish Women. (publshed: 2009-Feb-27, accessed: 2026-Dec-1) [https://jwa.org/encyclopedia/article/feminine-images-of-god](https://jwa.org/encyclopedia/article/feminine-images-of-god)
+
+<a id="cofcc">**Catechism of the Catholic Church.** 2nd ed., Libreria Editrice Vaticana, 1997. USCCB.</a> *Catechism 684* [https://www.usccb.org/sites/default/files/flipbooks/catechism/181/#zoom=z](https://www.usccb.org/sites/default/files/flipbooks/catechism/181/#zoom=z)  
