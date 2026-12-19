@@ -6,28 +6,30 @@
 ## Introduction
 The trinitarian belief that God is three persons and one essence is often at the centre of discussions and debate. Trinitarians argue that this **mechanism** for God's existence is logical and that it is the case. The following cases have been extracted out of a study into the epistemic coherence of the trinitarian idea/doctrine of God's existence according the trinitarians. The approach of this study has been anecdotal while testing the answers given by the respondents against [Laws of Thought](https://www.britannica.com/topic/laws-of-thought).
 
-This work is still underway and will be published in a book along with gathered evidence of the belief of trinitarian respondents but I thought it might be useful for other people to use.
+This work is still under development and will be published in a book along with gathered evidence of the belief of trinitarian respondents but I thought it might be useful for other people to use.
 
 ## Technique
 
 The technique requires people to answer a series of nine questions as follows:
 
-| Number | Question |
-| ------ | -------- |
-| f1 | Does the Father know He is the Father or does He know is not the Father? |
-| f2 | Does the Father know He is the Son or does He know He is not the Son? |
-| f3 | Does the Father know He is the Holy Spirit or does He know He is not the Holy Spirit? |
-| s1 | Does the Son know He is the Father or does He know is not the Father? |
-| s2 | Does the Son know He is the Son or does He know He is not the Son? |
-| s3 | Does the Son know He is the Holy Spirit or does He know He is not the Holy Spirit? |
-| h1 | Does the Holy Spirit know He is the Father or does He know is not the Father? |
-| h2 | Does the Holy Spirit know He is the Son or does He know He is not the Son? |
-| h3 | Does the Holy Spirit know He is the Holy Spirit or does He know He is not the Holy Spirit? |
+| Number | Question | Knows He is | Knows He is not | Does not know | No answer available |
+| ------ | -------- | ----------- | --------------- | ------------- | ------------------- |
+| f1 | Does the Father know He is the Father? | | | | |
+| f2 | Does the Father know He is the Son? | | | | |
+| f3 | Does the Father know He is the Holy Spirit? | | | | |
+| s1 | Does the Son know He is the Father? | | | | |
+| s2 | Does the Son know He is the Son? | | | | |
+| s3 | Does the Son know He is the Holy Spirit? | | | | |
+| h1 | Does the Holy Spirit know He is the Father? | | | | |
+| h2 | Does the Holy Spirit know He is the Son? | | | | |
+| h3 | Does the Holy Spirit know He is the Holy Spirit? | | | | |
 
 The answers are then represented as:
 
-- **Y** for the Person knows that He is the Person being asked about
-- **N** for the Person knows that He is not the Person being asked about
+- "Knows He is" as **Y**
+- "Knows He is not" as **N**
+- "Does not know" as **⌀**
+- "No answer available" as **∄**
 
 The question numbered above represent the table as below:
 
@@ -39,7 +41,7 @@ The question numbered above represent the table as below:
 
 These numbers are used as subscript for reference to the answer.
 
-This series of questions will force trinitarians into either modalism or tritheism.
+This series of questions attempts to establish the view of individual trinitarian responder's belief of "knowlwedge of self" for the persons of the Trinity.
 
 ## Distinct
 

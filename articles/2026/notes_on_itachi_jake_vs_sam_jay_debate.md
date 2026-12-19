@@ -2,8 +2,8 @@
 
 **Author**: Fasih Rana  
 **Date**: 2026-Dec-1  
-**Link**: [https://www.youtube.com/watch?v=T8-U3CznyrM](https://www.youtube.com/watch?v=T8-U3CznyrM)  
-**Note**: This is not a transcript, only notable things participants have said. *Questions*, *Comments* and *Notes* are from the author and not part of the debate and may contain opinions and thoughts from the author.  
+**Link**: [Youtube - DJ Bolger](https://www.youtube.com/watch?v=T8-U3CznyrM) and [Transcript](/data/transcript_youtube_T8-U3CznyrM.txt)  
+**Note**: This is not a transcript, only notable things participants have said. *Questions*, *Comments* and *Notes* are from the author and not part of the debate and may contain opinions and thoughts from the author. I've noted *"theatrics"* where I thought the debater was using language that wasn't furthering a point, frankly I don't want some of those things repeated.  
 
 ## Debate Participants
 1. [Itachi](https://x.com/dawahxdialogues) - Muslim Sunni
@@ -353,9 +353,12 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Moderator](https://x.com/DJ__Bolger) intervenes and asks [Jake](https://x.com/MMetaphysician) to ask questions directly to [Sam](https://x.com/BruceSaiFun).  
 [Jake](https://x.com/MMetaphysician) says that he has to be held to the standards of his church.  
 [Jay](https://x.com/JayDyer) says what if [Sam](https://x.com/BruceSaiFun) argued as an **Eastern Catholic** tonight?  
+[Jake](https://x.com/MMetaphysician) wants it to be clear that [Sam](https://x.com/BruceSaiFun) would be going against his Catholic position.
 
 > **Comment**  
-> This is highly irregular, it does seem that [Sam](https://x.com/BruceSaiFun) might be trying to point score by arguing from a certain position he doesn't believe in and [Jay](https://x.com/JayDyer) is providing cover. It suddenly turned from an honest debate to possibly dishonest from the Christian side.  
+> This is highly irregular, it does seem that [Sam](https://x.com/BruceSaiFun) might be trying to point score by arguing from a certain position he doesn't believe in and [Jay](https://x.com/JayDyer) is providing cover. It seems like suddenly turned from an honest debate to possibly dishonest from the Christian side because they are seemingly trying to present a united front on trinity but cannot because of their core doctrinal disagreements.  
+
+[Sam](https://x.com/BruceSaiFun) "let me make it clear in five different ways so we don't beat a dead horse". Says if his position contradicts Cathlic Church then it does.   
 
 
 <span style="background-color: red; color: white">Unfinished Analysis</span>
@@ -421,7 +424,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 
 <a id="yochai">**Rabbi Shimon ben Yochai** *Megillah 29a*, Babylonian Talmud. (~450-550 CE)</a> [https://www.sefaria.org/Megillah.29a?lang=bi](https://www.sefaria.org/Megillah.29a?lang=bi)  
 
-<a id="shekhinah">**Shiekhina**</a>  
+<a id="shekhinah">**Shekhina**</a>  
 - Howard Schwartz *Shekhina, God's Bride* [https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride](https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/shekhinah-gods-bride)
 - Yehuda Mirsky *Feminine Images of God* Shalvi/Hyman Encyclopedia of Jewish Women. (publshed: 2009-Feb-27, accessed: 2026-Dec-1) [https://jwa.org/encyclopedia/article/feminine-images-of-god](https://jwa.org/encyclopedia/article/feminine-images-of-god)
 
