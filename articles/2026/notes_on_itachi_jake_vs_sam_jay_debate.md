@@ -356,7 +356,7 @@ Further admits [Sam](https://x.com/BruceSaiFun) being Catholic, he would be a ma
 [Jake](https://x.com/MMetaphysician) wants it to be clear that [Sam](https://x.com/BruceSaiFun) would be going against his Catholic position.
 
 > **Comment**  
-> This is highly irregular, it does seem that [Sam](https://x.com/BruceSaiFun) might be trying to point score by arguing from a certain position he doesn't believe in and [Jay](https://x.com/JayDyer) is providing cover. It seems like suddenly turned from an honest debate to possibly dishonest from the Christian side because they are seemingly trying to present a united front on trinity but cannot because of their core doctrinal disagreements.  
+> This is highly irregular, it does seem that [Sam](https://x.com/BruceSaiFun) might be trying to point score by arguing from a certain position he doesn't believe in and [Jay](https://x.com/JayDyer) is providing cover. It seems like suddenly it turned from an honest debate to possibly dishonest from the Christian side because they are seemingly trying to present a united front on trinity but cannot because of their core doctrinal disagreements.  
 
 [Sam](https://x.com/BruceSaiFun) "let me make it clear in five different ways so we don't beat a dead horse". Says if his position contradicts Cathlic Church then it does.   
 

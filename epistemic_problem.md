@@ -1,7 +1,7 @@
 # Epistemic Problem of the Trinity
 ###### By: Fasih Rana
 ###### Dated: 24 April 2025
-###### LICENSE: This work is protect by GPL [License](/LICENSE), which does not limit the usage of this technique, but requires attribution in any commercial or published works.
+###### LICENSE: This work is protected by GPL [License](/LICENSE), which does not limit the usage of this technique, but requires attribution in any commercial or published works.
 
 ## Introduction
 The trinitarian belief that God is three persons and one essence is often at the centre of discussions and debate. Trinitarians argue that this **mechanism** for God's existence is logical and that it is the case. The following cases have been extracted out of a study into the epistemic coherence of the trinitarian idea/doctrine of God's existence according the trinitarians. The approach of this study has been anecdotal while testing the answers given by the respondents against [Laws of Thought](https://www.britannica.com/topic/laws-of-thought).
@@ -33,11 +33,11 @@ The answers are then represented as:
 
 The question numbered above represent the table as below:
 
-| Know   | F   | S   | HS  |
+| Know   |  F  |  S  |  H  |
 | ------ | --- | --- | --- |
-| **F**  | f1  | f2  | f3  |
-| **S**  | s1  | s2  | s3  |
-| **HS** | h1  | h2  | h3  |
+| *is F* | f1  | s1  | h1  |
+| *is S* | f2  | s2  | h2  |
+| *is H* | f3  | s3  | h3  |
 
 These numbers are used as subscript for reference to the answer.
 
@@ -55,11 +55,11 @@ These are the most common types of trinitarians. Their view is closely matched b
 
 This specific trinitarians, answer should look as below:
 
-| Know   | F   | S   | HS  |
+| Know   |  F  |  S  |  H  |
 | ------ | --- | --- | --- |
-| **F**  | Y <sub>f1</sub> | N <sub>f2</sub> | N <sub>f3</sub> |
-| **S**  | N <sub>s1</sub> | Y <sub>s2</sub> | N <sub>s3</sub> |
-| **HS** | N <sub>h1</sub> | N <sub>h2</sub> | Y <sub>h3</sub> |
+| *is F* | Y <sub>f1</sub> | N <sub>s1</sub> | N <sub>h1</sub> |
+| *is S* | N <sub>f2</sub> | Y <sub>s2</sub> | N <sub>h2</sub> |
+| *is H* | N <sub>f3</sub> | N <sub>s3</sub> | Y <sub>h3</sub> |
 
 4. Ask them to affirm if they say "God is all-knowing"
 5. Ask them  if they say "Father, Son and Holy Spirit is one God"
@@ -83,11 +83,11 @@ This is also a common type of trinitarian though their belief and understanding 
 2. Ask them if they believe God is triune
 3. Ask them the nine questions outlined in the [Technique](#technique) above
 
-| Know   | F   | S   | HS  |
+| Know   |  F  |  S  |  H  |
 | ------ | --- | --- | --- |
-| **F**  | Y <sub>f1</sub> | Y <sub>f2</sub> | Y <sub>f3</sub> |
-| **S**  | Y <sub>s1</sub> | Y <sub>s2</sub> | Y <sub>s3</sub> |
-| **HS** | Y <sub>h1</sub> | Y <sub>h2</sub> | Y <sub>h3</sub> |
+| *is F* | Y <sub>f1</sub> | Y <sub>s1</sub> | Y <sub>h1</sub> |
+| *is S* | Y <sub>f2</sub> | Y <sub>s2</sub> | Y <sub>h2</sub> |
+| *is H* | Y <sub>f3</sub> | Y <sub>s3</sub> | Y <sub>h3</sub> |
 
 4. Ask them to affirm if they say "God is all-knowing"
 5. Simply ask them "who died on the cross"?
