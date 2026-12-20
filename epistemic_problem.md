@@ -28,7 +28,7 @@ The answers are then represented as:
 
 - "Knows He is" as **Y**
 - "Knows He is not" as **N**
-- "Does not know" as **⌀**
+- "Does not know" as **∅**
 - "No answer available" as **∄**
 
 The question numbered above represent the table as below:
