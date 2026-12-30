@@ -26,10 +26,12 @@ The technique requires people to answer a series of nine questions as follows:
 
 The answers are then represented as:
 
-- "Knows He is" as **Y**
-- "Knows He is not" as **N**
-- "Does not know" as **∅**
-- "No answer available" as **∄**
+| State | Information present? | Is it accessible? | Content |
+| ----- | --- | --- | --- |
+| **Y** | Yes | Yes | Knows "is X" |
+| **N** | Yes | Yes | Knows "is not X" |
+| **⧲** | Yes | No | Knows either "is X" or "is not X" |
+| **∅** | No | No | Knows neither answer exists |
 
 The question numbered above represent the table as below:
 
