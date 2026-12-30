@@ -26,12 +26,12 @@ The technique requires people to answer a series of nine questions as follows:
 
 The answers are then represented as:
 
-| State | Information present? | Is it accessible? | Content |
-| ----- | --- | --- | --- |
-| **Y** | Yes | Yes | Knows "is X" |
-| **N** | Yes | Yes | Knows "is not X" |
-| **⧲** | Yes | No | Knows either "is X" or "is not X" |
-| **∅** | No | No | Knows neither answer exists |
+| State | Information present? | Is it accessible? | Content | Formalization |
+| ----- | --- | --- | --- | --- |
+| **Y** | Yes | Yes | Knows "is X" |  |
+| **N** | Yes | Yes | Knows "is not X" |  |
+| **⧲** | Yes | No | Knows either "is X" or "is not X" |  |
+| **∅** | No | No | Knows neither answer exists |  |
 
 The question numbered above represent the table as below:
 
